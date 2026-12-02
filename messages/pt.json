@@ -1,0 +1,309 @@
+{
+  "Metadata": {
+    "title": "CapCapacity — Plataforma B2B de Partilha de Capacidade",
+    "description": "Plataforma B2B que liga empresas com capacidade industrial disponível a empresas que precisam de produzir, armazenar ou operar.",
+    "marketTitle": "Mercado de capacidade",
+    "marketDescription": "Área reservada a empresas registadas para consultar ofertas e necessidades de capacidade industrial.",
+    "privateListingTitle": "Publicação de capacidade",
+    "privateCompanyTitle": "Perfil de empresa",
+    "offerNotFound": "Oferta não encontrada",
+    "needNotFound": "Necessidade não encontrada",
+    "companyNotFound": "Empresa não encontrada",
+    "companyFallbackDescription": "Perfil desta empresa na CapCapacity, com ofertas e necessidades ativas para utilizadores autenticados."
+  },
+  "HomePage": {
+    "eyebrow": "Plataforma B2B para empresas industriais",
+    "title": "Ligamos capacidade livre a quem precisa dela.",
+    "subtitle": "A CapCapacity aproxima empresas com máquinas, espaço ou equipamento disponível das que precisam de produzir, armazenar ou operar.",
+    "createCompanyAccount": "Criar conta",
+    "howItWorksCta": "Como funciona",
+    "openMarket": "Aceder ao mercado",
+    "browseOffers": "Explorar ofertas",
+    "browseNeeds": "Ver necessidades",
+    "metricCompaniesValue": "120+",
+    "metricCompanies": "Empresas registadas",
+    "metricOffersValue": "340",
+    "metricOffers": "Ofertas ativas",
+    "metricCapacityValue": "1,8 M",
+    "metricCapacity": "Horas de capacidade",
+    "metricMatchesValue": "2.400",
+    "metricMatches": "Correspondências",
+    "signIn": "Entrar",
+    "signUp": "Criar conta",
+    "boardTitle": "Fluxo de capacidade",
+    "boardStatus": "Acesso reservado a empresas",
+    "boardSupplyLabel": "Tem capacidade",
+    "boardSupply1": "Produção CNC",
+    "boardSupply1Meta": "Fresagem e torneamento",
+    "boardSupply2": "Armazenagem",
+    "boardSupply2Meta": "Paletes e temperatura",
+    "boardSupply3": "Equipamento",
+    "boardSupply3Meta": "Aluguer industrial",
+    "boardDemandLabel": "Precisa de capacidade",
+    "boardDemand1": "Lotes pequenos",
+    "boardDemand1Meta": "Produção por encomenda",
+    "boardDemand2": "Prazos curtos",
+    "boardDemand2Meta": "Capacidade imediata",
+    "boardDemand3": "Equipamento dedicado",
+    "boardDemand3Meta": "Aluguer pontual",
+    "boardMatch": "Correspondência",
+    "supplyTitle": "Tens capacidade livre?",
+    "supplyBody": "Publica horas de máquina, espaço de armazém ou equipamento parado. Defines o que está disponível, as condições e a janela temporal.",
+    "supplyCta": "Publicar capacidade",
+    "demandTitle": "Precisas de capacidade?",
+    "demandBody": "Encontra empresas com capacidade real, compara atributos técnicos e fala diretamente com quem executa.",
+    "demandCta": "Procurar capacidade",
+    "imageAlt": "Operador junto a um centro de maquinagem CNC numa oficina industrial.",
+    "imageCaption": "Centro de maquinagem CNC. Fotografia: Elma Verhouden / Wikimedia Commons, domínio público.",
+    "howTitle": "Da capacidade livre à correspondência",
+    "howBody": "A CapCapacity organiza ofertas e necessidades e identifica compatibilidades. O mercado está reservado a utilizadores com conta.",
+    "step1Title": "Descreve",
+    "step1Body": "Publica uma oferta de capacidade ou uma necessidade com os dados técnicos relevantes.",
+    "step2Title": "Compara",
+    "step2Body": "A plataforma compara os dados e mostra os fatores que sustentam cada correspondência.",
+    "step3Title": "Contacta",
+    "step3Body": "Os contactos são partilhados quando existe uma correspondência; a negociação é direta.",
+    "categoriesTitle": "Recursos que podem ser partilhados",
+    "categoriesBody": "Organizamos capacidade produtiva e recursos industriais por categoria e atributos técnicos.",
+    "cat1Name": "Produção CNC",
+    "cat1Body": "Fresagem e torneamento para lotes pequenos e médios, com materiais e certificações indicados.",
+    "cat2Name": "Armazenagem",
+    "cat2Body": "Espaço de armazém por palete ou metro quadrado, incluindo temperatura controlada.",
+    "cat3Name": "Equipamento",
+    "cat3Body": "Máquinas e equipamento industrial disponíveis para aluguer, com disponibilidade e condições.",
+    "categoriesCta": "Ver todas as ofertas",
+    "ctaTitle": "A capacidade que sobra pode ser a produção que falta.",
+    "ctaBody": "Cria uma conta para aceder ao mercado, publicar capacidade e encontrar correspondências.",
+    "ctaPrimary": "Criar conta",
+    "ctaSecondary": "Aceder ao mercado"
+  },
+  "LocaleSwitcher": {
+    "label": "Idioma",
+    "pt": "Português",
+    "en": "English"
+  },
+  "Nav": {
+    "account": "Conta",
+    "organization": "Empresa",
+    "team": "Equipa",
+    "offers": "Ofertas",
+    "needs": "Necessidades",
+    "signIn": "Entrar",
+    "signUp": "Criar conta",
+    "mainNav": "Navegação principal",
+    "howItWorks": "Como funciona",
+    "help": "Ajuda",
+    "language": "Idioma",
+    "menu": "Menu",
+    "skipToContent": "Saltar para o conteúdo",
+    "clientArea": "Área reservada",
+    "company": "Empresa",
+    "discover": "Descobrir",
+    "market": "Mercado",
+    "matches": "Correspondências",
+    "publish": "Publicar"
+  },
+  "Footer": {
+    "tagline": "Plataforma B2B para partilha de capacidade industrial.",
+    "platform": "Plataforma",
+    "market": "Mercado",
+    "account": "Conta",
+    "rights": "Todos os direitos reservados.",
+    "builtFor": "Para empresas industriais.",
+    "legal": "Legal",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "help": "Ajuda"
+  },
+  "Help": {
+    "metaTitle": "Ajuda — CapCapacity",
+    "metaDescription": "Perguntas frequentes sobre conta, empresa, publicações, correspondências, contactos e privacidade na CapCapacity.",
+    "eyebrow": "Suporte",
+    "title": "Como podemos ajudar?",
+    "intro": "Respostas curtas às dúvidas mais comuns. Se não encontrares o que precisas, contacta-nos.",
+    "faqTitle": "Perguntas frequentes",
+    "faq": {
+      "account": {
+        "question": "Como crio uma conta e uma empresa?",
+        "answer": "Cria conta em /sign-up e indica o nome da empresa no onboarding. No MVP, cada utilizador pertence a uma única empresa. Podes completar o perfil da empresa em /company/profile."
+      },
+      "publish": {
+        "question": "Como publico uma oferta ou necessidade?",
+        "answer": "Em /company/offers ou /company/needs, escolhe a categoria e preenche os atributos obrigatórios. Podes guardar como rascunho ou publicar como ativa. O plano gratuito permite 3 ofertas e 3 necessidades não arquivadas por empresa."
+      },
+      "contacts": {
+        "question": "Porque não vejo os contactos de uma empresa?",
+        "answer": "Os contactos são partilhados através das correspondências. Os membros de empresas com uma correspondência ativa veem os dados de contacto da contraparte diretamente nas Correspondências. O contacto deve ser usado apenas para avaliar a oportunidade."
+      },
+      "matches": {
+        "question": "Como funcionam as correspondências?",
+        "answer": "As correspondências são calculadas no servidor a partir da categoria, atributos e estado das publicações. Mostram compatibilidade, cobertura e confiança, mas são sugestões: não garantem que o negócio se concretize."
+      },
+      "archive": {
+        "question": "O que acontece quando uma publicação é arquivada?",
+        "answer": "Deixa de aparecer no mercado e não pode receber novos contactos. Os dados mantêm-se associados à empresa e o histórico de contactos é preservado. Podes criar uma nova publicação quando precisares."
+      },
+      "data": {
+        "question": "Como exporto ou elimino os meus dados?",
+        "answer": "Em /account podes descarregar um ficheiro JSON com os teus dados e eliminar a conta. Se fores o último membro da empresa, a empresa e as publicações associadas também são eliminadas. Consulta a política de privacidade para prazos de conservação."
+      },
+      "cookies": {
+        "question": "A plataforma usa cookies ou analytics?",
+        "answer": "Apenas cookies essenciais: sessão autenticada e preferência de idioma. Não usamos analytics, pixels de marketing nem cookies publicitários, por isso não existe banner de consentimento."
+      },
+      "moderation": {
+        "question": "Como reporto uma publicação ou comportamento abusivo?",
+        "answer": "Escreve para apoio@capcapacity.pt com a ligação da publicação, uma descrição do problema e, se possível, capturas de ecrã. A moderação pode arquivar conteúdo com um motivo registado na auditoria."
+      }
+    },
+    "contactTitle": "Contactos",
+    "contactBody": "Respondemos normalmente em até 2 dias úteis. Inclui o email da tua conta e a ligação da página, quando aplicável.",
+    "supportLabel": "Apoio geral",
+    "supportEmail": "apoio@capcapacity.pt",
+    "privacyLabel": "Privacidade e dados",
+    "privacyEmail": "privacidade@capcapacity.pt",
+    "responseTime": "Horário de resposta: dias úteis, até 2 dias.",
+    "legalLinksTitle": "Documentos legais",
+    "privacyLink": "Política de privacidade",
+    "termsLink": "Termos de utilização",
+    "accountCta": "Gerir conta e dados"
+  },
+  "Legal": {
+    "privacy": {
+      "metaTitle": "Política de privacidade — CapCapacity",
+      "metaDescription": "Que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e como exercer os teus direitos.",
+      "eyebrow": "Legal",
+      "title": "Política de privacidade",
+      "updated": "Última atualização: 22 de novembro de 2026",
+      "intro": "Esta política explica que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e que direitos tens. Aplica-se à plataforma em capcapacity.pt e às áreas autenticadas.",
+      "sections": {
+        "controller": {
+          "title": "Responsável pelo tratamento",
+          "body": "A CapCapacity é responsável pelo tratamento dos dados pessoais recolhidos na plataforma. Para questões de privacidade, contacta privacidade@capcapacity.pt."
+        },
+        "data": {
+          "title": "Dados que recolhemos",
+          "body": "Recolhemos apenas os dados necessários para operar a plataforma:",
+          "items": [
+            "Dados de conta: nome, email, palavra-passe protegida por hash, idioma e estado de verificação do email.",
+            "Dados de empresa: nome, descrição, website, localização, setor, dimensão e contactos profissionais que decidas indicar.",
+            "Publicações: ofertas e necessidades, categoria, atributos, estado e datas de criação e atualização.",
+            "Utilização: correspondências calculadas e respetivas datas.",
+            "Dados técnicos: endereço IP, user agent, datas de sessão e registos necessários à segurança.",
+            "Comunicações: mensagens que nos envies para apoio ou privacidade."
+          ]
+        },
+        "purposes": {
+          "title": "Finalidades e fundamentos",
+          "body": "Tratamos os dados para prestar o serviço e gerir a conta (execução do contrato), proteger a plataforma e prevenir abuso (interesse legítimo), cumprir obrigações legais e responder a pedidos (obrigações legais e interesse legítimo). As correspondências são sugestões determinísticas: não tomam decisões com efeitos jurídicos sobre ti. Não usamos os teus dados para publicidade de terceiros."
+        },
+        "public": {
+          "title": "Publicações e contactos",
+          "body": "As publicações ativas e os perfis de empresa são visíveis apenas a utilizadores autenticados. Os contactos profissionais só são partilhados com membros de empresas que tenham uma correspondência."
+        },
+        "retention": {
+          "title": "Durante quanto tempo conservamos",
+          "body": "Aplicamos prazos proporcionais à finalidade:",
+          "items": [
+            "Conta e perfil: enquanto a conta estiver ativa. A eliminação da conta remove os dados pessoais e, quando és o último membro, os dados da empresa.",
+            "Publicações e empresa: enquanto a empresa existir. Se saíres e a empresa tiver outros membros, as publicações mantêm-se com a empresa.",
+            "Correspondências: enquanto a empresa existir, para manter o histórico do serviço.",
+            "Registos de moderação: até 24 meses após a ação, para auditoria e defesa de direitos.",
+            "Sessões: até expirarem ou serem revogadas.",
+            "Cópias de segurança: até 30 dias após a eliminação na base de dados principal.",
+            "Registos técnicos: até 30 dias, salvo incidente de segurança que exija conservação por mais tempo."
+          ]
+        },
+        "sharing": {
+          "title": "Partilha e subcontratantes",
+          "body": "Não vendemos dados pessoais. Recorremos a fornecedores que tratam dados por nossa conta e com garantias contratuais: alojamento e base de dados gerida, envio de email transacional (Resend) e serviços estritamente necessários à operação. Quando um fornecedor trate dados fora do Espaço Económico Europeu, usamos mecanismos legais adequados. Podemos divulgar dados se a lei ou uma autoridade competente o exigir."
+        },
+        "cookies": {
+          "title": "Cookies e analytics",
+          "body": "Usamos apenas cookies essenciais: sessão autenticada (HttpOnly, SameSite=Lax) e preferência de idioma. Não usamos Google Analytics, pixels de marketing nem cookies publicitários. Por isso, não mostramos banner de consentimento. Se no futuro introduzirmos analytics ou cookies não essenciais, passaremos a pedir consentimento prévio, descreveremos as categorias e atualizaremos esta política."
+        },
+        "security": {
+          "title": "Segurança",
+          "body": "Aplicamos controlos de acesso no servidor, palavras-passe com hash gerido pelo Better Auth, TLS em produção e acesso restrito à base de dados. Nenhum sistema é totalmente isento de risco. Se detetares uma vulnerabilidade ou incidente, contacta-nos de imediato."
+        },
+        "rights": {
+          "title": "Os teus direitos",
+          "body": "Tens o direito de aceder, retificar, eliminar, limitar e opor-te ao tratamento, pedir a portabilidade e retirar consentimento quando aplicável. Podes exportar os teus dados e eliminar a conta em /account. Responderemos no prazo legal. Podes apresentar reclamação à CNPD — Comissão Nacional de Proteção de Dados.",
+          "items": [
+            "Acesso e portabilidade: descarrega uma cópia em /account.",
+            "Eliminação: usa a opção de eliminar conta em /account.",
+            "Retificação e outros pedidos: escreve para privacidade@capcapacity.pt."
+          ]
+        },
+        "changes": {
+          "title": "Alterações a esta política",
+          "body": "Podemos atualizar esta política para refletir mudanças no serviço ou na lei. Alterações materiais são comunicadas na plataforma ou por email. A data no topo indica a versão em vigor."
+        }
+      },
+      "contactTitle": "Contacto",
+      "contactBody": "Para exercer direitos ou esclarecer dúvidas de privacidade, escreve para privacidade@capcapacity.pt. Para questões gerais de utilização, consulta a página de ajuda.",
+      "helpCta": "Ir para a Ajuda"
+    },
+    "terms": {
+      "metaTitle": "Termos de utilização — CapCapacity",
+      "metaDescription": "Condições de utilização da CapCapacity: contas, publicações, contactos, uso aceitável e responsabilidade.",
+      "eyebrow": "Legal",
+      "title": "Termos de utilização",
+      "updated": "Última atualização: 22 de novembro de 2026",
+      "intro": "Estes termos regulam o acesso e a utilização da plataforma CapCapacity. Ao criar uma conta ou utilizar o serviço, aceitas estes termos. Se não concordares, não utilizes a plataforma.",
+      "sections": {
+        "object": {
+          "title": "Objeto do serviço",
+          "body": "A CapCapacity é uma plataforma B2B que liga empresas com capacidade industrial disponível a empresas que procuram essa capacidade. A plataforma facilita a descoberta, publicação e contacto; não é parte nos contratos celebrados entre empresas e não garante a qualidade, disponibilidade ou cumprimento das publicações."
+        },
+        "account": {
+          "title": "Conta e empresa",
+          "body": "Para publicar precisas de uma conta e de uma empresa. Deves fornecer informação verdadeira, manter as credenciais seguras e ser maior de idade com poderes para representar a empresa. No MVP, cada utilizador só pode pertencer a uma empresa. Podes eliminar a conta em /account."
+        },
+        "content": {
+          "title": "Conteúdo e publicações",
+          "body": "És responsável pelo conteúdo que publicas e por garantir que tens direitos para o fazer. As publicações devem descrever capacidade real e não podem induzir em erro, violar direitos de terceiros ou a lei. Podemos arquivar publicações que violem estes termos."
+        },
+        "contacts": {
+          "title": "Contactos e limites",
+          "body": "Os contactos profissionais estão protegidos. São partilhados com membros autorizados de empresas que tenham uma correspondência ativa. O plano gratuito permite 3 ofertas e 3 necessidades não arquivadas por empresa. Os contactos só podem ser usados para avaliar e negociar oportunidades legítimas; é proibido revender, fazer scraping ou enviar comunicações não solicitadas."
+        },
+        "acceptable": {
+          "title": "Uso aceitável",
+          "body": "Não podes:",
+          "items": [
+            "Publicar conteúdo falso, enganoso, ilícito ou que viole direitos de propriedade intelectual.",
+            "Tentar contornar autenticação, autorização, quotas ou limites de acesso.",
+            "Extrair dados em massa, fazer scraping ou automatizar pedidos sem autorização.",
+            "Introduzir malware, interferir com a segurança ou sobrecarregar a plataforma.",
+            "Assediar, ameaçar ou discriminar outras pessoas ou empresas.",
+            "Fazer-te passar por outra pessoa ou empresa."
+          ]
+        },
+        "moderation": {
+          "title": "Moderação e suspensão",
+          "body": "Podemos rever, arquivar ou ocultar conteúdo com um motivo registado e suspender contas que violem estes termos. A moderação é auditada com o administrador, a data e o motivo. Não monitorizamos previamente todas as publicações, pelo que a existência de conteúdo não implica aprovação."
+        },
+        "ip": {
+          "title": "Propriedade intelectual",
+          "body": "O conteúdo que publicas continua a ser teu. Concedes à CapCapacity uma licença não exclusiva para alojar, reproduzir e mostrar esse conteúdo na plataforma, pelo tempo necessário à prestação do serviço. A marca, o código e o design da plataforma pertencem à CapCapacity ou aos seus licenciantes."
+        },
+        "liability": {
+          "title": "Limitação de responsabilidade",
+          "body": "Na máxima medida permitida por lei, a plataforma é fornecida \"como está\". Não garantimos correspondências, negócios ou resultados. Não somos responsáveis por danos indiretos, perda de lucros ou atos de outros utilizadores. Nada nestes termos limita responsabilidade que não possa ser limitada por lei."
+        },
+        "changes": {
+          "title": "Alterações e cessação",
+          "body": "Podemos alterar o serviço e estes termos; alterações materiais serão comunicadas na plataforma ou por email. Podes cessar a utilização a qualquer momento. Podemos suspender ou terminar o acesso em caso de violação destes termos."
+        },
+        "law": {
+          "title": "Lei aplicável",
+          "body": "Estes termos regem-se pela lei portuguesa. Litígios são submetidos aos tribunais portugueses competentes, sem prejuízo de normas imperativas aplicáveis. Para questões sobre estes termos, contacta apoio@capcapacity.pt."
+        }
+      },
+      "contactTitle": "Contacto",
+      "contactBody": "Para dúvidas sobre estes termos, escreve para apoio@capcapacity.pt. Para questões de privacidade, consulta a política de privacidade.",
+      "helpCta": "Ir para a Ajuda"
+    }
+  }
+}

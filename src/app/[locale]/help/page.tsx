@@ -1,0 +1,23 @@
+import { getTranslations } from "next-intl/server";
+import { HelpContent } from "@/features/help/components/help-content";
+import { publicPageMetadata } from "@/lib/seo";
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Help" });
+
+  return publicPageMetadata({
+    locale,
+    path: "/help",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+  });
+}
+
+export default function HelpPage() {
+  return <HelpContent />;
+}

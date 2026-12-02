@@ -1,0 +1,286 @@
+@import "tailwindcss";
+
+/* O modo escuro não faz parte desta fase. O variant fica definido para que
+   `dark:` não passe a seguir automaticamente a preferência do sistema. */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Tipografia: display condensada para títulos, humanista para interface */
+  --font-sans:
+    var(--font-body-brand), ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading:
+    var(--font-display-brand), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display:
+    var(--font-display-brand), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --text-display: clamp(2.75rem, 6.2vw, 4rem);
+  --text-display--line-height: 0.96;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 600;
+  --text-h1: clamp(2.25rem, 4.4vw, 2.875rem);
+  --text-h1--line-height: 1.02;
+  --text-h1--letter-spacing: -0.01em;
+  --text-h1--font-weight: 600;
+  --text-h2: clamp(1.625rem, 2.6vw, 2rem);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.005em;
+  --text-h2--font-weight: 600;
+  --text-h3: 1.375rem;
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: 0em;
+  --text-h3--font-weight: 600;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.3;
+  --text-label--letter-spacing: 0.01em;
+  --text-label--font-weight: 600;
+
+  /* Superfícies e texto */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  /* Ações */
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-muted: var(--primary-muted);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-subtle: var(--accent-subtle);
+
+  /* Estados */
+  --color-success: var(--success);
+  --color-success-subtle: var(--success-subtle);
+  --color-warning: var(--warning);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-danger: var(--danger);
+  --color-danger-subtle: var(--danger-subtle);
+  --color-destructive: var(--danger);
+  --color-destructive-foreground: var(--primary-foreground);
+
+  /* Rodapé inverso */
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-footer-muted: var(--footer-muted);
+  --color-footer-border: var(--footer-border);
+
+  /* Linhas e foco */
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Gráficos */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Sidebar (reservado) */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Raios: escala curta e consistente (4 / 6 / 8 / 12 / 16) */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.25rem;
+  --radius-4xl: 1.5rem;
+
+  /* Sombras tintadas a grafite, nunca preto puro */
+  --shadow-xs: 0 1px 2px oklch(0.3 0.026 221 / 0.06);
+  --shadow-sm: 0 2px 8px -3px oklch(0.3 0.026 221 / 0.12);
+  --shadow-md: 0 16px 40px -24px oklch(0.3 0.026 221 / 0.3);
+}
+
+:root {
+  /* Primitivos: grafite, névoa, papel, teal e âmbar */
+  --paper: oklch(1 0 0);
+  --mist-50: oklch(0.967 0.004 157.2);
+  --mist-100: oklch(0.938 0.007 160.1);
+  --mist-200: oklch(0.893 0.011 167.8);
+  --mist-300: oklch(0.802 0.017 172.5);
+  --graphite-900: oklch(0.3 0.026 220.7);
+  --graphite-800: oklch(0.25 0.021 222.2);
+  --teal-500: oklch(0.48 0.07 189.8);
+  --teal-600: oklch(0.405 0.058 190.2);
+  --teal-100: oklch(0.898 0.021 185.5);
+  --amber-500: oklch(0.81 0.144 79.3);
+  --amber-700: oklch(0.473 0.095 76);
+  --green-600: oklch(0.48 0.077 162);
+  --red-600: oklch(0.501 0.178 28.7);
+  --slate-500: oklch(0.488 0.021 183.6);
+
+  /* Semânticos */
+  --background: var(--mist-50);
+  --foreground: var(--graphite-900);
+  --surface: var(--paper);
+  --surface-subtle: var(--mist-100);
+  --surface-inverse: var(--graphite-900);
+  --card: var(--paper);
+  --card-foreground: var(--foreground);
+  --popover: var(--paper);
+  --popover-foreground: var(--foreground);
+  --muted: var(--mist-100);
+  --muted-foreground: var(--slate-500);
+
+  --primary: var(--teal-500);
+  --primary-hover: var(--teal-600);
+  --primary-foreground: var(--paper);
+  --primary-muted: var(--teal-100);
+  --secondary: var(--mist-100);
+  --secondary-foreground: var(--foreground);
+  --accent: var(--amber-500);
+  --accent-foreground: var(--graphite-900);
+  --accent-subtle: oklch(0.966 0.025 86.9);
+
+  --success: var(--green-600);
+  --success-subtle: oklch(0.948 0.015 158.2);
+  --warning: var(--amber-700);
+  --warning-subtle: oklch(0.96 0.035 87.1);
+  --danger: var(--red-600);
+  --danger-subtle: oklch(0.947 0.019 25.6);
+
+  --footer: var(--graphite-900);
+  --footer-foreground: var(--mist-50);
+  --footer-muted: oklch(0.767 0.017 176.9);
+  --footer-border: oklch(1 0 0 / 0.14);
+
+  --border: var(--mist-200);
+  --border-strong: var(--mist-300);
+  --input: oklch(0.613 0.02 178.9);
+  --ring: var(--teal-500);
+
+  --chart-1: var(--teal-500);
+  --chart-2: var(--green-600);
+  --chart-3: var(--amber-500);
+  --chart-4: var(--graphite-900);
+  --chart-5: var(--slate-500);
+
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--surface-subtle);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  /* Ritmo e medidas */
+  --radius: 0.5rem;
+  --gutter: clamp(1.25rem, 4vw, 2rem);
+  --section-y: clamp(4.5rem, 8vw, 7rem);
+  --container-max: 78rem;
+  --header-height: 4.5rem;
+  --card-padding: 1.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-size: var(--text-body);
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      /* biome-ignore lint/complexity/noImportantStyles: reduced motion must override component transitions */
+      animation-duration: 0.01ms !important;
+      /* biome-ignore lint/complexity/noImportantStyles: reduced motion must override component animations */
+      animation-iteration-count: 1 !important;
+      /* biome-ignore lint/complexity/noImportantStyles: reduced motion must override component transitions */
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .label-tech {
+    font-size: var(--text-label);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    line-height: 1.3;
+    color: var(--muted-foreground);
+  }
+
+  /* Em superfícies inversas o anel de foco precisa de contraste próprio. */
+  .on-inverse {
+    --ring: var(--footer-foreground);
+  }
+
+  /* Grelha técnica usada apenas dentro do diagrama de fluxo, para alinhar
+     os blocos — não é decoração de fundo da página. */
+  .grid-paper {
+    background-image:
+      linear-gradient(to right, var(--border) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
