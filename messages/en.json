@@ -74,9 +74,10 @@
     "demandEyebrow": "Need capacity",
     "demandCta": "Find capacity",
     "purposeEyebrow": "Our purpose",
-    "purposeStatement": "Enable companies with idle capacity to generate revenue in low-demand periods, and companies with demand peaks to respond without new infrastructure.",
     "supplyNote": "Turn what sits idle into revenue.",
-    "demandNote": "Meet demand peaks without new infrastructure."
+    "demandNote": "Meet demand peaks without new infrastructure.",
+    "purposeStatementLead": "Enable companies with idle capacity to generate revenue in low-demand periods,",
+    "purposeStatementAccent": "and companies with demand peaks to respond without new infrastructure."
   },
   "LocaleSwitcher": {
     "label": "Language",

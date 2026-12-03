@@ -74,9 +74,10 @@
     "demandEyebrow": "Preciso de capacidade",
     "demandCta": "Encontrar capacidade",
     "purposeEyebrow": "O nosso propósito",
-    "purposeStatement": "Permitir que empresas rentabilizem capacidade parada em momentos de baixa procura e que empresas com picos de procura respondam sem investir em novas infraestruturas.",
     "supplyNote": "Rentabiliza o que está parado.",
-    "demandNote": "Responde a picos sem investir."
+    "demandNote": "Responde a picos sem investir.",
+    "purposeStatementLead": "Permitir que empresas rentabilizem capacidade parada em momentos de baixa procura",
+    "purposeStatementAccent": "e que empresas com picos de procura respondam sem investir em novas infraestruturas."
   },
   "LocaleSwitcher": {
     "label": "Idioma",

@@ -1,12 +1,5 @@
 import { cn } from "cn";
-import {
-  ArrowRight,
-  Factory,
-  Package,
-  TrendingUp,
-  Warehouse,
-  Wrench,
-} from "lucide-react";
+import { ArrowRight, Package, Warehouse, Wrench } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -127,69 +120,93 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="border-b border-border bg-background">
-        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="text-center">
-            <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
-            <h2 className="mt-6 text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-semibold tracking-[-0.012em] text-balance">
-              {t("purposeStatement")}
-            </h2>
-          </div>
+      <section className="relative overflow-hidden border-b border-footer-border bg-footer text-footer-foreground">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_45%,rgba(73,199,253,0.10),transparent_55%)]"
+        />
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 720 520"
+          fill="none"
+          className="pointer-events-none absolute top-1/2 right-[-10rem] hidden h-[42rem] w-[54rem] -translate-y-1/2 text-accent/20 lg:block"
+        >
+          <g stroke="currentColor" strokeWidth="1">
+            <path d="M76 360 L214 250 L342 304 L474 180 L640 244" />
+            <path d="M214 250 L268 112 L474 180" />
+            <path d="M342 304 L382 430 L560 392 L640 244" />
+            <path d="M474 180 L560 392" />
+            <path d="M76 360 L150 456 L382 430" />
+          </g>
+          <g fill="currentColor">
+            <circle cx="76" cy="360" r="5" />
+            <circle cx="214" cy="250" r="9" />
+            <circle cx="342" cy="304" r="5" />
+            <circle cx="474" cy="180" r="10" />
+            <circle cx="640" cy="244" r="5" />
+            <circle cx="268" cy="112" r="6" />
+            <circle cx="382" cy="430" r="6" />
+            <circle cx="560" cy="392" r="6" />
+            <circle cx="150" cy="456" r="4" />
+          </g>
+          <g fill="none" stroke="currentColor" strokeWidth="1" opacity="0.7">
+            <circle cx="474" cy="180" r="22" />
+            <circle cx="214" cy="250" r="18" />
+            <circle cx="560" cy="392" r="15" />
+          </g>
+        </svg>
 
-          <div className="mt-12 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
+        <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
+          <h2 className="mt-6 max-w-[60rem] text-[clamp(2rem,4vw,3rem)] leading-[1.08] font-semibold tracking-[-0.012em] text-balance text-footer-foreground">
+            {t("purposeStatementLead")}{" "}
+            <span className="text-accent">{t("purposeStatementAccent")}</span>
+          </h2>
+
+          <div className="mt-12 grid border-t border-footer-border sm:grid-cols-2">
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-8"
+              className="group flex items-start justify-between gap-6 py-6 sm:pr-12"
             >
-              <div className="flex items-center justify-between gap-4">
-                <span className="grid size-11 place-items-center rounded-md bg-accent/15 text-primary">
-                  <Factory
-                    aria-hidden="true"
-                    className="size-4"
-                    strokeWidth={1.6}
-                  />
+              <span>
+                <span className="label-tech text-footer-muted">
+                  {t("supplyEyebrow")}
                 </span>
+                <span className="mt-2 block font-heading text-2xl font-semibold text-footer-foreground">
+                  {t("supplyCta")}
+                </span>
+                <span className="mt-1 block text-sm text-footer-muted">
+                  {t("supplyNote")}
+                </span>
+              </span>
+              <span className="mt-1 grid size-10 shrink-0 place-items-center rounded-full border border-footer-foreground/20 text-accent transition-colors group-hover:border-accent/60 group-hover:bg-accent/10">
                 <ArrowRight
                   aria-hidden="true"
-                  className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
+                  className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
                 />
-              </div>
-              <p className="label-tech mt-6 text-accent-strong">
-                {t("supplyEyebrow")}
-              </p>
-              <span className="mt-2 font-heading text-[1.75rem] leading-tight font-semibold">
-                {t("supplyCta")}
-              </span>
-              <span className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">
-                {t("supplyNote")}
               </span>
             </a>
 
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-8"
+              className="group flex items-start justify-between gap-6 border-t border-footer-border py-6 sm:border-t-0 sm:border-l sm:pl-12"
             >
-              <div className="flex items-center justify-between gap-4">
-                <span className="grid size-11 place-items-center rounded-md bg-accent/15 text-primary">
-                  <TrendingUp
-                    aria-hidden="true"
-                    className="size-4"
-                    strokeWidth={1.6}
-                  />
+              <span>
+                <span className="label-tech text-footer-muted">
+                  {t("demandEyebrow")}
                 </span>
+                <span className="mt-2 block font-heading text-2xl font-semibold text-footer-foreground">
+                  {t("demandCta")}
+                </span>
+                <span className="mt-1 block text-sm text-footer-muted">
+                  {t("demandNote")}
+                </span>
+              </span>
+              <span className="mt-1 grid size-10 shrink-0 place-items-center rounded-full border border-footer-foreground/20 text-accent transition-colors group-hover:border-accent/60 group-hover:bg-accent/10">
                 <ArrowRight
                   aria-hidden="true"
-                  className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
+                  className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
                 />
-              </div>
-              <p className="label-tech mt-6 text-accent-strong">
-                {t("demandEyebrow")}
-              </p>
-              <span className="mt-2 font-heading text-[1.75rem] leading-tight font-semibold">
-                {t("demandCta")}
-              </span>
-              <span className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">
-                {t("demandNote")}
               </span>
             </a>
           </div>
