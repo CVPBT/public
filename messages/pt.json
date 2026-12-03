@@ -12,8 +12,6 @@
     "companyFallbackDescription": "Perfil desta empresa na CapCapacity, com ofertas e necessidades ativas para utilizadores autenticados.",
     "aboutTitle": "Sobre a CapCapacity",
     "aboutDescription": "Uma plataforma B2B que liga capacidade industrial disponível a empresas que precisam dela.",
-    "platformTitle": "Plataforma",
-    "platformDescription": "Produção CNC, armazenagem e equipamento: capacidade industrial organizada para ser comparada e partilhada.",
     "contactTitle": "Contacto",
     "contactDescription": "Fala com a equipa da CapCapacity."
   },
@@ -31,16 +29,17 @@
     "step2Body": "A plataforma compara os dados e mostra os fatores que sustentam cada correspondência.",
     "step3Title": "Contacta",
     "step3Body": "Os contactos são partilhados quando existe uma correspondência; a negociação é direta.",
-    "categoriesTitle": "Capacidade pronta a entrar em jogo.",
-    "categoriesBody": "Três categorias, os atributos que importam e uma plataforma feita para comparar.",
+    "categoriesTitleLead": "Capacidade pronta",
+    "categoriesTitleAccent": "a entrar em jogo.",
+    "categoriesBody": "Algumas das categorias da plataforma.",
     "cat1Name": "Produção CNC",
     "cat1Body": "Fresagem e torneamento para lotes pequenos e médios, com materiais e certificações indicados.",
     "cat2Name": "Armazenagem",
     "cat2Body": "Espaço de armazém por palete ou metro quadrado, incluindo temperatura controlada.",
     "cat3Name": "Equipamento",
     "cat3Body": "Máquinas e equipamento industrial disponíveis para aluguer, com disponibilidade e condições.",
-    "ctaTitle": "A capacidade que sobra pode ser a produção que falta.",
-    "ctaBody": "Cria uma conta para aceder ao mercado, publicar capacidade e encontrar correspondências.",
+    "ctaTitle": "Falamos de capacidade?",
+    "ctaBody": "Diz-nos o que precisas ou o que tens disponível.",
     "ctaPrimary": "Criar conta",
     "ctaSecondary": "Falar connosco",
     "aboutEyebrow": "Sobre a CapCapacity",
@@ -55,7 +54,6 @@
     "useCase2Body": "Um armazém com temperatura controlada tem espaço livre. Pode disponibilizá-lo a quem precisa de stock sazonal.",
     "useCase3Title": "Equipamento para um pico",
     "useCase3Body": "Uma empresa precisa de capacidade de embalagem durante um pico. Pode encontrar equipamento e capacidade sem comprar.",
-    "platformCta": "Ver a plataforma",
     "cat1Tag1": "Fresagem",
     "cat1Tag2": "Torneamento",
     "cat1Tag3": "ISO 9001",
@@ -65,7 +63,6 @@
     "cat3Tag1": "Aluguer",
     "cat3Tag2": "Disponibilidade",
     "cat3Tag3": "Condições",
-    "cat1Kicker": "Produção",
     "heroTitleLine1": "A rede que potencia",
     "heroTitleLine2Lead": "a",
     "heroTitleLine2Accent": "produtividade.",
@@ -76,8 +73,8 @@
     "purposeEyebrow": "Missão",
     "supplyNote": "Rentabiliza o que está parado.",
     "demandNote": "Responde a picos sem investir.",
-    "missionSupplyAction": "Quero publicar capacidade",
-    "missionDemandAction": "Quero encontrar capacidade",
+    "missionSupplyAction": "Publicar capacidade",
+    "missionDemandAction": "Encontrar capacidade",
     "missionStatementLead": "Permitir que empresas com capacidade parada",
     "missionStatementAccent1": "gerem receita ao partilhar os seus recursos",
     "missionStatementMiddle": ", e que empresas com picos de procura",
@@ -107,6 +104,15 @@
     "howTitleAccent": "Publique a sua.",
     "useCase4Title": "Rentabilizar a baixa procura",
     "useCase4Body": "Uma empresa com quebra sazonal de encomendas disponibiliza a linha de produção parada e transforma custos fixos em receita.",
+    "whyLead": "Capacidade parada de um lado. Procura do outro. A CapCapacity faz a ponte.",
+    "whyIdleLabel": "Capacidade parada",
+    "whyIdleBody": "Máquinas, turnos, armazém e equipamento que não estão a ser usados ao máximo.",
+    "whyDemandLabel": "Procura dispersa",
+    "whyDemandBody": "Empresas que precisam exatamente desses recursos, mas não sabem onde os encontrar.",
+    "whyPlaceLabel": "Um só lugar",
+    "whyPlaceBody": "Organizamos oferta e procura e comparamos os atributos técnicos.",
+    "whySupply": "Capacidade",
+    "whyDemand": "Procura",
     "useCasesEyebrow": "Na prática"
   },
   "LocaleSwitcher": {
@@ -135,9 +141,7 @@
     "matches": "Correspondências",
     "publish": "Publicar",
     "about": "Sobre",
-    "platform": "Plataforma",
-    "contact": "Contacto",
-    "faq": "FAQ"
+    "contact": "Contacto"
   },
   "Footer": {
     "tagline": "Plataforma B2B para partilha de capacidade industrial.",
@@ -150,58 +154,6 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "company": "Empresa"
-  },
-  "Help": {
-    "metaTitle": "Perguntas frequentes — CapCapacity",
-    "metaDescription": "Respostas às perguntas mais comuns sobre conta, empresas, publicações, correspondências e privacidade na CapCapacity.",
-    "eyebrow": "FAQ",
-    "title": "Perguntas frequentes",
-    "intro": "Respostas curtas às dúvidas mais comuns. Se não encontrares o que precisas, fala connosco.",
-    "faq": {
-      "account": {
-        "question": "Como crio uma conta e uma empresa?",
-        "answer": "Cria conta em /sign-up e indica o nome da empresa no onboarding. No MVP, cada utilizador pertence a uma única empresa. Podes completar o perfil da empresa em /company/profile."
-      },
-      "publish": {
-        "question": "Como publico uma oferta ou necessidade?",
-        "answer": "Em /company/offers ou /company/needs, escolhe a categoria e preenche os atributos obrigatórios. Podes guardar como rascunho ou publicar como ativa. O plano gratuito permite 3 ofertas e 3 necessidades não arquivadas por empresa."
-      },
-      "contacts": {
-        "question": "Porque não vejo os contactos de uma empresa?",
-        "answer": "Os contactos são partilhados através das correspondências. Os membros de empresas com uma correspondência ativa veem os dados de contacto da contraparte diretamente nas Correspondências. O contacto deve ser usado apenas para avaliar a oportunidade."
-      },
-      "matches": {
-        "question": "Como funcionam as correspondências?",
-        "answer": "As correspondências são calculadas no servidor a partir da categoria, atributos e estado das publicações. Mostram compatibilidade, cobertura e confiança, mas são sugestões: não garantem que o negócio se concretize."
-      },
-      "archive": {
-        "question": "O que acontece quando uma publicação é arquivada?",
-        "answer": "Deixa de aparecer no mercado e não pode receber novos contactos. Os dados mantêm-se associados à empresa e o histórico de contactos é preservado. Podes criar uma nova publicação quando precisares."
-      },
-      "data": {
-        "question": "Como exporto ou elimino os meus dados?",
-        "answer": "Em /account podes descarregar um ficheiro JSON com os teus dados e eliminar a conta. Se fores o último membro da empresa, a empresa e as publicações associadas também são eliminadas. Consulta a política de privacidade para prazos de conservação."
-      },
-      "cookies": {
-        "question": "A plataforma usa cookies ou analytics?",
-        "answer": "Apenas cookies essenciais: sessão autenticada e preferência de idioma. Não usamos analytics, pixels de marketing nem cookies publicitários, por isso não existe banner de consentimento."
-      },
-      "moderation": {
-        "question": "Como reporto uma publicação ou comportamento abusivo?",
-        "answer": "Escreve para apoio@capcapacity.pt com a ligação da publicação, uma descrição do problema e, se possível, capturas de ecrã. A moderação pode arquivar conteúdo com um motivo registado na auditoria."
-      }
-    },
-    "contactTitle": "Contactos",
-    "contactBody": "Respondemos normalmente em até 2 dias úteis. Inclui o email da tua conta e a ligação da página, quando aplicável.",
-    "supportLabel": "Apoio geral",
-    "supportEmail": "apoio@capcapacity.pt",
-    "privacyLabel": "Privacidade e dados",
-    "privacyEmail": "privacidade@capcapacity.pt",
-    "responseTime": "Horário de resposta: dias úteis, até 2 dias.",
-    "legalLinksTitle": "Documentos legais",
-    "privacyLink": "Política de privacidade",
-    "termsLink": "Termos de utilização",
-    "accountCta": "Gerir conta e dados"
   },
   "Legal": {
     "privacy": {
@@ -276,8 +228,7 @@
         }
       },
       "contactTitle": "Contacto",
-      "contactBody": "Para exercer direitos ou esclarecer dúvidas de privacidade, escreve para privacidade@capcapacity.pt. Para questões gerais de utilização, consulta a página de ajuda.",
-      "helpCta": "Ir para a Ajuda"
+      "contactBody": "Para exercer direitos ou esclarecer dúvidas de privacidade, escreve para privacidade@capcapacity.pt. Para questões gerais de utilização, consulta a página de ajuda."
     },
     "terms": {
       "metaTitle": "Termos de utilização — CapCapacity",
@@ -301,7 +252,7 @@
         },
         "contacts": {
           "title": "Contactos e limites",
-          "body": "Os contactos profissionais estão protegidos. São partilhados com membros autorizados de empresas que tenham uma correspondência ativa. O plano gratuito permite 3 ofertas e 3 necessidades não arquivadas por empresa. Os contactos só podem ser usados para avaliar e negociar oportunidades legítimas; é proibido revender, fazer scraping ou enviar comunicações não solicitadas."
+          "body": "Os contactos profissionais estão protegidos. São partilhados com membros autorizados de empresas que tenham uma correspondência ativa. A criação de conta e a publicação são gratuitas; a CapCapacity cobra apenas uma pequena comissão quando um negócio se concretiza. Os contactos só podem ser usados para avaliar e negociar oportunidades legítimas; é proibido revender, fazer scraping ou enviar comunicações não solicitadas."
         },
         "acceptable": {
           "title": "Uso aceitável",
@@ -337,8 +288,7 @@
         }
       },
       "contactTitle": "Contacto",
-      "contactBody": "Para dúvidas sobre estes termos, escreve para apoio@capcapacity.pt. Para questões de privacidade, consulta a política de privacidade.",
-      "helpCta": "Ir para a Ajuda"
+      "contactBody": "Para dúvidas sobre estes termos, escreve para apoio@capcapacity.pt. Para questões de privacidade, consulta a política de privacidade."
     }
   },
   "About": {
@@ -365,59 +315,53 @@
     "ctaSecondary": "Falar connosco",
     "valuesIntro": "O que nos guia quando organizamos oferta e procura."
   },
-  "Platform": {
-    "eyebrow": "Plataforma",
-    "title": "Capacidade industrial organizada para ser comparada.",
-    "intro": "A plataforma transforma capacidade disponível em publicações com atributos técnicos, para que possas perceber rapidamente se serve o que precisas.",
-    "categoriesTitle": "O que podes partilhar ou encontrar",
-    "categoriesBody": "Três categorias para começar; cada uma com os atributos que importam.",
-    "cncTitle": "Produção CNC",
-    "cncBody": "Fresagem e torneamento para lotes pequenos e médios.",
-    "cncPoint1": "Tipo de produção, materiais e capacidade mensal",
-    "cncPoint2": "Certificações e quantidade mínima",
-    "cncPoint3": "Disponibilidade e janela de produção",
-    "storageTitle": "Armazenagem",
-    "storageBody": "Espaço de armazém por palete ou metro quadrado.",
-    "storagePoint1": "Tipo de armazenagem e área disponível",
-    "storagePoint2": "Temperatura controlada e certificações",
-    "storagePoint3": "Disponibilidade e condições",
-    "equipmentTitle": "Equipamento",
-    "equipmentBody": "Máquinas e equipamento industrial para alugar.",
-    "equipmentPoint1": "Tipo de equipamento",
-    "equipmentPoint2": "Disponibilidade e duração",
-    "equipmentPoint3": "Condições e contacto",
-    "matchTitle": "Correspondências explicadas",
-    "matchBody": "Comparamos a tua oferta com as necessidades de outras empresas e mostramos os fatores que sustentam cada resultado: compatibilidade, cobertura e dados em falta.",
-    "contactTitle": "Contacto só quando faz sentido",
-    "contactBody": "Os contactos profissionais são partilhados através das correspondências, não ficam expostos no mercado.",
-    "availabilityTitle": "Disponibilidade estruturada",
-    "availabilityBody": "Indica se a capacidade é imediata, tem prazo de arranque ou uma janela de datas. Assim é mais fácil planear.",
-    "ctaTitle": "Queres ver a plataforma por dentro?",
-    "ctaBody": "Cria conta para publicar capacidade ou fala connosco para uma demonstração.",
-    "ctaPrimary": "Criar conta",
-    "ctaSecondary": "Falar connosco",
-    "featuresTitle": "O que a plataforma acrescenta",
-    "featuresBody": "Menos pesquisa dispersa, mais contexto para decidir."
-  },
   "Contact": {
     "eyebrow": "Contacto",
     "title": "Falamos de capacidade?",
-    "intro": "Diz-nos o que precisas ou o que tens disponível. Respondemos em dias úteis.",
+    "intro": "Diz-nos o que precisas ou o que tens disponível.",
     "generalTitle": "Apoio geral",
     "generalBody": "Para dúvidas sobre a plataforma, publicação ou correspondências.",
     "generalEmail": "apoio@capcapacity.pt",
     "privacyTitle": "Privacidade e dados",
     "privacyBody": "Para exercer os teus direitos ou esclarecer questões de privacidade.",
     "privacyEmail": "privacidade@capcapacity.pt",
-    "responseTime": "Respondemos normalmente em até 2 dias úteis.",
     "accountTitle": "Já tens conta?",
     "accountBody": "Entra na app para gerir publicações e correspondências.",
     "accountCta": "Abrir a app",
     "signUpTitle": "Ainda não tens conta?",
     "signUpBody": "Cria conta para aceder ao mercado e publicar capacidade.",
     "signUpCta": "Criar conta",
-    "emailSubject": "Contacto a partir do site",
-    "helpCta": "Consultar a ajuda"
+    "emailSubject": "Contacto a partir do site"
+  },
+  "HomeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Perguntas frequentes",
+    "items": {
+      "matches": {
+        "question": "Como funcionam as correspondências?",
+        "answer": "O nosso algoritmo cruza categoria, atributos e disponibilidade para encontrar o match ideal para cada situação. Mostramos os fatores que sustentam cada correspondência."
+      },
+      "privacy": {
+        "question": "Quem pode ver os dados da minha empresa?",
+        "answer": "Só utilizadores com sessão iniciada veem as publicações e o perfil da empresa. Os contactos ficam reservados a empresas com uma correspondência contigo."
+      },
+      "access": {
+        "question": "Preciso de conta para ver o mercado?",
+        "answer": "Sim. O mercado é reservado a empresas com conta; criar conta é gratuito."
+      },
+      "pricing": {
+        "question": "Quanto custa usar a plataforma?",
+        "answer": "Criar conta e aceder ao mercado é gratuito; só cobramos uma pequena comissão quando um negócio se concretiza."
+      },
+      "both": {
+        "question": "Posso publicar ofertas e necessidades ao mesmo tempo?",
+        "answer": "Sim. Podes ter ofertas de capacidade disponível e necessidades de capacidade na mesma empresa. Cada publicação é independente."
+      },
+      "team": {
+        "question": "A plataforma suporta equipas?",
+        "answer": "Sim. Várias pessoas podem gerir o espaço da empresa, publicar ofertas e necessidades e acompanhar correspondências, cada uma com o seu próprio acesso."
+      }
+    }
   },
   "MatchPreview": {
     "windowTitle": "Correspondência",

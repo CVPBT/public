@@ -35,18 +35,12 @@ async function SiteFooter() {
             <Link href="/#how-it-works" className={footerLink}>
               {nav("howItWorks")}
             </Link>
-            <Link href={routes.platform} className={footerLink}>
-              {nav("platform")}
-            </Link>
           </nav>
 
           <nav aria-label={t("company")} className="flex flex-col gap-2.5">
             <h2 className="font-sans text-[0.8125rem] font-semibold tracking-normal text-footer-foreground">
               {t("company")}
             </h2>
-            <Link href={routes.help} className={footerLink}>
-              {nav("faq")}
-            </Link>
             <Link href={routes.contact} className={footerLink}>
               {nav("contact")}
             </Link>

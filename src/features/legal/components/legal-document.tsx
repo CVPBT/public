@@ -3,7 +3,6 @@
 import { Scale } from "lucide-react";
 import { useTranslations } from "next-intl";
 import type { LegalSection } from "@/features/legal/sections";
-import { Link } from "@/i18n/navigation";
 
 function Paragraphs({ text }: { text: string }) {
   return (
@@ -79,12 +78,6 @@ function LegalDocument({
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
           {t("contactBody")}
         </p>
-        <Link
-          href="/help"
-          className="mt-4 inline-flex text-sm font-medium text-primary underline-offset-4 hover:underline"
-        >
-          {t("helpCta")}
-        </Link>
       </footer>
     </article>
   );

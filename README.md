@@ -31,7 +31,6 @@ Em produção, `NEXT_PUBLIC_SITE_URL` deve ser `https://capcapacity.com` e
 | Rota | Conteúdo |
 |---|---|
 | `/pt` / `/en` | Landing page |
-| `/pt/help` / `/en/help` | Ajuda |
 | `/pt/legal/privacidade` | Privacidade |
 | `/pt/legal/termos` | Termos |
 | `/en/legal/privacy` | Privacy |

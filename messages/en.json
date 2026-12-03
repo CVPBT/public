@@ -12,8 +12,6 @@
     "companyFallbackDescription": "Company profile on CapCapacity, with active offers and needs for signed-in users.",
     "aboutTitle": "About CapCapacity",
     "aboutDescription": "A B2B platform connecting available industrial capacity with the companies that need it.",
-    "platformTitle": "Platform",
-    "platformDescription": "CNC production, storage and equipment: industrial capacity organised for comparison and sharing.",
     "contactTitle": "Contact",
     "contactDescription": "Talk to the CapCapacity team."
   },
@@ -31,16 +29,17 @@
     "step2Body": "The platform compares the details and explains the factors behind each match.",
     "step3Title": "Connect",
     "step3Body": "Contact details are shared when a match exists; companies negotiate directly.",
-    "categoriesTitle": "Capacity ready to get to work.",
-    "categoriesBody": "Three categories, the attributes that matter and a platform built for comparison.",
+    "categoriesTitleLead": "Capacity ready",
+    "categoriesTitleAccent": "to get to work.",
+    "categoriesBody": "Some of the platform's categories.",
     "cat1Name": "CNC production",
     "cat1Body": "Milling and turning for small and medium batches, with materials and certifications listed.",
     "cat2Name": "Storage",
     "cat2Body": "Warehouse space by pallet or square metre, including temperature-controlled areas.",
     "cat3Name": "Equipment",
     "cat3Body": "Industrial machines and equipment available for rent, with availability and terms.",
-    "ctaTitle": "Unused capacity can become the production another company needs.",
-    "ctaBody": "Create an account to enter the market, publish capacity and find compatible opportunities.",
+    "ctaTitle": "Shall we talk capacity?",
+    "ctaBody": "Tell us what you need or what you have available.",
     "ctaPrimary": "Create account",
     "ctaSecondary": "Talk to us",
     "aboutEyebrow": "About CapCapacity",
@@ -55,7 +54,6 @@
     "useCase2Body": "A temperature-controlled warehouse has free space. It can make it available to a company with seasonal stock.",
     "useCase3Title": "Equipment for a peak",
     "useCase3Body": "A company needs packaging capacity during a peak. It can find equipment and capacity without buying.",
-    "platformCta": "See the platform",
     "cat1Tag1": "Milling",
     "cat1Tag2": "Turning",
     "cat1Tag3": "ISO 9001",
@@ -65,7 +63,6 @@
     "cat3Tag1": "Rental",
     "cat3Tag2": "Availability",
     "cat3Tag3": "Terms",
-    "cat1Kicker": "Production",
     "heroTitleLine1": "The network behind",
     "heroTitleLine2Lead": "better",
     "heroTitleLine2Accent": "productivity.",
@@ -76,8 +73,8 @@
     "purposeEyebrow": "Our mission",
     "supplyNote": "Turn what sits idle into revenue.",
     "demandNote": "Meet demand peaks without new infrastructure.",
-    "missionSupplyAction": "I want to publish capacity",
-    "missionDemandAction": "I want to find capacity",
+    "missionSupplyAction": "Publish capacity",
+    "missionDemandAction": "Find capacity",
     "missionStatementLead": "Enable businesses with idle capacity to",
     "missionStatementAccent1": "generate revenue by sharing their resources",
     "missionStatementMiddle": ", and businesses with demand peaks to",
@@ -107,6 +104,15 @@
     "howTitleAccent": "Publish yours.",
     "useCase4Title": "Revenue from low demand",
     "useCase4Body": "A company with a seasonal drop in orders makes its idle production line available and turns fixed costs into revenue.",
+    "whyLead": "Idle capacity on one side. Demand on the other. CapCapacity bridges the two.",
+    "whyIdleLabel": "Idle capacity",
+    "whyIdleBody": "Machines, shifts, warehouse space and equipment that are not being fully used.",
+    "whyDemandLabel": "Scattered demand",
+    "whyDemandBody": "Companies that need exactly those resources but do not know where to find them.",
+    "whyPlaceLabel": "One place",
+    "whyPlaceBody": "We organise supply and demand and compare the technical attributes.",
+    "whySupply": "Capacity",
+    "whyDemand": "Demand",
     "useCasesEyebrow": "In practice"
   },
   "LocaleSwitcher": {
@@ -135,9 +141,7 @@
     "matches": "Matches",
     "publish": "Publish",
     "about": "About",
-    "platform": "Platform",
-    "contact": "Contact",
-    "faq": "FAQ"
+    "contact": "Contact"
   },
   "Footer": {
     "tagline": "B2B platform for sharing industrial capacity.",
@@ -150,58 +154,6 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "company": "Company"
-  },
-  "Help": {
-    "metaTitle": "Frequently asked questions — CapCapacity",
-    "metaDescription": "Answers to common questions about accounts, companies, listings, matches and privacy on CapCapacity.",
-    "eyebrow": "FAQ",
-    "title": "Frequently asked questions",
-    "intro": "Short answers to the most common questions. If you cannot find what you need, talk to us.",
-    "faq": {
-      "account": {
-        "question": "How do I create an account and a company?",
-        "answer": "Create an account at /sign-up and enter your company name during onboarding. In the MVP, each user belongs to a single company. You can complete the company profile at /company/profile."
-      },
-      "publish": {
-        "question": "How do I publish an offer or need?",
-        "answer": "At /company/offers or /company/needs, choose a category and fill in the required attributes. You can save a draft or publish it as active. The free plan allows 3 offers and 3 non-archived needs per company."
-      },
-      "contacts": {
-        "question": "Why can't I see a company's contacts?",
-        "answer": "Contacts are shared through matches. Members of companies with an active match can see the counterpart's contact details directly in Matches. Contacts must only be used to evaluate the opportunity."
-      },
-      "matches": {
-        "question": "How do matches work?",
-        "answer": "Matches are calculated on the server from listing category, attributes and status. They show compatibility, coverage and confidence, but they are suggestions: they do not guarantee that a deal will happen."
-      },
-      "archive": {
-        "question": "What happens when a listing is archived?",
-        "answer": "It disappears from the marketplace and cannot receive new contacts. Data remains associated with the company and contact history is preserved. You can create a new listing when needed."
-      },
-      "data": {
-        "question": "How do I export or delete my data?",
-        "answer": "At /account you can download a JSON file with your data and delete your account. If you are the last member of the company, the company and its listings are also deleted. See the privacy policy for retention periods."
-      },
-      "cookies": {
-        "question": "Does the platform use cookies or analytics?",
-        "answer": "Only essential cookies: authenticated session and language preference. We do not use analytics, marketing pixels or advertising cookies, so there is no consent banner."
-      },
-      "moderation": {
-        "question": "How do I report a listing or abusive behaviour?",
-        "answer": "Write to apoio@capcapacity.pt with the listing link, a description of the problem and screenshots if possible. Moderation can archive content with a reason recorded in the audit trail."
-      }
-    },
-    "contactTitle": "Contacts",
-    "contactBody": "We usually reply within 2 business days. Include your account email and the page link where applicable.",
-    "supportLabel": "General support",
-    "supportEmail": "apoio@capcapacity.pt",
-    "privacyLabel": "Privacy and data",
-    "privacyEmail": "privacidade@capcapacity.pt",
-    "responseTime": "Response hours: business days, within 2 days.",
-    "legalLinksTitle": "Legal documents",
-    "privacyLink": "Privacy policy",
-    "termsLink": "Terms of use",
-    "accountCta": "Manage account and data"
   },
   "Legal": {
     "privacy": {
@@ -276,8 +228,7 @@
         }
       },
       "contactTitle": "Contact",
-      "contactBody": "To exercise your rights or ask privacy questions, write to privacidade@capcapacity.pt. For general help, see the help page.",
-      "helpCta": "Go to Help"
+      "contactBody": "To exercise your rights or ask privacy questions, write to privacidade@capcapacity.pt. For general help, see the help page."
     },
     "terms": {
       "metaTitle": "Terms of use — CapCapacity",
@@ -301,7 +252,7 @@
         },
         "contacts": {
           "title": "Contacts and limits",
-          "body": "Professional contacts are protected. They are shared with authorised members of companies that have an active match. The free plan allows 3 offers and 3 non-archived needs per company. Contacts must only be used to evaluate and negotiate legitimate opportunities; reselling, scraping or sending unsolicited communications is prohibited."
+          "body": "Professional contacts are protected. They are shared with authorised members of companies that have an active match. Creating an account and publishing are free; CapCapacity only charges a small commission when a deal is completed. Contacts must only be used to evaluate and negotiate legitimate opportunities; reselling, scraping or sending unsolicited communications is prohibited."
         },
         "acceptable": {
           "title": "Acceptable use",
@@ -337,8 +288,7 @@
         }
       },
       "contactTitle": "Contact",
-      "contactBody": "For questions about these terms, write to apoio@capcapacity.pt. For privacy matters, see the privacy policy.",
-      "helpCta": "Go to Help"
+      "contactBody": "For questions about these terms, write to apoio@capcapacity.pt. For privacy matters, see the privacy policy."
     }
   },
   "About": {
@@ -365,59 +315,53 @@
     "ctaSecondary": "Talk to us",
     "valuesIntro": "What guides us when we organise supply and demand."
   },
-  "Platform": {
-    "eyebrow": "Platform",
-    "title": "Industrial capacity organised for comparison.",
-    "intro": "The platform turns available capacity into listings with technical attributes, so you can quickly see whether it fits what you need.",
-    "categoriesTitle": "What you can share or find",
-    "categoriesBody": "Three categories to start with; each one with the attributes that matter.",
-    "cncTitle": "CNC production",
-    "cncBody": "Milling and turning for small and medium batches.",
-    "cncPoint1": "Production type, materials and monthly capacity",
-    "cncPoint2": "Certifications and minimum order quantity",
-    "cncPoint3": "Availability and production window",
-    "storageTitle": "Storage",
-    "storageBody": "Warehouse space by pallet or square metre.",
-    "storagePoint1": "Storage type and available area",
-    "storagePoint2": "Temperature control and certifications",
-    "storagePoint3": "Availability and terms",
-    "equipmentTitle": "Equipment",
-    "equipmentBody": "Industrial machines and equipment for rent.",
-    "equipmentPoint1": "Equipment type",
-    "equipmentPoint2": "Availability and duration",
-    "equipmentPoint3": "Terms and contact",
-    "matchTitle": "Explained matches",
-    "matchBody": "We compare your offer with other companies’ needs and show the factors behind every result: compatibility, coverage and missing data.",
-    "contactTitle": "Contact only when it makes sense",
-    "contactBody": "Professional contacts are shared through matches, not exposed in the market.",
-    "availabilityTitle": "Structured availability",
-    "availabilityBody": "State whether capacity is immediate, has a lead time or a date window. Planning becomes easier.",
-    "ctaTitle": "Want to see the platform from the inside?",
-    "ctaBody": "Create an account to publish capacity or talk to us for a demo.",
-    "ctaPrimary": "Create account",
-    "ctaSecondary": "Talk to us",
-    "featuresTitle": "What the platform adds",
-    "featuresBody": "Less scattered research, more context to decide."
-  },
   "Contact": {
     "eyebrow": "Contact",
     "title": "Shall we talk capacity?",
-    "intro": "Tell us what you need or what you have available. We reply on business days.",
+    "intro": "Tell us what you need or what you have available.",
     "generalTitle": "General support",
     "generalBody": "For questions about the platform, publishing or matches.",
     "generalEmail": "apoio@capcapacity.pt",
     "privacyTitle": "Privacy and data",
     "privacyBody": "To exercise your rights or clarify privacy questions.",
     "privacyEmail": "privacidade@capcapacity.pt",
-    "responseTime": "We usually reply within 2 business days.",
     "accountTitle": "Already have an account?",
     "accountBody": "Sign in to manage your listings and matches.",
     "accountCta": "Open the app",
     "signUpTitle": "No account yet?",
     "signUpBody": "Create an account to access the market and publish capacity.",
     "signUpCta": "Create account",
-    "emailSubject": "Website contact",
-    "helpCta": "Visit the help centre"
+    "emailSubject": "Website contact"
+  },
+  "HomeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "items": {
+      "matches": {
+        "question": "How do matches work?",
+        "answer": "Our algorithm compares category, attributes and availability to find the ideal match for each situation. We show the factors behind each match."
+      },
+      "privacy": {
+        "question": "Who can see my company details?",
+        "answer": "Only signed-in users can see your listings and company profile. Contacts are shared only with companies that have a match with you."
+      },
+      "access": {
+        "question": "Do I need an account to see the market?",
+        "answer": "Yes. The market is reserved for companies with an account, and creating one is free."
+      },
+      "pricing": {
+        "question": "How much does it cost to use the platform?",
+        "answer": "Creating an account and accessing the market is free; we only charge a small commission when a deal is completed."
+      },
+      "both": {
+        "question": "Can I publish offers and needs at the same time?",
+        "answer": "Yes. You can have offers of available capacity and needs for capacity in the same company. Each listing is independent."
+      },
+      "team": {
+        "question": "Does the platform support teams?",
+        "answer": "Yes. Multiple people can manage the company space, publish offers and needs, and follow matches, each with their own access."
+      }
+    }
   },
   "MatchPreview": {
     "windowTitle": "Match",

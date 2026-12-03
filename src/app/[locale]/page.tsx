@@ -1,7 +1,9 @@
 import { cn } from "cn";
 import {
   ArrowRight,
+  ChevronDown,
   CircleDollarSign,
+  Factory,
   Mail,
   UserRound,
   Warehouse,
@@ -18,11 +20,19 @@ import { StartCtas } from "@/components/shared/start-ctas";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
-import { siteRoutes } from "@/lib/site-routes";
 
 type Props = {
   params: Promise<{ locale: string }>;
 };
+
+const faqIds = [
+  "pricing",
+  "access",
+  "team",
+  "both",
+  "matches",
+  "privacy",
+] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -38,9 +48,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function HomePage() {
   const t = await getTranslations("HomePage");
+  const faq = await getTranslations("HomeFaq");
   const contact = await getTranslations("Contact");
+  const about = await getTranslations("About");
   const locale = await getLocale();
-  const routes = siteRoutes(locale);
 
   const useCases = [
     {
@@ -151,6 +162,74 @@ export default async function HomePage() {
         </div>
       </section>
 
+      <section className="border-b border-border bg-surface">
+        <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <h2 className="text-h2">{about("storyTitle")}</h2>
+            <p className="mt-4 max-w-[40ch] text-lg leading-relaxed text-muted-foreground">
+              {t("whyLead")}
+            </p>
+
+            <div
+              aria-hidden="true"
+              className="mt-10 flex max-w-[26rem] items-start justify-between gap-2 sm:gap-3"
+            >
+              <div className="flex flex-col items-center gap-3">
+                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface-subtle text-primary sm:size-14">
+                  <Factory className="size-5" strokeWidth={1.6} />
+                </span>
+                <span className="text-xs font-medium text-muted-foreground sm:text-sm">
+                  {t("whySupply")}
+                </span>
+              </div>
+
+              <span className="mt-6 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-7" />
+
+              <div className="flex flex-col items-center gap-3">
+                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface shadow-xs sm:size-14">
+                  <Image
+                    src="/brand/logo.png"
+                    alt=""
+                    width={36}
+                    height={36}
+                    className="size-8 rounded-md sm:size-9"
+                  />
+                </span>
+                <span className="text-xs font-medium text-foreground sm:text-sm">
+                  CapCapacity
+                </span>
+              </div>
+
+              <span className="mt-6 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-7" />
+
+              <div className="flex flex-col items-center gap-3">
+                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface-subtle text-primary sm:size-14">
+                  <Factory className="size-5" strokeWidth={1.6} />
+                </span>
+                <span className="text-xs font-medium text-muted-foreground sm:text-sm">
+                  {t("whyDemand")}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div className="divide-y divide-border">
+            {[
+              { label: t("whyIdleLabel"), body: t("whyIdleBody") },
+              { label: t("whyDemandLabel"), body: t("whyDemandBody") },
+              { label: t("whyPlaceLabel"), body: t("whyPlaceBody") },
+            ].map((item) => (
+              <div key={item.label} className="py-6 first:pt-0 last:pb-0">
+                <h3 className="text-h3">{item.label}</h3>
+                <p className="mt-2 max-w-[38ch] text-base leading-relaxed text-muted-foreground">
+                  {item.body}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <HowItWorks />
 
       <section className="border-b border-border bg-surface-subtle">
@@ -204,41 +283,29 @@ export default async function HomePage() {
       <StartCtas />
 
       <section className="border-b border-border bg-background">
-        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div className="max-w-[54ch]">
-              <h2 className="text-h1">{t("categoriesTitle")}</h2>
-              <p className="mt-3 max-w-[52ch] text-muted-foreground">
-                {t("categoriesBody")}
-              </p>
-            </div>
-            <Link
-              href={routes.platform}
-              className="inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
-            >
-              {t("platformCta")}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </Link>
+        <div className="mx-auto max-w-[82rem] px-5 py-16 sm:px-8 sm:py-20 lg:py-10">
+          <div>
+            <h2 className="text-h1">
+              {t("categoriesTitleLead")}{" "}
+              <span className="text-primary">{t("categoriesTitleAccent")}</span>
+            </h2>
+            <p className="mt-4 max-w-[48ch] text-lg leading-relaxed text-muted-foreground">
+              {t("categoriesBody")}
+            </p>
           </div>
 
-          <div className="mt-10 grid gap-4 lg:grid-cols-12">
-            <Link
-              href={routes.platform}
-              className="group relative min-h-[26rem] overflow-hidden rounded-xl border border-border bg-footer lg:col-span-7 lg:row-span-2 lg:min-h-[27rem]"
-            >
+          <div className="mt-8 grid gap-4 lg:grid-cols-12">
+            <div className="relative min-h-[26rem] overflow-hidden rounded-xl border border-border bg-footer lg:col-span-7 lg:row-span-2 lg:min-h-[27rem]">
               <Image
                 src="/images/cnc-machining.webp"
                 alt={t("imageAlt")}
                 fill
                 sizes="(min-width: 1024px) 56vw, 100vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-[1.03] motion-reduce:transition-none"
+                className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-footer via-footer/45 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
-                <p className="font-mono text-[10px] tracking-[0.12em] text-accent uppercase">
-                  01 / {t("cat1Kicker")}
-                </p>
-                <h3 className="mt-2 font-heading text-3xl font-semibold text-footer-foreground sm:text-4xl">
+                <h3 className="font-heading text-3xl font-semibold text-footer-foreground sm:text-4xl">
                   {t("cat1Name")}
                 </h3>
                 <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-footer-muted">
@@ -254,42 +321,26 @@ export default async function HomePage() {
                     </span>
                   ))}
                 </div>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-footer-foreground">
-                  {t("platformCta")}
-                  <ArrowRight
+              </div>
+            </div>
+
+            <div className="flex min-h-[13rem] flex-col justify-between rounded-xl border border-border bg-surface-subtle p-5 sm:p-6 lg:col-span-5">
+              <div>
+                <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
+                  <Warehouse
                     aria-hidden="true"
-                    className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                    className="size-4"
+                    strokeWidth={1.6}
                   />
                 </span>
-              </div>
-            </Link>
-
-            <Link
-              href={routes.platform}
-              className="group flex min-h-[13rem] flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 transition-colors hover:border-primary/30 sm:p-7 lg:col-span-5"
-            >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
-                    <Warehouse
-                      aria-hidden="true"
-                      className="size-4"
-                      strokeWidth={1.6}
-                    />
-                  </span>
-                  <h3 className="mt-4 text-h3">{t("cat2Name")}</h3>
-                  <p className="mt-2 max-w-[40ch] text-sm leading-relaxed text-muted-foreground">
-                    {t("cat2Body")}
-                  </p>
-                </div>
-                <ArrowRight
-                  aria-hidden="true"
-                  className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
-                />
+                <h3 className="mt-4 text-h3">{t("cat2Name")}</h3>
+                <p className="mt-2 max-w-[40ch] text-sm leading-relaxed text-muted-foreground">
+                  {t("cat2Body")}
+                </p>
               </div>
 
-              <div className="mt-6 flex items-end gap-1.5" aria-hidden="true">
-                {[36, 52, 44, 68, 58, 76, 64, 84].map((height, index) => (
+              <div className="mt-4 flex items-end gap-1.5" aria-hidden="true">
+                {[28, 40, 34, 52, 44, 58, 49, 64].map((height, index) => (
                   <span
                     key={height}
                     className={cn(
@@ -301,7 +352,7 @@ export default async function HomePage() {
                 ))}
               </div>
 
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-3 flex flex-wrap gap-2">
                 {storageTags.map((tag) => (
                   <span
                     key={tag}
@@ -311,12 +362,9 @@ export default async function HomePage() {
                   </span>
                 ))}
               </div>
-            </Link>
+            </div>
 
-            <Link
-              href={routes.platform}
-              className="group relative flex min-h-[13rem] flex-col justify-between overflow-hidden rounded-xl bg-footer p-6 text-footer-foreground sm:p-7 lg:col-span-5"
-            >
+            <div className="relative flex min-h-[13rem] flex-col justify-between overflow-hidden rounded-xl bg-footer p-5 text-footer-foreground sm:p-6 lg:col-span-5">
               <Wrench
                 aria-hidden="true"
                 className="absolute -right-6 -bottom-8 size-40 text-white/5"
@@ -337,7 +385,7 @@ export default async function HomePage() {
                   {t("cat3Body")}
                 </p>
               </div>
-              <div className="relative mt-6 flex flex-wrap gap-2">
+              <div className="relative mt-4 flex flex-wrap gap-2">
                 {equipmentTags.map((tag) => (
                   <span
                     key={tag}
@@ -347,7 +395,38 @@ export default async function HomePage() {
                   </span>
                 ))}
               </div>
-            </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-border bg-surface">
+        <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+          <div>
+            <p className="label-tech">{faq("eyebrow")}</p>
+            <h2 className="mt-4 max-w-[14ch] text-h1">{faq("title")}</h2>
+          </div>
+
+          <div className="divide-y divide-border border-y border-border">
+            {faqIds.map((id) => (
+              <details key={id} name="home-faq" className="group py-5">
+                <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <span className="flex items-start justify-between gap-4">
+                    <span className="text-[0.9375rem] leading-relaxed font-medium text-foreground">
+                      {faq(`items.${id}.question`)}
+                    </span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none"
+                      strokeWidth={1.75}
+                    />
+                  </span>
+                </summary>
+                <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-muted-foreground">
+                  {faq(`items.${id}.answer`)}
+                </p>
+              </details>
+            ))}
           </div>
         </div>
       </section>

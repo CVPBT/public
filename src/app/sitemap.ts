@@ -14,19 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
 
     const routes = siteRoutes(locale);
-    const publicPaths = [
-      routes.platform,
-      routes.contact,
-      routes.help,
-      routes.privacy,
-      routes.terms,
-    ];
+    const publicPaths = [routes.contact, routes.privacy, routes.terms];
 
     for (const path of publicPaths) {
       entries.push({
         url: absoluteUrl(localizedPath(locale, path)),
         changeFrequency: "monthly",
-        priority: path === routes.platform ? 0.7 : 0.5,
+        priority: 0.5,
       });
     }
   }

@@ -1,14 +1,11 @@
 import { ArrowRight, Mail, ShieldCheck, UserRound } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { buttonVariants } from "@/components/ui/button";
-import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
-import { siteRoutes } from "@/lib/site-routes";
 
 async function ContactContent() {
   const t = await getTranslations("Contact");
   const locale = await getLocale();
-  const routes = siteRoutes(locale);
   const subject = encodeURIComponent(t("emailSubject"));
 
   const options = [
@@ -43,9 +40,6 @@ async function ContactContent() {
           <h1 className="mt-5 max-w-[12ch] text-h1">{t("title")}</h1>
           <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-muted-foreground">
             {t("intro")}
-          </p>
-          <p className="mt-4 text-sm text-muted-foreground">
-            {t("responseTime")}
           </p>
         </div>
 
@@ -110,16 +104,6 @@ async function ContactContent() {
           );
         })}
       </section>
-
-      <div className="flex justify-end border-t border-border pt-8">
-        <Link
-          href={routes.help}
-          className="inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
-        >
-          {t("helpCta")}
-          <ArrowRight aria-hidden="true" className="size-4" />
-        </Link>
-      </div>
     </div>
   );
 }
