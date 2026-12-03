@@ -17,7 +17,7 @@ import { siteRoutes } from "@/lib/site-routes";
 
 function FigureShell({ children }: { children: ReactNode }) {
   return (
-    <div className="relative flex h-full min-h-[24rem] flex-col overflow-hidden rounded-2xl border border-border bg-surface p-5 shadow-panel sm:p-6">
+    <div className="relative flex h-full min-h-[20rem] flex-col overflow-hidden rounded-2xl border border-border bg-surface p-5 shadow-panel">
       {children}
     </div>
   );
@@ -66,17 +66,22 @@ async function HowItWorks() {
           </Link>
         </div>
 
-        <div className="mt-12 space-y-6 lg:space-y-10">
+        <div className="mt-12 space-y-6 lg:space-y-8">
           {steps.map((step, index) => {
             const Icon = icons[index];
 
             return (
               <div
                 key={step.title}
-                className="grid gap-6 lg:grid-cols-2 lg:items-stretch lg:gap-10"
+                className={cn(
+                  "grid gap-6 lg:items-stretch lg:gap-8",
+                  index === 1
+                    ? "lg:grid-cols-[1.2fr_0.8fr]"
+                    : "lg:grid-cols-[0.8fr_1.2fr]",
+                )}
               >
                 <div className={cn(index === 1 && "lg:order-2")}>
-                  <div className="relative flex h-full min-h-[24rem] flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-6 text-footer-foreground shadow-panel sm:p-8">
+                  <div className="relative flex h-full min-h-[20rem] flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-6 text-footer-foreground shadow-panel">
                     <span
                       aria-hidden="true"
                       className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"
@@ -87,28 +92,28 @@ async function HowItWorks() {
                     />
 
                     <div className="relative flex items-start justify-between gap-4">
-                      <span className="font-heading text-6xl leading-none text-accent/75 tabular-nums">
+                      <span className="font-heading text-5xl leading-none text-accent/75 tabular-nums">
                         {String(index + 1).padStart(2, "0")}
                       </span>
-                      <span className="grid size-11 place-items-center rounded-full border border-white/10 bg-white/5 text-accent">
+                      <span className="grid size-10 place-items-center rounded-full border border-white/10 bg-white/5 text-accent">
                         <Icon
                           aria-hidden="true"
-                          className="size-5"
+                          className="size-4"
                           strokeWidth={1.6}
                         />
                       </span>
                     </div>
 
-                    <h3 className="relative mt-10 font-heading text-3xl font-semibold">
+                    <h3 className="relative mt-6 font-heading text-2xl font-semibold">
                       {step.title}
                     </h3>
-                    <p className="relative mt-3 max-w-[38ch] text-sm leading-relaxed text-footer-muted">
+                    <p className="relative mt-2 max-w-[34ch] text-sm leading-relaxed text-footer-muted">
                       {step.body}
                     </p>
 
                     <Icon
                       aria-hidden="true"
-                      className="absolute -right-8 -bottom-8 size-44 text-white/[0.035]"
+                      className="absolute -right-8 -bottom-8 size-36 text-white/[0.035]"
                       strokeWidth={1}
                     />
                   </div>
@@ -117,7 +122,7 @@ async function HowItWorks() {
                 <div className={cn(index === 1 && "lg:order-1")}>
                   {index === 0 ? (
                     <FigureShell>
-                      <div className="relative -mx-5 -mt-5 mb-5 h-40 overflow-hidden bg-footer sm:-mx-6 sm:-mt-6">
+                      <div className="relative -mx-5 -mt-5 mb-5 h-32 overflow-hidden bg-footer">
                         <Image
                           src="/images/cnc-machining.webp"
                           alt={t("imageAlt")}
