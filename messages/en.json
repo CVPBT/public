@@ -76,10 +76,10 @@
     "purposeEyebrow": "Our purpose",
     "supplyNote": "Turn what sits idle into revenue.",
     "demandNote": "Meet demand peaks without new infrastructure.",
-    "purposeStatementPart1": "Enable companies with idle capacity to",
-    "purposeStatementAccent1": "generate revenue in low-demand periods",
-    "purposeStatementPart2": ", and companies with demand peaks to",
-    "purposeStatementAccent2": "respond without new infrastructure."
+    "purposeStatementPart1": "Enable businesses with idle capacity to",
+    "purposeStatementAccent1": "generate revenue by sharing their resources",
+    "purposeStatementPart2": ", while allowing businesses facing demand peaks to",
+    "purposeStatementAccent2": "access additional production capacity without investing in new infrastructure."
   },
   "LocaleSwitcher": {
     "label": "Language",
