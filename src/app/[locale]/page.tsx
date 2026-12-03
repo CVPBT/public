@@ -124,6 +124,45 @@ export default async function HomePage() {
 
       <HowItWorks />
 
+      <section className="border-b border-border bg-background">
+        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <div className="max-w-[56ch]">
+            <h2 className="text-h1">{t("useCasesTitle")}</h2>
+            <p className="mt-3 text-muted-foreground">{t("useCasesBody")}</p>
+          </div>
+
+          <div className="mt-10 grid border-y border-border md:grid-cols-3">
+            {useCases.map((useCase, index) => {
+              const Icon = useCase.icon;
+
+              return (
+                <article
+                  key={useCase.title}
+                  className={cn(
+                    "p-6 sm:p-8",
+                    index === 1 && "bg-surface-subtle",
+                    index > 0 &&
+                      "border-t border-border md:border-t-0 md:border-l",
+                  )}
+                >
+                  <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
+                    <Icon
+                      aria-hidden="true"
+                      className="size-4"
+                      strokeWidth={1.6}
+                    />
+                  </span>
+                  <h3 className="mt-6 text-h3">{useCase.title}</h3>
+                  <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-muted-foreground">
+                    {useCase.body}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       <StartCtas />
 
       <section className="border-b border-border bg-background">
@@ -271,45 +310,6 @@ export default async function HomePage() {
                 ))}
               </div>
             </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-border bg-background">
-        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="max-w-[56ch]">
-            <h2 className="text-h1">{t("useCasesTitle")}</h2>
-            <p className="mt-3 text-muted-foreground">{t("useCasesBody")}</p>
-          </div>
-
-          <div className="mt-10 grid border-y border-border md:grid-cols-3">
-            {useCases.map((useCase, index) => {
-              const Icon = useCase.icon;
-
-              return (
-                <article
-                  key={useCase.title}
-                  className={cn(
-                    "p-6 sm:p-8",
-                    index === 1 && "bg-surface-subtle",
-                    index > 0 &&
-                      "border-t border-border md:border-t-0 md:border-l",
-                  )}
-                >
-                  <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
-                    <Icon
-                      aria-hidden="true"
-                      className="size-4"
-                      strokeWidth={1.6}
-                    />
-                  </span>
-                  <h3 className="mt-6 text-h3">{useCase.title}</h3>
-                  <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-muted-foreground">
-                    {useCase.body}
-                  </p>
-                </article>
-              );
-            })}
           </div>
         </div>
       </section>
