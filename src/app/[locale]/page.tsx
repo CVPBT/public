@@ -2,6 +2,9 @@ import { cn } from "cn";
 import {
   ArrowRight,
   CircleDollarSign,
+  Mail,
+  ShieldCheck,
+  UserRound,
   Warehouse,
   Wrench,
 } from "lucide-react";
@@ -36,6 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function HomePage() {
   const t = await getTranslations("HomePage");
+  const contact = await getTranslations("Contact");
   const locale = await getLocale();
   const routes = siteRoutes(locale);
 
@@ -54,6 +58,34 @@ export default async function HomePage() {
       icon: CircleDollarSign,
       title: t("useCase4Title"),
       body: t("useCase4Body"),
+    },
+  ];
+
+  const signUpHref = appUrl(`/${locale}/sign-up`);
+  const signInHref = appUrl(`/${locale}/sign-in`);
+  const contactSubject = encodeURIComponent(contact("emailSubject"));
+
+  const contactChannels = [
+    {
+      icon: Mail,
+      title: contact("generalTitle"),
+      body: contact("generalBody"),
+      href: `mailto:${contact("generalEmail")}?subject=${contactSubject}`,
+      label: contact("generalEmail"),
+    },
+    {
+      icon: ShieldCheck,
+      title: contact("privacyTitle"),
+      body: contact("privacyBody"),
+      href: `mailto:${contact("privacyEmail")}?subject=${contactSubject}`,
+      label: contact("privacyEmail"),
+    },
+    {
+      icon: UserRound,
+      title: contact("accountTitle"),
+      body: contact("accountBody"),
+      href: signInHref,
+      label: contact("accountCta"),
     },
   ];
 
@@ -334,30 +366,66 @@ export default async function HomePage() {
           className="blueprint-grid blueprint-grid-inverse absolute inset-0"
         />
 
-        <div className="relative mx-auto flex max-w-[82rem] flex-col gap-10 px-5 py-20 sm:px-8 sm:py-24 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <h2 className="max-w-[16ch] text-h1 text-footer-foreground">
+        <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <div className="max-w-[60ch]">
+            <p className="label-tech text-accent">{contact("eyebrow")}</p>
+            <h2 className="mt-4 max-w-[16ch] text-h1 text-footer-foreground">
               {t("ctaTitle")}
             </h2>
             <p className="mt-4 max-w-[52ch] text-footer-muted">
               {t("ctaBody")}
             </p>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href={signUpHref}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
+              >
+                {t("ctaPrimary")}
+                <ArrowRight aria-hidden="true" className="size-4" />
+              </a>
+              <a
+                href={`mailto:${contact("generalEmail")}?subject=${contactSubject}`}
+                className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
+              >
+                {t("ctaSecondary")}
+              </a>
+            </div>
           </div>
 
-          <div className="flex flex-wrap gap-3">
-            <a
-              href={appUrl(`/${locale}/sign-up`)}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
-            >
-              {t("ctaPrimary")}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </a>
-            <Link
-              href={routes.contact}
-              className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
-            >
-              {t("ctaSecondary")}
-            </Link>
+          <div className="mt-12 grid gap-3 sm:grid-cols-3">
+            {contactChannels.map((channel) => {
+              const Icon = channel.icon;
+
+              return (
+                <a
+                  key={channel.title}
+                  href={channel.href}
+                  className="group flex flex-col rounded-xl border border-footer-border bg-white/[0.03] p-5 transition-colors hover:bg-white/[0.06]"
+                >
+                  <span className="grid size-10 place-items-center rounded-lg border border-footer-border bg-white/5 text-accent">
+                    <Icon
+                      aria-hidden="true"
+                      className="size-4"
+                      strokeWidth={1.7}
+                    />
+                  </span>
+                  <h3 className="mt-4 font-heading text-lg font-semibold text-footer-foreground">
+                    {channel.title}
+                  </h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-footer-muted">
+                    {channel.body}
+                  </p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent">
+                    {channel.label}
+                    <ArrowRight
+                      aria-hidden="true"
+                      className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+                    />
+                  </span>
+                </a>
+              );
+            })}
           </div>
         </div>
       </section>
