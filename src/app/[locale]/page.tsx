@@ -107,6 +107,7 @@ export default async function HomePage() {
             priority
             fetchPriority="high"
             sizes="100vw"
+            quality={90}
             className="object-cover object-[62%_center]"
           />
           <div className="absolute inset-0 bg-footer/40 lg:bg-transparent" />
