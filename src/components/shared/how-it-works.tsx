@@ -1,13 +1,62 @@
 import { cn } from "cn";
-import {
-  ArrowDown,
-  ArrowDownLeft,
-  ArrowDownRight,
-  ClipboardList,
-  Handshake,
-  Radar,
-} from "lucide-react";
+import { ClipboardList, Handshake, Radar } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+
+function StepArrow({ direction }: { direction: "left" | "right" }) {
+  return (
+    <>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 120 48"
+        fill="none"
+        className="hidden h-full w-[7.5rem] text-primary drop-shadow-[0_0_10px_rgba(29,111,242,0.35)] lg:block"
+      >
+        <g
+          transform={
+            direction === "left" ? "translate(120 0) scale(-1 1)" : undefined
+          }
+        >
+          <path
+            d="M4 4 C 34 8, 86 34, 112 42"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+          />
+          <circle cx="4" cy="4" r="2.5" fill="currentColor" />
+          <path
+            d="M99 43 L112 42 L102 34"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </g>
+      </svg>
+
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 48"
+        fill="none"
+        className="h-full w-6 text-primary lg:hidden"
+      >
+        <path
+          d="M12 2 L12 42"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+        <circle cx="12" cy="2" r="2.5" fill="currentColor" />
+        <path
+          d="M4 34 L12 44 L20 34"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </>
+  );
+}
 
 async function HowItWorks() {
   const t = await getTranslations("HomePage");
@@ -50,7 +99,7 @@ async function HowItWorks() {
                     isLeft ? "lg:justify-start" : "lg:justify-end",
                   )}
                 >
-                  <article className="relative flex min-h-[14rem] w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-6 text-footer-foreground shadow-panel sm:p-7 lg:w-[30rem]">
+                  <article className="relative flex min-h-[14rem] w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-6 text-footer-foreground shadow-panel sm:p-7 lg:w-[26.25rem]">
                     <span
                       aria-hidden="true"
                       className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"
@@ -101,37 +150,9 @@ async function HowItWorks() {
                 {index < steps.length - 1 ? (
                   <div
                     aria-hidden="true"
-                    className={cn(
-                      "flex h-16 items-center justify-center lg:h-20",
-                      isLeft
-                        ? "lg:justify-end lg:pr-56"
-                        : "lg:justify-start lg:pl-56",
-                    )}
+                    className="flex h-12 items-center justify-center"
                   >
-                    <span className="flex items-center gap-1.5">
-                      <span className="size-1 rounded-full bg-primary/25" />
-                      <span className="size-1.5 rounded-full bg-primary/40" />
-                      <span className="grid size-12 place-items-center rounded-full border border-primary/20 bg-surface text-primary shadow-[0_0_30px_-8px_rgba(73,199,253,0.45)]">
-                        <ArrowDown
-                          aria-hidden="true"
-                          className="size-5 lg:hidden"
-                          strokeWidth={1.5}
-                        />
-                        {isLeft ? (
-                          <ArrowDownRight
-                            aria-hidden="true"
-                            className="hidden size-5 lg:block"
-                            strokeWidth={1.5}
-                          />
-                        ) : (
-                          <ArrowDownLeft
-                            aria-hidden="true"
-                            className="hidden size-5 lg:block"
-                            strokeWidth={1.5}
-                          />
-                        )}
-                      </span>
-                    </span>
+                    <StepArrow direction={isLeft ? "right" : "left"} />
                   </div>
                 ) : null}
               </li>
