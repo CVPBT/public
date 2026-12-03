@@ -1,3 +1,4 @@
+import type { Viewport } from "next";
 import { Barlow_Condensed, Source_Sans_3 } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -25,6 +26,11 @@ const body = Source_Sans_3({
 type Props = {
   children: ReactNode;
   params: Promise<{ locale: string }>;
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0c1d33",
+  colorScheme: "light",
 };
 
 export function generateStaticParams() {
