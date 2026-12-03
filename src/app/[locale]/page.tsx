@@ -129,7 +129,13 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <p className="label-tech">{t("purposeEyebrow")}</p>
+          <p className="label-tech inline-flex items-center gap-2 rounded-full border border-accent/35 bg-accent/15 px-3 py-1 text-primary">
+            <span
+              aria-hidden="true"
+              className="size-1.5 rounded-full bg-accent"
+            />
+            {t("purposeEyebrow")}
+          </p>
           <h2 className="mt-6 max-w-[64ch] text-[clamp(2rem,4.2vw,3.5rem)] leading-[1.06] font-semibold tracking-[-0.015em] text-balance">
             {t("purposeStatement")}
           </h2>
@@ -137,10 +143,10 @@ export default async function HomePage() {
           <div className="mt-12 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-primary/30 hover:shadow-sm sm:p-7"
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-7"
             >
               <div className="flex items-center justify-between gap-4">
-                <span className="grid size-10 place-items-center rounded-md bg-surface-subtle text-primary">
+                <span className="grid size-10 place-items-center rounded-md bg-accent/15 text-primary">
                   <Factory
                     aria-hidden="true"
                     className="size-4"
@@ -149,10 +155,12 @@ export default async function HomePage() {
                 </span>
                 <ArrowRight
                   aria-hidden="true"
-                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                  className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
                 />
               </div>
-              <p className="label-tech mt-6">{t("supplyEyebrow")}</p>
+              <p className="label-tech mt-6 text-primary">
+                {t("supplyEyebrow")}
+              </p>
               <span className="mt-2 font-heading text-2xl font-semibold">
                 {t("supplyCta")}
               </span>
@@ -163,10 +171,10 @@ export default async function HomePage() {
 
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-primary/30 hover:shadow-sm sm:p-7"
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-7"
             >
               <div className="flex items-center justify-between gap-4">
-                <span className="grid size-10 place-items-center rounded-md bg-surface-subtle text-primary">
+                <span className="grid size-10 place-items-center rounded-md bg-accent/15 text-primary">
                   <TrendingUp
                     aria-hidden="true"
                     className="size-4"
@@ -175,10 +183,12 @@ export default async function HomePage() {
                 </span>
                 <ArrowRight
                   aria-hidden="true"
-                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                  className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
                 />
               </div>
-              <p className="label-tech mt-6">{t("demandEyebrow")}</p>
+              <p className="label-tech mt-6 text-primary">
+                {t("demandEyebrow")}
+              </p>
               <span className="mt-2 font-heading text-2xl font-semibold">
                 {t("demandCta")}
               </span>
