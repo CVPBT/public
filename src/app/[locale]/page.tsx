@@ -3,6 +3,7 @@ import { ArrowRight, Package, Warehouse, Wrench } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
+import { HowItWorks } from "@/components/shared/how-it-works";
 import { MatchPreview } from "@/components/shared/match-preview";
 import { PurposeFlow } from "@/components/shared/purpose-flow";
 import { PurposeStatement } from "@/components/shared/purpose-statement";
@@ -32,12 +33,6 @@ export default async function HomePage() {
   const t = await getTranslations("HomePage");
   const locale = await getLocale();
   const routes = siteRoutes(locale);
-
-  const steps = [
-    { title: t("step1Title"), body: t("step1Body") },
-    { title: t("step2Title"), body: t("step2Body") },
-    { title: t("step3Title"), body: t("step3Body") },
-  ];
 
   const useCases = [
     {
@@ -126,6 +121,8 @@ export default async function HomePage() {
           <PurposeStatement />
         </div>
       </section>
+
+      <HowItWorks />
 
       <StartCtas />
 
@@ -274,57 +271,6 @@ export default async function HomePage() {
                 ))}
               </div>
             </Link>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="how-it-works"
-        className="relative scroll-mt-24 overflow-hidden border-b border-footer-border bg-footer text-footer-foreground"
-      >
-        <div
-          aria-hidden="true"
-          className="blueprint-grid blueprint-grid-inverse absolute inset-0"
-        />
-
-        <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="grid gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-20">
-            <div>
-              <h2 className="text-h1 text-footer-foreground">
-                {t("howTitle")}
-              </h2>
-              <p className="mt-4 max-w-[44ch] text-footer-muted">
-                {t("howBody")}
-              </p>
-              <Link
-                href={routes.platform}
-                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-accent underline-offset-4 hover:underline"
-              >
-                {t("platformCta")}
-                <ArrowRight aria-hidden="true" className="size-4" />
-              </Link>
-            </div>
-
-            <ol className="border-t border-footer-border">
-              {steps.map((step, index) => (
-                <li
-                  key={step.title}
-                  className="grid gap-3 border-b border-footer-border py-6 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-6"
-                >
-                  <span className="font-heading text-3xl leading-none text-accent tabular-nums">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <h3 className="text-xl font-semibold text-footer-foreground">
-                      {step.title}
-                    </h3>
-                    <p className="mt-1 max-w-[48ch] text-sm leading-relaxed text-footer-muted">
-                      {step.body}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ol>
           </div>
         </div>
       </section>
