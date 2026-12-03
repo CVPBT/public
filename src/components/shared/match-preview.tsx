@@ -10,13 +10,15 @@ import { getTranslations } from "next-intl/server";
 
 type Props = {
   className?: string;
+  /** Etiqueta do canto superior direito. */
+  badge?: string;
 };
 
 /**
  * Pré-visualização da correspondência — não é uma captura da app.
  * Mostra os atributos que a plataforma compara, com dados de exemplo.
  */
-async function MatchPreview({ className }: Props) {
+async function MatchPreview({ className, badge }: Props) {
   const t = await getTranslations("MatchPreview");
 
   const rows = [
@@ -42,7 +44,7 @@ async function MatchPreview({ className }: Props) {
           </span>
         </div>
         <span className="shrink-0 rounded-full border border-border bg-surface px-2 py-0.5 font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-          {t("example")}
+          {badge ?? t("example")}
         </span>
       </div>
 
