@@ -124,20 +124,22 @@ export default async function HomePage() {
       <section className="relative overflow-hidden border-b border-border bg-background text-foreground">
         <PurposeFlow />
 
-        <div className="relative mx-auto max-w-[82rem] px-5 py-28 sm:px-8 sm:py-36">
-          <p className="label-tech text-sm text-accent-strong">
-            {t("purposeEyebrow")}
-          </p>
-          <h2 className="mt-4 max-w-[68rem] text-[clamp(2rem,4vw,3rem)] leading-[1.18] font-semibold tracking-[-0.012em] text-balance text-foreground">
-            {t("purposeStatementPart1")}{" "}
-            <span className="text-accent-strong">
-              {t("purposeStatementAccent1")}
-            </span>
-            {t("purposeStatementPart2")}{" "}
-            <span className="text-accent-strong">
-              {t("purposeStatementAccent2")}
-            </span>
-          </h2>
+        <div className="relative mx-auto max-w-[82rem] px-5 py-28 text-left sm:px-8 sm:py-36">
+          <div className="mx-auto max-w-[68rem]">
+            <p className="label-tech text-sm text-accent-strong">
+              {t("purposeEyebrow")}
+            </p>
+            <h2 className="mt-4 text-[clamp(2rem,4vw,3rem)] leading-[1.18] font-semibold tracking-[-0.012em] text-pretty text-foreground">
+              {t("purposeStatementPart1")}{" "}
+              <span className="text-accent-strong">
+                {t("purposeStatementAccent1")}
+              </span>
+              {t("purposeStatementPart2")}{" "}
+              <span className="text-accent-strong">
+                {t("purposeStatementAccent2")}
+              </span>
+            </h2>
+          </div>
         </div>
       </section>
 
