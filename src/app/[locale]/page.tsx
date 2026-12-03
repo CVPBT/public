@@ -119,7 +119,7 @@ export default async function HomePage() {
               </span>
             </h1>
 
-            <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-footer-muted sm:text-xl">
+            <p className="mt-6 max-w-[36ch] text-lg leading-relaxed text-footer-muted sm:text-xl">
               {t("subtitle")}
             </p>
 

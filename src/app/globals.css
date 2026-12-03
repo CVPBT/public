@@ -19,7 +19,7 @@
     var(--font-mono-brand), ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, "Liberation Mono", monospace;
 
-  --text-display: clamp(3rem, 6.4vw, 5.25rem);
+  --text-display: clamp(3rem, 6.4vw, 5.5rem);
   --text-display--line-height: 0.94;
   --text-display--letter-spacing: -0.015em;
   --text-display--font-weight: 600;
