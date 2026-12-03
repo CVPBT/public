@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { absoluteUrl, localizedPath } from "@/lib/seo";
+import { siteRoutes } from "@/lib/site-routes";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
@@ -12,16 +13,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     });
 
-    const publicPaths =
-      locale === "pt"
-        ? ["/help", "/legal/privacidade", "/legal/termos"]
-        : ["/help", "/legal/privacy", "/legal/terms"];
+    const routes = siteRoutes(locale);
+    const publicPaths = [
+      routes.about,
+      routes.platform,
+      routes.news,
+      routes.contact,
+      routes.help,
+      routes.privacy,
+      routes.terms,
+    ];
 
     for (const path of publicPaths) {
       entries.push({
         url: absoluteUrl(localizedPath(locale, path)),
         changeFrequency: "monthly",
-        priority: 0.4,
+        priority: path === routes.about || path === routes.platform ? 0.7 : 0.5,
       });
     }
   }

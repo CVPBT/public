@@ -6,6 +6,7 @@ import { Brand } from "@/components/shared/brand";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
+import { siteRoutes } from "@/lib/site-routes";
 
 const navLink =
   "relative py-2 text-[0.9375rem] font-medium text-muted-foreground transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:content-[''] hover:text-foreground hover:after:scale-x-100 focus-visible:text-foreground focus-visible:after:scale-x-100";
@@ -18,6 +19,7 @@ const menuLink =
 
 async function SiteHeader() {
   const [t, locale] = await Promise.all([getTranslations("Nav"), getLocale()]);
+  const routes = siteRoutes(locale);
   const signInHref = appUrl(`/${locale}/sign-in`);
   const signUpHref = appUrl(`/${locale}/sign-up`);
 
@@ -30,11 +32,17 @@ async function SiteHeader() {
           aria-label={t("mainNav")}
           className="hidden items-center gap-7 lg:flex"
         >
-          <Link href="/#how-it-works" className={navLink}>
-            {t("howItWorks")}
+          <Link href={routes.about} className={navLink}>
+            {t("about")}
           </Link>
-          <Link href="/help" className={navLink}>
-            {t("help")}
+          <Link href={routes.platform} className={navLink}>
+            {t("platform")}
+          </Link>
+          <Link href={routes.news} className={navLink}>
+            {t("news")}
+          </Link>
+          <Link href={routes.contact} className={navLink}>
+            {t("contact")}
           </Link>
         </nav>
 
@@ -72,11 +80,17 @@ async function SiteHeader() {
 
             <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] rounded-lg border border-border bg-surface p-2 shadow-md">
               <nav aria-label={t("mainNav")} className="flex flex-col">
-                <Link href="/#how-it-works" className={menuLink}>
-                  {t("howItWorks")}
+                <Link href={routes.about} className={menuLink}>
+                  {t("about")}
                 </Link>
-                <Link href="/help" className={menuLink}>
-                  {t("help")}
+                <Link href={routes.platform} className={menuLink}>
+                  {t("platform")}
+                </Link>
+                <Link href={routes.news} className={menuLink}>
+                  {t("news")}
+                </Link>
+                <Link href={routes.contact} className={menuLink}>
+                  {t("contact")}
                 </Link>
               </nav>
 

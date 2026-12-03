@@ -2,6 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Brand } from "@/components/shared/brand";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
+import { siteRoutes } from "@/lib/site-routes";
 
 const footerLink =
   "inline-flex min-h-6 w-fit items-center rounded-sm text-sm text-footer-muted transition-colors hover:text-footer-foreground";
@@ -12,14 +13,13 @@ async function SiteFooter() {
     getTranslations("Nav"),
     getLocale(),
   ]);
-  const privacyHref = locale === "en" ? "/legal/privacy" : "/legal/privacidade";
-  const termsHref = locale === "en" ? "/legal/terms" : "/legal/termos";
+  const routes = siteRoutes(locale);
   const signInHref = appUrl(`/${locale}/sign-in`);
   const signUpHref = appUrl(`/${locale}/sign-up`);
 
   return (
     <footer className="on-inverse border-t-2 border-primary bg-footer text-footer-foreground">
-      <div className="mx-auto grid max-w-[78rem] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 md:gap-12 lg:grid-cols-[1.7fr_1fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-[78rem] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 md:gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
         <div className="flex max-w-sm flex-col gap-3">
           <Brand inverse />
           <p className="text-sm leading-relaxed text-footer-muted">
@@ -35,8 +35,26 @@ async function SiteFooter() {
             <Link href="/#how-it-works" className={footerLink}>
               {nav("howItWorks")}
             </Link>
-            <Link href="/help" className={footerLink}>
+            <Link href={routes.platform} className={footerLink}>
+              {nav("platform")}
+            </Link>
+            <Link href={routes.help} className={footerLink}>
               {t("help")}
+            </Link>
+          </nav>
+
+          <nav aria-label={t("company")} className="flex flex-col gap-2.5">
+            <h2 className="font-sans text-[0.8125rem] font-semibold tracking-normal text-footer-foreground">
+              {t("company")}
+            </h2>
+            <Link href={routes.about} className={footerLink}>
+              {nav("about")}
+            </Link>
+            <Link href={routes.news} className={footerLink}>
+              {nav("news")}
+            </Link>
+            <Link href={routes.contact} className={footerLink}>
+              {nav("contact")}
             </Link>
           </nav>
 
@@ -56,10 +74,10 @@ async function SiteFooter() {
             <h2 className="font-sans text-[0.8125rem] font-semibold tracking-normal text-footer-foreground">
               {t("legal")}
             </h2>
-            <Link href={privacyHref} className={footerLink}>
+            <Link href={routes.privacy} className={footerLink}>
               {t("privacy")}
             </Link>
-            <Link href={termsHref} className={footerLink}>
+            <Link href={routes.terms} className={footerLink}>
               {t("terms")}
             </Link>
           </nav>
