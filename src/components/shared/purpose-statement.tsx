@@ -63,7 +63,7 @@ function PurposeStatement() {
                 : "-translate-y-4 opacity-0",
             )}
           >
-            <p className="font-mono text-sm font-medium tracking-[0.1em] text-foreground">
+            <p className="label-tech text-sm text-foreground">
               {t("missionSupplyEyebrow")}
             </p>
             <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
@@ -81,7 +81,7 @@ function PurposeStatement() {
                 : "translate-y-4 opacity-0",
             )}
           >
-            <p className="font-mono text-sm font-medium tracking-[0.1em] text-foreground">
+            <p className="label-tech text-sm text-foreground">
               {t("missionDemandEyebrow")}
             </p>
             <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
