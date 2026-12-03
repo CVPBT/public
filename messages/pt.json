@@ -87,7 +87,14 @@
     "startBody": "Escolhe o lado que descreve a tua empresa.",
     "startSupplyLabel": "Tenho capacidade",
     "startDemandLabel": "Preciso de capacidade",
-    "startCta": "Começar"
+    "startCta": "Começar",
+    "howCard1Tag1": "Atributos",
+    "howCard1Tag2": "Disponibilidade",
+    "howCard1Tag3": "Condições",
+    "howCard2Category": "Categoria",
+    "howCard2Capacity": "Capacidade",
+    "howCard2LeadTime": "Prazo",
+    "howCard3Contact": "Contacto disponível"
   },
   "LocaleSwitcher": {
     "label": "Idioma",

@@ -87,7 +87,14 @@
     "startBody": "Choose the side that describes your business.",
     "startSupplyLabel": "I have capacity",
     "startDemandLabel": "I need capacity",
-    "startCta": "Get started"
+    "startCta": "Get started",
+    "howCard1Tag1": "Attributes",
+    "howCard1Tag2": "Availability",
+    "howCard1Tag3": "Terms",
+    "howCard2Category": "Category",
+    "howCard2Capacity": "Capacity",
+    "howCard2LeadTime": "Lead time",
+    "howCard3Contact": "Contact available"
   },
   "LocaleSwitcher": {
     "label": "Language",
