@@ -1,10 +1,10 @@
 import { cn } from "cn";
 import {
   ArrowRight,
-  FileText,
-  Handshake,
+  Factory,
+  Link2,
   Package,
-  Radar,
+  TrendingUp,
   Warehouse,
   Wrench,
 } from "lucide-react";
@@ -12,6 +12,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
+import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -38,24 +39,6 @@ export default async function HomePage() {
   const about = await getTranslations("About");
   const locale = await getLocale();
   const routes = siteRoutes(locale);
-
-  const proofs = [
-    {
-      icon: FileText,
-      title: t("proof1Title"),
-      body: t("proof1Body"),
-    },
-    {
-      icon: Radar,
-      title: t("proof2Title"),
-      body: t("proof2Body"),
-    },
-    {
-      icon: Handshake,
-      title: t("proof3Title"),
-      body: t("proof3Body"),
-    },
-  ];
 
   const values = [
     [about("value1Title"), about("value1Body")],
@@ -147,39 +130,73 @@ export default async function HomePage() {
       </section>
 
       <section className="border-b border-border bg-background">
-        <div className="mx-auto grid max-w-[82rem] gap-8 px-5 py-10 sm:px-8 sm:py-12 md:grid-cols-3 md:gap-0">
-          {proofs.map((proof, index) => {
-            const Icon = proof.icon;
+        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <h2 className="max-w-[19ch] text-h1">{t("purposeTitle")}</h2>
 
-            return (
-              <div
-                key={proof.title}
-                className={cn(
-                  "flex gap-4 md:px-8",
-                  index === 0 && "md:pl-0",
-                  index === 2 && "md:pr-0",
-                  index > 0 &&
-                    "border-t border-border pt-8 md:border-t-0 md:border-l md:pt-0",
-                )}
+          <div className="relative mt-12 grid border-y border-border lg:grid-cols-2">
+            <span
+              aria-hidden="true"
+              className="absolute top-1/2 left-1/2 z-10 hidden size-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-border bg-background text-primary shadow-xs lg:grid"
+            >
+              <Link2 className="size-5" strokeWidth={1.6} />
+            </span>
+
+            <article className="flex flex-col py-8 lg:pr-16">
+              <span className="grid size-11 place-items-center rounded-md bg-surface text-primary shadow-xs">
+                <Factory
+                  aria-hidden="true"
+                  className="size-5"
+                  strokeWidth={1.6}
+                />
+              </span>
+              <p className="label-tech mt-5">{t("supplyEyebrow")}</p>
+              <h3 className="mt-2 max-w-[16ch] text-h2">{t("supplyTitle")}</h3>
+              <p className="mt-3 max-w-[42ch] text-muted-foreground">
+                {t("supplyBody")}
+              </p>
+              <a
+                href={appUrl(`/${locale}/sign-up`)}
+                className={buttonVariants({
+                  variant: "outline",
+                  size: "sm",
+                  className: "mt-6 w-fit",
+                })}
               >
-                <span className="grid size-10 shrink-0 place-items-center rounded-md border border-border bg-surface text-primary">
-                  <Icon
-                    aria-hidden="true"
-                    className="size-4"
-                    strokeWidth={1.6}
-                  />
-                </span>
-                <div>
-                  <p className="font-heading text-lg font-semibold">
-                    {proof.title}
-                  </p>
-                  <p className="mt-1 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
-                    {proof.body}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
+                {t("supplyCta")}
+                <ArrowRight aria-hidden="true" className="size-3.5" />
+              </a>
+            </article>
+
+            <article className="flex flex-col border-t border-border py-8 lg:border-t-0 lg:border-l lg:pl-16">
+              <span className="grid size-11 place-items-center rounded-md bg-surface text-primary shadow-xs">
+                <TrendingUp
+                  aria-hidden="true"
+                  className="size-5"
+                  strokeWidth={1.6}
+                />
+              </span>
+              <p className="label-tech mt-5">{t("demandEyebrow")}</p>
+              <h3 className="mt-2 max-w-[16ch] text-h2">{t("demandTitle")}</h3>
+              <p className="mt-3 max-w-[42ch] text-muted-foreground">
+                {t("demandBody")}
+              </p>
+              <a
+                href={appUrl(`/${locale}/sign-up`)}
+                className={buttonVariants({
+                  variant: "outline",
+                  size: "sm",
+                  className: "mt-6 w-fit",
+                })}
+              >
+                {t("demandCta")}
+                <ArrowRight aria-hidden="true" className="size-3.5" />
+              </a>
+            </article>
+          </div>
+
+          <p className="mt-6 text-center text-sm text-muted-foreground">
+            {t("purposeConnector")}
+          </p>
         </div>
       </section>
 
