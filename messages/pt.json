@@ -18,7 +18,7 @@
     "contactDescription": "Fala com a equipa da CapCapacity."
   },
   "HomePage": {
-    "subtitle": "A CapCapacity liga empresas com máquinas, espaço ou equipamento disponível a quem precisa de produzir, armazenar ou operar.",
+    "subtitle": "Ligamos empresas com capacidade parada a quem precisa dela.",
     "createCompanyAccount": "Criar conta",
     "howItWorksCta": "Como funciona",
     "imageAlt": "Operador junto a um centro de maquinagem CNC numa oficina industrial.",
@@ -57,7 +57,6 @@
     "useCase3Body": "Uma empresa precisa de capacidade de embalagem durante um pico. Pode encontrar equipamento e capacidade sem comprar.",
     "platformCta": "Ver a plataforma",
     "heroTitle1": "Capacidade parada.",
-    "heroTitle2": "Produção a acontecer.",
     "proof1Title": "Publicação direta",
     "proof1Body": "Descreve a capacidade, as condições e a janela disponível.",
     "proof2Title": "Correspondências explicadas",
@@ -73,7 +72,9 @@
     "cat3Tag1": "Aluguer",
     "cat3Tag2": "Disponibilidade",
     "cat3Tag3": "Condições",
-    "cat1Kicker": "Produção"
+    "cat1Kicker": "Produção",
+    "heroTitle2Lead": "Produção",
+    "heroTitle2Accent": "a acontecer."
   },
   "LocaleSwitcher": {
     "label": "Idioma",

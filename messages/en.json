@@ -18,7 +18,7 @@
     "contactDescription": "Talk to the CapCapacity team."
   },
   "HomePage": {
-    "subtitle": "CapCapacity connects companies with available machines, space or equipment to those that need to produce, store or operate.",
+    "subtitle": "Connecting companies with idle capacity to those who need it.",
     "createCompanyAccount": "Create an account",
     "howItWorksCta": "How it works",
     "imageAlt": "Operator at a CNC machining centre in an industrial workshop.",
@@ -57,7 +57,6 @@
     "useCase3Body": "A company needs packaging capacity during a peak. It can find equipment and capacity without buying.",
     "platformCta": "See the platform",
     "heroTitle1": "Idle capacity.",
-    "heroTitle2": "Production in motion.",
     "proof1Title": "Direct publishing",
     "proof1Body": "Describe the capacity, the terms and the available window.",
     "proof2Title": "Explained matches",
@@ -73,7 +72,9 @@
     "cat3Tag1": "Rental",
     "cat3Tag2": "Availability",
     "cat3Tag3": "Terms",
-    "cat1Kicker": "Production"
+    "cat1Kicker": "Production",
+    "heroTitle2Lead": "Production",
+    "heroTitle2Accent": "in motion."
   },
   "LocaleSwitcher": {
     "label": "Language",

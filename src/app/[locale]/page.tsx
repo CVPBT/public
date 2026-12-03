@@ -113,7 +113,10 @@ export default async function HomePage() {
           <div className="hero-rise min-w-0">
             <h1 className="text-display text-footer-foreground">
               <span className="block">{t("heroTitle1")}</span>
-              <span className="block">{t("heroTitle2")}</span>
+              <span className="block">
+                {t("heroTitle2Lead")}{" "}
+                <span className="text-accent">{t("heroTitle2Accent")}</span>
+              </span>
             </h1>
 
             <p className="mt-6 max-w-[47ch] text-lg leading-relaxed text-footer-muted sm:text-xl">
