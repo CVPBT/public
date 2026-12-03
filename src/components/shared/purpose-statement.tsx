@@ -5,9 +5,8 @@ import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
 /**
- * As duas frases da missão ficam visíveis em simultâneo. A primeira entra
- * de cima, alinhada à esquerda; a segunda entra de baixo, alinhada à direita.
- * O observer serve apenas para disparar a entrada uma vez.
+ * A missão tem um lead comum e dois ramos, cada um com o seu eyebrow.
+ * A entrada é única; depois de aparecer, o conteúdo fica estável.
  */
 function PurposeStatement() {
   const t = useTranslations("HomePage");
@@ -43,29 +42,47 @@ function PurposeStatement() {
   }, []);
 
   return (
-    <h2
-      ref={headingRef}
-      className="mt-4 text-[clamp(2rem,4vw,3rem)] leading-[1.18] font-semibold tracking-[-0.012em] text-pretty text-foreground"
-    >
-      <span
+    <div>
+      <h2
+        ref={headingRef}
         className={cn(
-          "block max-w-[56rem] transition-[opacity,transform] duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
-          revealed ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0",
+          "text-[clamp(2rem,4vw,3rem)] leading-[1.12] font-semibold tracking-[-0.012em] text-balance text-foreground transition-[opacity,transform] duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
+          revealed ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0",
         )}
       >
-        {t("missionSupplyLead")}{" "}
-        <span className="text-accent-strong">{t("missionSupplyAccent")}</span>
-      </span>
-      <span
-        className={cn(
-          "mt-12 block max-w-[56rem] transition-[opacity,transform] delay-150 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:ml-auto sm:text-right",
-          revealed ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
-        )}
-      >
-        {t("missionDemandLead")}{" "}
-        <span className="text-accent-strong">{t("missionDemandAccent")}</span>
-      </span>
-    </h2>
+        {t("missionLead")}
+      </h2>
+
+      <div className="mx-auto mt-12 grid max-w-[62rem] gap-10 sm:grid-cols-2">
+        <div
+          className={cn(
+            "text-left transition-[opacity,transform] delay-100 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
+            revealed ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0",
+          )}
+        >
+          <p className="label-tech text-xs text-foreground">
+            {t("missionSupplyEyebrow")}
+          </p>
+          <p className="mt-3 font-heading text-[clamp(1.5rem,2.5vw,2rem)] leading-[1.15] font-semibold text-accent-strong">
+            {t("missionSupplyPhrase")}
+          </p>
+        </div>
+
+        <div
+          className={cn(
+            "mt-12 text-left transition-[opacity,transform] delay-200 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:mt-16 sm:text-right",
+            revealed ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+          )}
+        >
+          <p className="label-tech text-xs text-foreground">
+            {t("missionDemandEyebrow")}
+          </p>
+          <p className="mt-3 font-heading text-[clamp(1.5rem,2.5vw,2rem)] leading-[1.15] font-semibold text-accent-strong">
+            {t("missionDemandPhrase")}
+          </p>
+        </div>
+      </div>
+    </div>
   );
 }
 

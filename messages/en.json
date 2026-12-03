@@ -76,10 +76,11 @@
     "purposeEyebrow": "Our mission",
     "supplyNote": "Turn what sits idle into revenue.",
     "demandNote": "Meet demand peaks without new infrastructure.",
-    "missionSupplyLead": "Enable businesses with idle capacity to",
-    "missionSupplyAccent": "generate revenue by sharing their resources.",
-    "missionDemandLead": "Enable businesses with demand peaks to",
-    "missionDemandAccent": "respond without investing in new infrastructure."
+    "missionLead": "Enable businesses",
+    "missionSupplyEyebrow": "with idle capacity to",
+    "missionSupplyPhrase": "generate revenue by sharing their resources.",
+    "missionDemandEyebrow": "with demand peaks to",
+    "missionDemandPhrase": "respond without investing in new infrastructure."
   },
   "LocaleSwitcher": {
     "label": "Language",
