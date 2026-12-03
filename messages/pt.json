@@ -69,16 +69,14 @@
     "heroTitleLine1": "A rede que potencia",
     "heroTitleLine2Lead": "a",
     "heroTitleLine2Accent": "produtividade.",
-    "purposeTitle": "Capacidade parada de um lado. Crescimento do outro.",
     "supplyEyebrow": "Tenho capacidade",
-    "supplyTitle": "Rentabiliza o que está parado.",
-    "supplyBody": "Publica máquinas, espaço ou equipamento que já tens e transforma capacidade subutilizada em receita.",
     "supplyCta": "Publicar capacidade",
     "demandEyebrow": "Preciso de capacidade",
-    "demandTitle": "Expande sem investimento inicial.",
-    "demandBody": "Encontra capacidade disponível para produzir, armazenar ou operar sem comprar equipamento.",
     "demandCta": "Encontrar capacidade",
-    "purposeConnector": "A CapCapacity liga os dois."
+    "purposeEyebrow": "O nosso propósito",
+    "purposeStatement": "Permitir que empresas rentabilizem capacidade parada em momentos de baixa procura e que empresas com picos de procura respondam sem investir em novas infraestruturas.",
+    "supplyNote": "Rentabiliza o que está parado.",
+    "demandNote": "Responde a picos sem investir."
   },
   "LocaleSwitcher": {
     "label": "Idioma",

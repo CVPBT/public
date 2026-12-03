@@ -2,7 +2,6 @@ import { cn } from "cn";
 import {
   ArrowRight,
   Factory,
-  Link2,
   Package,
   TrendingUp,
   Warehouse,
@@ -12,7 +11,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
-import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -131,72 +129,64 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <h2 className="max-w-[19ch] text-h1">{t("purposeTitle")}</h2>
+          <p className="label-tech">{t("purposeEyebrow")}</p>
+          <h2 className="mt-6 max-w-[64ch] text-[clamp(2rem,4.2vw,3.5rem)] leading-[1.06] font-semibold tracking-[-0.015em] text-balance">
+            {t("purposeStatement")}
+          </h2>
 
-          <div className="relative mt-12 grid border-y border-border lg:grid-cols-2">
-            <span
-              aria-hidden="true"
-              className="absolute top-1/2 left-1/2 z-10 hidden size-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-border bg-background text-primary shadow-xs lg:grid"
+          <div className="mt-12 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
+            <a
+              href={appUrl(`/${locale}/sign-up`)}
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-primary/30 hover:shadow-sm sm:p-7"
             >
-              <Link2 className="size-5" strokeWidth={1.6} />
-            </span>
-
-            <article className="flex flex-col py-8 lg:pr-16">
-              <span className="grid size-11 place-items-center rounded-md bg-surface text-primary shadow-xs">
-                <Factory
+              <div className="flex items-center justify-between gap-4">
+                <span className="grid size-10 place-items-center rounded-md bg-surface-subtle text-primary">
+                  <Factory
+                    aria-hidden="true"
+                    className="size-4"
+                    strokeWidth={1.6}
+                  />
+                </span>
+                <ArrowRight
                   aria-hidden="true"
-                  className="size-5"
-                  strokeWidth={1.6}
+                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
                 />
-              </span>
-              <p className="label-tech mt-5">{t("supplyEyebrow")}</p>
-              <h3 className="mt-2 max-w-[16ch] text-h2">{t("supplyTitle")}</h3>
-              <p className="mt-3 max-w-[42ch] text-muted-foreground">
-                {t("supplyBody")}
-              </p>
-              <a
-                href={appUrl(`/${locale}/sign-up`)}
-                className={buttonVariants({
-                  variant: "outline",
-                  size: "sm",
-                  className: "mt-6 w-fit",
-                })}
-              >
+              </div>
+              <p className="label-tech mt-6">{t("supplyEyebrow")}</p>
+              <span className="mt-2 font-heading text-2xl font-semibold">
                 {t("supplyCta")}
-                <ArrowRight aria-hidden="true" className="size-3.5" />
-              </a>
-            </article>
-
-            <article className="flex flex-col border-t border-border py-8 lg:border-t-0 lg:border-l lg:pl-16">
-              <span className="grid size-11 place-items-center rounded-md bg-surface text-primary shadow-xs">
-                <TrendingUp
-                  aria-hidden="true"
-                  className="size-5"
-                  strokeWidth={1.6}
-                />
               </span>
-              <p className="label-tech mt-5">{t("demandEyebrow")}</p>
-              <h3 className="mt-2 max-w-[16ch] text-h2">{t("demandTitle")}</h3>
-              <p className="mt-3 max-w-[42ch] text-muted-foreground">
-                {t("demandBody")}
-              </p>
-              <a
-                href={appUrl(`/${locale}/sign-up`)}
-                className={buttonVariants({
-                  variant: "outline",
-                  size: "sm",
-                  className: "mt-6 w-fit",
-                })}
-              >
-                {t("demandCta")}
-                <ArrowRight aria-hidden="true" className="size-3.5" />
-              </a>
-            </article>
-          </div>
+              <span className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {t("supplyNote")}
+              </span>
+            </a>
 
-          <p className="mt-6 text-center text-sm text-muted-foreground">
-            {t("purposeConnector")}
-          </p>
+            <a
+              href={appUrl(`/${locale}/sign-up`)}
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-primary/30 hover:shadow-sm sm:p-7"
+            >
+              <div className="flex items-center justify-between gap-4">
+                <span className="grid size-10 place-items-center rounded-md bg-surface-subtle text-primary">
+                  <TrendingUp
+                    aria-hidden="true"
+                    className="size-4"
+                    strokeWidth={1.6}
+                  />
+                </span>
+                <ArrowRight
+                  aria-hidden="true"
+                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                />
+              </div>
+              <p className="label-tech mt-6">{t("demandEyebrow")}</p>
+              <span className="mt-2 font-heading text-2xl font-semibold">
+                {t("demandCta")}
+              </span>
+              <span className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {t("demandNote")}
+              </span>
+            </a>
+          </div>
         </div>
       </section>
 
