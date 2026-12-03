@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
+import { PurposeFlow } from "@/components/shared/purpose-flow";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -121,103 +122,16 @@ export default async function HomePage() {
       </section>
 
       <section className="relative overflow-hidden border-b border-border bg-background text-foreground">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_45%,rgba(73,199,253,0.14),transparent_55%)]"
-        />
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 720 520"
-          fill="none"
-          className="pointer-events-none absolute top-1/2 right-[-10rem] hidden h-[42rem] w-[54rem] -translate-y-1/2 lg:block"
-        >
-          <g className="text-primary/15" stroke="currentColor" strokeWidth="1">
-            <path d="M76 360 L214 250 L342 304 L474 180 L640 244" />
-            <path d="M214 250 L268 112 L474 180" />
-            <path d="M342 304 L382 430 L560 392 L640 244" />
-            <path d="M474 180 L560 392" />
-            <path d="M76 360 L150 456 L382 430" />
-          </g>
-          <g className="text-accent/50" fill="currentColor">
-            <circle cx="76" cy="360" r="5" />
-            <circle cx="214" cy="250" r="9" />
-            <circle cx="342" cy="304" r="5" />
-            <circle cx="474" cy="180" r="10" />
-            <circle cx="640" cy="244" r="5" />
-            <circle cx="268" cy="112" r="6" />
-            <circle cx="382" cy="430" r="6" />
-            <circle cx="560" cy="392" r="6" />
-            <circle cx="150" cy="456" r="4" />
-          </g>
-          <g
-            className="text-primary/25"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1"
-            opacity="0.7"
-          >
-            <circle cx="474" cy="180" r="22" />
-            <circle cx="214" cy="250" r="18" />
-            <circle cx="560" cy="392" r="15" />
-          </g>
-        </svg>
+        <PurposeFlow />
 
         <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
+          <p className="label-tech text-accent-strong">{t("purposeEyebrow")}</p>
           <h2 className="mt-6 max-w-[68rem] text-[clamp(2rem,4vw,3rem)] leading-[1.12] font-semibold tracking-[-0.012em] text-balance text-foreground">
             {t("purposeStatementLead")}{" "}
             <span className="text-accent-strong">
               {t("purposeStatementAccent")}
             </span>
           </h2>
-
-          <div className="mt-12 grid border-t border-border sm:grid-cols-2">
-            <a
-              href={appUrl(`/${locale}/sign-up`)}
-              className="group flex items-start justify-between gap-6 py-6 sm:pr-12"
-            >
-              <span>
-                <span className="label-tech text-muted-foreground">
-                  {t("supplyEyebrow")}
-                </span>
-                <span className="mt-2 block font-heading text-2xl font-semibold text-foreground">
-                  {t("supplyCta")}
-                </span>
-                <span className="mt-1 block text-sm text-muted-foreground">
-                  {t("supplyNote")}
-                </span>
-              </span>
-              <span className="mt-1 grid size-10 shrink-0 place-items-center rounded-full border border-border text-primary transition-colors group-hover:border-accent/60 group-hover:bg-accent/10">
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
-                />
-              </span>
-            </a>
-
-            <a
-              href={appUrl(`/${locale}/sign-up`)}
-              className="group flex items-start justify-between gap-6 border-t border-border py-6 sm:border-t-0 sm:border-l sm:pl-12"
-            >
-              <span>
-                <span className="label-tech text-muted-foreground">
-                  {t("demandEyebrow")}
-                </span>
-                <span className="mt-2 block font-heading text-2xl font-semibold text-foreground">
-                  {t("demandCta")}
-                </span>
-                <span className="mt-1 block text-sm text-muted-foreground">
-                  {t("demandNote")}
-                </span>
-              </span>
-              <span className="mt-1 grid size-10 shrink-0 place-items-center rounded-full border border-border text-primary transition-colors group-hover:border-accent/60 group-hover:bg-accent/10">
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
-                />
-              </span>
-            </a>
-          </div>
         </div>
       </section>
 
