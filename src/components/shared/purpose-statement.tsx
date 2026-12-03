@@ -42,7 +42,7 @@ function PurposeStatement() {
   }, []);
 
   return (
-    <div className="flex flex-1 flex-col">
+    <div>
       <h2
         ref={headingRef}
         className={cn(
@@ -53,7 +53,7 @@ function PurposeStatement() {
         {t("missionLead")}
       </h2>
 
-      <div className="mt-8 grid min-h-0 flex-1 grid-rows-2">
+      <div className="mx-auto mt-12 grid max-w-[66rem] gap-20">
         <div className="flex items-center">
           <div
             className={cn(
