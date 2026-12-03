@@ -5,6 +5,7 @@ import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
 import { PurposeFlow } from "@/components/shared/purpose-flow";
+import { PurposeStatement } from "@/components/shared/purpose-statement";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -129,16 +130,7 @@ export default async function HomePage() {
             <p className="label-tech text-sm text-accent-strong">
               {t("purposeEyebrow")}
             </p>
-            <h2 className="mt-4 text-[clamp(2rem,4vw,3rem)] leading-[1.18] font-semibold tracking-[-0.012em] text-pretty text-foreground">
-              {t("purposeStatementPart1")}{" "}
-              <span className="text-accent-strong">
-                {t("purposeStatementAccent1")}
-              </span>
-              {t("purposeStatementPart2")}{" "}
-              <span className="text-accent-strong">
-                {t("purposeStatementAccent2")}
-              </span>
-            </h2>
+            <PurposeStatement />
           </div>
         </div>
       </section>

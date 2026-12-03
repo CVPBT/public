@@ -73,12 +73,12 @@
     "supplyCta": "Publish capacity",
     "demandEyebrow": "Need capacity",
     "demandCta": "Find capacity",
-    "purposeEyebrow": "Our purpose",
+    "purposeEyebrow": "Our mission",
     "supplyNote": "Turn what sits idle into revenue.",
     "demandNote": "Meet demand peaks without new infrastructure.",
     "purposeStatementPart1": "Enable businesses with idle capacity to",
     "purposeStatementAccent1": "generate revenue by sharing their resources",
-    "purposeStatementPart2": ", and businesses with demand peaks to",
+    "purposeStatementPart2": "and businesses with demand peaks to",
     "purposeStatementAccent2": "respond without investing in new infrastructure."
   },
   "LocaleSwitcher": {
