@@ -129,7 +129,7 @@ export default async function HomePage() {
 
       <HowItWorks />
 
-      <section className="border-b border-border bg-background">
+      <section className="border-b border-border bg-surface-subtle">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
           <div className="mx-auto max-w-[56rem] text-center">
             <p className="label-tech text-sm text-accent-strong">
