@@ -94,7 +94,14 @@
     "howCard2Category": "Category",
     "howCard2Capacity": "Capacity",
     "howCard2LeadTime": "Lead time",
-    "howCard3Contact": "Contact available"
+    "howCard3Contact": "Contact available",
+    "howFigure1Label": "New listing",
+    "howFigure1Availability": "Immediate availability",
+    "howFigure3Label": "Active match",
+    "howFigure3Title": "Contact unlocked",
+    "howFigure3Email": "Email",
+    "howFigure3Phone": "Phone",
+    "howFigure3Note": "The negotiation stays between companies."
   },
   "LocaleSwitcher": {
     "label": "Language",

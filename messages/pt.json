@@ -94,7 +94,14 @@
     "howCard2Category": "Categoria",
     "howCard2Capacity": "Capacidade",
     "howCard2LeadTime": "Prazo",
-    "howCard3Contact": "Contacto disponível"
+    "howCard3Contact": "Contacto disponível",
+    "howFigure1Label": "Nova publicação",
+    "howFigure1Availability": "Disponibilidade imediata",
+    "howFigure3Label": "Correspondência ativa",
+    "howFigure3Title": "Contacto desbloqueado",
+    "howFigure3Email": "Email",
+    "howFigure3Phone": "Telefone",
+    "howFigure3Note": "A negociação fica entre as empresas."
   },
   "LocaleSwitcher": {
     "label": "Idioma",
