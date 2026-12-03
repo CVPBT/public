@@ -48,11 +48,11 @@
     "aboutBody": "Many companies have idle machines, space or equipment. Others need exactly that. CapCapacity organises supply and demand in one place.",
     "aboutCta": "Meet the company",
     "useCasesTitle": "What becomes possible",
-    "useCasesBody": "Three ways to turn installed capacity into revenue — or use it without investing.",
-    "useCase1Title": "Revenue from idle capacity",
-    "useCase1Body": "A machining company has a milling machine idle two days a week. It publishes that window, takes on work from another company and turns low demand into revenue.",
-    "useCase2Title": "Revenue from free space",
-    "useCase2Body": "A temperature-controlled warehouse has free space. It rents it to a company with seasonal stock and earns from space that would otherwise sit empty.",
+    "useCasesBody": "Three ways to use — and earn from — capacity that is already installed.",
+    "useCase1Title": "Production without investing",
+    "useCase1Body": "A machining company has a milling machine idle two days a week. It can publish that window and receive demand from another company.",
+    "useCase2Title": "Flexible storage",
+    "useCase2Body": "A temperature-controlled warehouse has free space. It can make it available to a company with seasonal stock.",
     "useCase3Title": "Equipment for a peak",
     "useCase3Body": "A company needs packaging capacity during a peak. It can find equipment and capacity without buying.",
     "platformCta": "See the platform",
@@ -104,7 +104,9 @@
     "howFigure3Note": "The negotiation stays between companies.",
     "howStep2Body": "Our algorithm compares category, attributes, availability and demand to find the strongest match — and shows why.",
     "howFigure2Caption": "Attributes matched. Factors explained.",
-    "howTitleAccent": "Publish yours."
+    "howTitleAccent": "Publish yours.",
+    "useCase4Title": "Revenue from low demand",
+    "useCase4Body": "A company with a seasonal drop in orders makes its idle production line available and turns fixed costs into revenue."
   },
   "LocaleSwitcher": {
     "label": "Language",

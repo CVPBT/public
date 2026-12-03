@@ -1,5 +1,10 @@
 import { cn } from "cn";
-import { ArrowRight, Package, Warehouse, Wrench } from "lucide-react";
+import {
+  ArrowRight,
+  CircleDollarSign,
+  Warehouse,
+  Wrench,
+} from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -36,11 +41,6 @@ export default async function HomePage() {
 
   const useCases = [
     {
-      icon: Package,
-      title: t("useCase1Title"),
-      body: t("useCase1Body"),
-    },
-    {
       icon: Warehouse,
       title: t("useCase2Title"),
       body: t("useCase2Body"),
@@ -49,6 +49,11 @@ export default async function HomePage() {
       icon: Wrench,
       title: t("useCase3Title"),
       body: t("useCase3Body"),
+    },
+    {
+      icon: CircleDollarSign,
+      title: t("useCase4Title"),
+      body: t("useCase4Body"),
     },
   ];
 
@@ -140,7 +145,6 @@ export default async function HomePage() {
                   key={useCase.title}
                   className={cn(
                     "p-6 sm:p-8",
-                    index === 1 && "bg-surface-subtle",
                     index > 0 &&
                       "border-t border-border md:border-t-0 md:border-l",
                   )}
