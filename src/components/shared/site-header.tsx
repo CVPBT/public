@@ -28,17 +28,11 @@ async function SiteHeader() {
           aria-label={t("mainNav")}
           className="hidden items-center gap-8 lg:flex"
         >
-          <Link href={routes.about} className={navLink}>
-            {t("about")}
-          </Link>
           <Link href={routes.platform} className={navLink}>
             {t("platform")}
           </Link>
           <Link href={routes.help} className={navLink}>
             {t("faq")}
-          </Link>
-          <Link href={routes.contact} className={navLink}>
-            {t("contact")}
           </Link>
         </nav>
 
@@ -78,17 +72,11 @@ async function SiteHeader() {
 
             <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] rounded-xl border border-border bg-surface p-2 shadow-panel">
               <nav aria-label={t("mainNav")} className="flex flex-col">
-                <Link href={routes.about} className={menuLink}>
-                  {t("about")}
-                </Link>
                 <Link href={routes.platform} className={menuLink}>
                   {t("platform")}
                 </Link>
                 <Link href={routes.help} className={menuLink}>
                   {t("faq")}
-                </Link>
-                <Link href={routes.contact} className={menuLink}>
-                  {t("contact")}
                 </Link>
               </nav>
 

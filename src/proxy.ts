@@ -10,14 +10,12 @@ const DEFAULT_APP_URL = "http://localhost:3000";
 // existir como ficheiros, mas são redirecionados para evitar conteúdo duplicado.
 const CANONICAL_SLUGS: Record<string, Record<string, string>> = {
   pt: {
-    "/about": "/sobre",
     "/platform": "/plataforma",
     "/contact": "/contacto",
     "/legal/privacy": "/legal/privacidade",
     "/legal/terms": "/legal/termos",
   },
   en: {
-    "/sobre": "/about",
     "/plataforma": "/platform",
     "/contacto": "/contact",
     "/legal/privacidade": "/legal/privacy",

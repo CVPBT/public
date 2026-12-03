@@ -1,6 +1,5 @@
 export const publicPaths = {
   home: { pt: "/", en: "/" },
-  about: { pt: "/sobre", en: "/about" },
   platform: { pt: "/plataforma", en: "/platform" },
   contact: { pt: "/contacto", en: "/contact" },
   help: { pt: "/help", en: "/help" },

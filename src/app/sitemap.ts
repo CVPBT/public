@@ -15,7 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const routes = siteRoutes(locale);
     const publicPaths = [
-      routes.about,
       routes.platform,
       routes.contact,
       routes.help,
@@ -27,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entries.push({
         url: absoluteUrl(localizedPath(locale, path)),
         changeFrequency: "monthly",
-        priority: path === routes.about || path === routes.platform ? 0.7 : 0.5,
+        priority: path === routes.platform ? 0.7 : 0.5,
       });
     }
   }

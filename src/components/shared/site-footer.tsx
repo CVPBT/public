@@ -44,9 +44,6 @@ async function SiteFooter() {
             <h2 className="font-sans text-[0.8125rem] font-semibold tracking-normal text-footer-foreground">
               {t("company")}
             </h2>
-            <Link href={routes.about} className={footerLink}>
-              {nav("about")}
-            </Link>
             <Link href={routes.help} className={footerLink}>
               {nav("faq")}
             </Link>
