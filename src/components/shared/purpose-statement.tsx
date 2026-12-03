@@ -42,7 +42,7 @@ function PurposeStatement() {
   }, []);
 
   return (
-    <div>
+    <div className="flex flex-1 flex-col">
       <h2
         ref={headingRef}
         className={cn(
@@ -53,33 +53,41 @@ function PurposeStatement() {
         {t("missionLead")}
       </h2>
 
-      <div className="mx-auto mt-16 grid max-w-[66rem] gap-16 sm:grid-cols-2">
-        <div
-          className={cn(
-            "text-left transition-[opacity,transform] delay-100 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
-            revealed ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0",
-          )}
-        >
-          <p className="label-tech text-sm text-foreground">
-            {t("missionSupplyEyebrow")}
-          </p>
-          <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
-            {t("missionSupplyPhrase")}
-          </p>
+      <div className="mt-8 grid min-h-0 flex-1 grid-rows-2">
+        <div className="flex items-center">
+          <div
+            className={cn(
+              "w-full max-w-[52rem] text-left transition-[opacity,transform] delay-100 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
+              revealed
+                ? "translate-y-0 opacity-100"
+                : "-translate-y-4 opacity-0",
+            )}
+          >
+            <p className="font-heading text-lg font-medium tracking-[0.04em] text-foreground uppercase">
+              {t("missionSupplyEyebrow")}
+            </p>
+            <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
+              {t("missionSupplyPhrase")}
+            </p>
+          </div>
         </div>
 
-        <div
-          className={cn(
-            "text-left transition-[opacity,transform] delay-200 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:mt-28 sm:text-right",
-            revealed ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
-          )}
-        >
-          <p className="label-tech text-sm text-foreground">
-            {t("missionDemandEyebrow")}
-          </p>
-          <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
-            {t("missionDemandPhrase")}
-          </p>
+        <div className="flex items-center justify-end">
+          <div
+            className={cn(
+              "w-full max-w-[52rem] text-left transition-[opacity,transform] delay-200 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:text-right",
+              revealed
+                ? "translate-y-0 opacity-100"
+                : "translate-y-4 opacity-0",
+            )}
+          >
+            <p className="font-heading text-lg font-medium tracking-[0.04em] text-foreground uppercase">
+              {t("missionDemandEyebrow")}
+            </p>
+            <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
+              {t("missionDemandPhrase")}
+            </p>
+          </div>
         </div>
       </div>
     </div>
