@@ -107,7 +107,13 @@
     "howTitleAccent": "Publique a sua.",
     "useCase4Title": "Rentabilizar a baixa procura",
     "useCase4Body": "Uma empresa com quebra sazonal de encomendas disponibiliza a linha de produção parada e transforma custos fixos em receita.",
-    "useCasesEyebrow": "Na prática"
+    "useCasesEyebrow": "Na prática",
+    "useCase2From": "Espaço vazio",
+    "useCase2To": "Receita",
+    "useCase3From": "Pico",
+    "useCase3To": "Capacidade",
+    "useCase4From": "Linha parada",
+    "useCase4To": "Receita"
   },
   "LocaleSwitcher": {
     "label": "Idioma",

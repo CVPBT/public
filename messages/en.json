@@ -107,7 +107,13 @@
     "howTitleAccent": "Publish yours.",
     "useCase4Title": "Revenue from low demand",
     "useCase4Body": "A company with a seasonal drop in orders makes its idle production line available and turns fixed costs into revenue.",
-    "useCasesEyebrow": "In practice"
+    "useCasesEyebrow": "In practice",
+    "useCase2From": "Empty space",
+    "useCase2To": "Revenue",
+    "useCase3From": "Peak",
+    "useCase3To": "Capacity",
+    "useCase4From": "Idle line",
+    "useCase4To": "Revenue"
   },
   "LocaleSwitcher": {
     "label": "Language",
