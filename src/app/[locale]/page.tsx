@@ -30,15 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function HomePage() {
   const t = await getTranslations("HomePage");
-  const about = await getTranslations("About");
   const locale = await getLocale();
   const routes = siteRoutes(locale);
-
-  const values = [
-    [about("value1Title"), about("value1Body")],
-    [about("value2Title"), about("value2Body")],
-    [about("value3Title"), about("value3Body")],
-  ] as const;
 
   const steps = [
     { title: t("step1Title"), body: t("step1Body") },
@@ -135,43 +128,6 @@ export default async function HomePage() {
       </section>
 
       <StartCtas />
-
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
-            <div>
-              <p className="label-tech">{t("aboutEyebrow")}</p>
-              <h2 className="mt-5 max-w-[13ch] text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.02] font-semibold tracking-[-0.012em] text-balance">
-                {t("aboutTitle")}
-              </h2>
-              <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-muted-foreground">
-                {t("aboutBody")}
-              </p>
-              <Link
-                href={routes.about}
-                className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
-              >
-                {t("aboutCta")}
-                <ArrowRight aria-hidden="true" className="size-4" />
-              </Link>
-            </div>
-
-            <ul className="divide-y divide-border border-y border-border lg:self-end">
-              {values.map(([title, body]) => (
-                <li
-                  key={title}
-                  className="grid gap-2 py-5 sm:grid-cols-[9rem_minmax(0,1fr)] sm:items-baseline sm:gap-6"
-                >
-                  <h3 className="text-h3">{title}</h3>
-                  <p className="max-w-[46ch] text-sm leading-relaxed text-muted-foreground">
-                    {body}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
