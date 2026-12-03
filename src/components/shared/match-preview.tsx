@@ -28,7 +28,7 @@ async function MatchPreview({ className }: Props) {
   return (
     <div
       className={cn(
-        "min-w-0 overflow-hidden rounded-xl border border-border bg-surface shadow-panel",
+        "min-w-0 overflow-hidden rounded-xl border border-border bg-surface text-foreground shadow-panel",
         className,
       )}
     >

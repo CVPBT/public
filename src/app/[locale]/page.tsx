@@ -12,7 +12,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
-import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -94,12 +93,25 @@ export default async function HomePage() {
 
   return (
     <div>
-      <section className="relative overflow-hidden border-b border-border bg-surface">
-        <div aria-hidden="true" className="blueprint-grid absolute inset-0" />
+      <section className="relative flex min-h-[calc(100dvh-4.5rem)] items-center overflow-hidden border-b border-footer-border bg-footer text-footer-foreground">
+        <div aria-hidden="true" className="absolute inset-0">
+          <Image
+            src="/images/hero-industrial-park.webp"
+            alt=""
+            fill
+            priority
+            fetchPriority="high"
+            sizes="100vw"
+            className="object-cover object-[62%_center]"
+          />
+          <div className="absolute inset-0 bg-footer/40 lg:bg-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-footer/85 via-footer/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-footer/70 via-transparent to-transparent" />
+        </div>
 
-        <div className="relative mx-auto grid max-w-[82rem] items-start gap-12 px-5 pt-12 pb-16 sm:px-8 sm:pt-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-16 lg:pt-20 lg:pb-24">
-          <div className="hero-rise min-w-0 lg:pt-4">
-            <p className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/85 px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] text-muted-foreground uppercase backdrop-blur-sm">
+        <div className="relative mx-auto grid w-full max-w-[82rem] items-center gap-12 px-5 pt-14 pb-16 sm:px-8 sm:pt-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-16 lg:pt-20 lg:pb-24">
+          <div className="hero-rise min-w-0">
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] text-footer-foreground uppercase backdrop-blur-sm">
               <span
                 aria-hidden="true"
                 className="size-1.5 rounded-full bg-accent"
@@ -107,66 +119,35 @@ export default async function HomePage() {
               {t("eyebrow")}
             </p>
 
-            <h1 className="mt-6 text-display">
+            <h1 className="mt-6 text-display text-footer-foreground">
               <span className="block">{t("heroTitle1")}</span>
               <span className="block">{t("heroTitle2")}</span>
             </h1>
 
-            <p className="mt-6 max-w-[47ch] text-lg leading-relaxed text-muted-foreground sm:text-xl">
+            <p className="mt-6 max-w-[47ch] text-lg leading-relaxed text-footer-muted sm:text-xl">
               {t("subtitle")}
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href={appUrl(`/${locale}/sign-up`)}
-                className={buttonVariants({ size: "lg" })}
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
               >
                 {t("createCompanyAccount")}
                 <ArrowRight aria-hidden="true" className="size-4" />
               </a>
               <Link
                 href="/#how-it-works"
-                className={buttonVariants({ variant: "outline", size: "lg" })}
+                className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
               >
                 {t("howItWorksCta")}
               </Link>
             </div>
           </div>
 
-          <figure className="hero-rise hero-rise-delayed relative min-w-0">
-            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-border bg-footer">
-              <Image
-                src="/images/cnc-machining.webp"
-                alt={t("imageAlt")}
-                fill
-                priority
-                fetchPriority="high"
-                sizes="(min-width: 1024px) 46vw, 100vw"
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-footer via-footer/20 to-transparent" />
-              <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-3 p-4 sm:p-5">
-                <span className="inline-flex items-center gap-2 rounded-full bg-footer/80 px-2.5 py-1 font-mono text-[9px] tracking-[0.12em] text-footer-foreground uppercase backdrop-blur-sm">
-                  <span
-                    aria-hidden="true"
-                    className="size-1.5 rounded-full bg-accent"
-                  />
-                  {t("imageBadge")}
-                </span>
-                <span className="font-mono text-[9px] tracking-[0.12em] text-footer-muted uppercase">
-                  CNC · 01
-                </span>
-              </div>
-            </div>
-
-            <div className="relative z-10 -mt-10 min-w-0 px-3 sm:-mt-14 sm:px-8 lg:-mt-20 lg:px-8">
-              <MatchPreview />
-            </div>
-
-            <figcaption className="mt-4 px-3 text-[11px] leading-relaxed text-muted-foreground sm:px-8">
-              {t("imageCaption")}
-            </figcaption>
-          </figure>
+          <div className="hero-rise hero-rise-delayed min-w-0 lg:pl-8">
+            <MatchPreview />
+          </div>
         </div>
       </section>
 
