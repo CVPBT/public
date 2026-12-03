@@ -76,10 +76,10 @@
     "purposeEyebrow": "Missão",
     "supplyNote": "Rentabiliza o que está parado.",
     "demandNote": "Responde a picos sem investir.",
-    "purposeStatementPart1": "Permitir que empresas com capacidade parada",
-    "purposeStatementAccent1": "gerem receita ao partilhar os seus recursos",
-    "purposeStatementPart2": "e que empresas com picos de procura",
-    "purposeStatementAccent2": "respondam sem investir em novas infraestruturas."
+    "missionSupplyLead": "Permitir que empresas com capacidade parada",
+    "missionSupplyAccent": "gerem receita ao partilhar os seus recursos.",
+    "missionDemandLead": "Permitir que empresas com picos de procura",
+    "missionDemandAccent": "respondam sem investir em novas infraestruturas."
   },
   "LocaleSwitcher": {
     "label": "Idioma",
