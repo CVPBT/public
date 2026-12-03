@@ -53,31 +53,31 @@ function PurposeStatement() {
         {t("missionLead")}
       </h2>
 
-      <div className="mx-auto mt-12 grid max-w-[62rem] gap-10 sm:grid-cols-2">
+      <div className="mx-auto mt-16 grid max-w-[66rem] gap-16 sm:grid-cols-2">
         <div
           className={cn(
             "text-left transition-[opacity,transform] delay-100 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
             revealed ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0",
           )}
         >
-          <p className="label-tech text-xs text-foreground">
+          <p className="label-tech text-sm text-foreground">
             {t("missionSupplyEyebrow")}
           </p>
-          <p className="mt-3 font-heading text-[clamp(1.5rem,2.5vw,2rem)] leading-[1.15] font-semibold text-accent-strong">
+          <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
             {t("missionSupplyPhrase")}
           </p>
         </div>
 
         <div
           className={cn(
-            "mt-12 text-left transition-[opacity,transform] delay-200 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:mt-16 sm:text-right",
+            "text-left transition-[opacity,transform] delay-200 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:mt-28 sm:text-right",
             revealed ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
           )}
         >
-          <p className="label-tech text-xs text-foreground">
+          <p className="label-tech text-sm text-foreground">
             {t("missionDemandEyebrow")}
           </p>
-          <p className="mt-3 font-heading text-[clamp(1.5rem,2.5vw,2rem)] leading-[1.15] font-semibold text-accent-strong">
+          <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
             {t("missionDemandPhrase")}
           </p>
         </div>

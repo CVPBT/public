@@ -122,10 +122,10 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden border-b border-border bg-background text-foreground">
+      <section className="relative flex min-h-[calc(100dvh-4.5rem)] items-center overflow-hidden border-b border-border bg-background text-foreground">
         <PurposeFlow />
 
-        <div className="relative mx-auto max-w-[82rem] px-5 py-28 text-left sm:px-8 sm:py-36">
+        <div className="relative mx-auto w-full max-w-[82rem] px-5 py-20 text-center sm:px-8 sm:py-24">
           <div className="mx-auto max-w-[68rem] text-center">
             <p className="label-tech text-sm text-accent-strong">
               {t("purposeEyebrow")}
