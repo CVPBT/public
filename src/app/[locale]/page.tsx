@@ -124,9 +124,9 @@ export default async function HomePage() {
       <section className="relative overflow-hidden border-b border-border bg-background text-foreground">
         <PurposeFlow />
 
-        <div className="relative mx-auto max-w-[82rem] px-5 py-24 sm:px-8 sm:py-28">
+        <div className="relative mx-auto max-w-[82rem] px-5 py-28 sm:px-8 sm:py-36">
           <p className="label-tech text-accent-strong">{t("purposeEyebrow")}</p>
-          <h2 className="mt-4 max-w-[68rem] text-[clamp(2rem,4vw,3rem)] leading-[1.12] font-semibold tracking-[-0.012em] text-balance text-foreground">
+          <h2 className="mt-4 max-w-[68rem] text-[clamp(2rem,4vw,3rem)] leading-[1.18] font-semibold tracking-[-0.012em] text-balance text-foreground">
             {t("purposeStatementLead")}{" "}
             <span className="text-accent-strong">
               {t("purposeStatementAccent")}
