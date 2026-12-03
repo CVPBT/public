@@ -105,21 +105,13 @@ export default async function HomePage() {
             className="object-cover object-[62%_center]"
           />
           <div className="absolute inset-0 bg-footer/40 lg:bg-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-r from-footer/85 via-footer/50 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-footer/70 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,24,45,0.96)_0%,rgba(7,24,45,0.68)_30%,rgba(7,24,45,0.34)_55%,rgba(7,24,45,0.08)_80%,transparent_100%)]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-footer/55 via-transparent to-transparent" />
         </div>
 
         <div className="relative mx-auto grid w-full max-w-[82rem] items-center gap-12 px-5 pt-14 pb-16 sm:px-8 sm:pt-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-16 lg:pt-20 lg:pb-24">
           <div className="hero-rise min-w-0">
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] text-footer-foreground uppercase backdrop-blur-sm">
-              <span
-                aria-hidden="true"
-                className="size-1.5 rounded-full bg-accent"
-              />
-              {t("eyebrow")}
-            </p>
-
-            <h1 className="mt-6 text-display text-footer-foreground">
+            <h1 className="text-display text-footer-foreground">
               <span className="block">{t("heroTitle1")}</span>
               <span className="block">{t("heroTitle2")}</span>
             </h1>
