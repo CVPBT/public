@@ -129,18 +129,20 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
-          <h2 className="mt-6 max-w-[64ch] text-[clamp(2rem,4.2vw,3.5rem)] leading-[1.06] font-semibold tracking-[-0.015em] text-balance">
-            {t("purposeStatement")}
-          </h2>
+          <div className="text-center">
+            <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
+            <h2 className="mt-6 text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-semibold tracking-[-0.012em] text-balance">
+              {t("purposeStatement")}
+            </h2>
+          </div>
 
           <div className="mt-12 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-7"
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-8"
             >
               <div className="flex items-center justify-between gap-4">
-                <span className="grid size-10 place-items-center rounded-md bg-accent/15 text-primary">
+                <span className="grid size-11 place-items-center rounded-md bg-accent/15 text-primary">
                   <Factory
                     aria-hidden="true"
                     className="size-4"
@@ -155,20 +157,20 @@ export default async function HomePage() {
               <p className="label-tech mt-6 text-accent-strong">
                 {t("supplyEyebrow")}
               </p>
-              <span className="mt-2 font-heading text-2xl font-semibold">
+              <span className="mt-2 font-heading text-[1.75rem] leading-tight font-semibold">
                 {t("supplyCta")}
               </span>
-              <span className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <span className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">
                 {t("supplyNote")}
               </span>
             </a>
 
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-7"
+              className="group flex flex-col rounded-xl border border-border bg-surface p-6 shadow-xs transition-[border-color,box-shadow] hover:border-accent/50 hover:shadow-sm sm:p-8"
             >
               <div className="flex items-center justify-between gap-4">
-                <span className="grid size-10 place-items-center rounded-md bg-accent/15 text-primary">
+                <span className="grid size-11 place-items-center rounded-md bg-accent/15 text-primary">
                   <TrendingUp
                     aria-hidden="true"
                     className="size-4"
@@ -183,10 +185,10 @@ export default async function HomePage() {
               <p className="label-tech mt-6 text-accent-strong">
                 {t("demandEyebrow")}
               </p>
-              <span className="mt-2 font-heading text-2xl font-semibold">
+              <span className="mt-2 font-heading text-[1.75rem] leading-tight font-semibold">
                 {t("demandCta")}
               </span>
-              <span className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <span className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">
                 {t("demandNote")}
               </span>
             </a>
