@@ -1,4 +1,4 @@
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { buttonVariants } from "@/components/ui/button";
@@ -25,96 +25,103 @@ async function AboutContent() {
   ];
 
   return (
-    <div className="mx-auto w-full max-w-[78rem] px-5 py-12 sm:px-8 sm:py-16">
-      <header className="grid gap-10 border-b border-border pb-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-end">
+    <div className="mx-auto w-full max-w-[82rem] px-5 py-16 sm:px-8 sm:py-20">
+      <header className="grid gap-10 border-b border-border pb-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-20">
         <div>
-          <p className="label-tech flex items-center gap-3">
-            <span aria-hidden="true" className="h-0.5 w-8 bg-primary" />
-            {t("eyebrow")}
-          </p>
-          <h1 className="mt-5 max-w-[20ch] text-h1">{t("title")}</h1>
-          <p className="mt-5 max-w-[55ch] text-lg leading-relaxed text-muted-foreground">
+          <p className="label-tech">{t("eyebrow")}</p>
+          <h1 className="mt-5 max-w-[16ch] text-h1">{t("title")}</h1>
+          <p className="mt-5 max-w-[54ch] text-lg leading-relaxed text-muted-foreground">
             {t("intro")}
           </p>
         </div>
 
-        <figure className="overflow-hidden border border-border bg-surface-subtle">
+        <div className="rounded-xl bg-footer p-6 text-footer-foreground sm:p-8">
+          <p className="label-tech text-footer-muted">{t("missionTitle")}</p>
+          <p className="mt-4 max-w-[22ch] font-heading text-2xl leading-[1.08] font-semibold text-balance">
+            {t("missionBody")}
+          </p>
+          <Link
+            href={routes.platform}
+            className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-accent underline-offset-4 hover:underline"
+          >
+            {home("platformCta")}
+            <ArrowRight aria-hidden="true" className="size-4" />
+          </Link>
+        </div>
+      </header>
+
+      <figure className="mt-12 overflow-hidden rounded-xl border border-border bg-surface-subtle">
+        <div className="relative aspect-[16/7] min-h-56">
           <Image
             src="/images/cnc-machining.webp"
             alt={home("imageAlt")}
-            width={1600}
-            height={817}
-            sizes="(min-width: 1024px) 45vw, 100vw"
-            className="h-auto w-full object-cover"
+            fill
+            sizes="(min-width: 1024px) 82rem, 100vw"
+            className="object-cover"
           />
-          <figcaption className="border-t border-border px-4 py-3 text-xs leading-relaxed text-muted-foreground">
-            {home("imageCaption")}
-          </figcaption>
-        </figure>
-      </header>
-
-      <section className="grid gap-10 border-b border-border py-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-        <div>
-          <h2 className="text-h2">{t("storyTitle")}</h2>
+          <div className="absolute inset-0 bg-gradient-to-t from-footer/70 via-transparent to-transparent" />
         </div>
+        <figcaption className="border-t border-border px-4 py-3 text-xs leading-relaxed text-muted-foreground">
+          {home("imageCaption")}
+        </figcaption>
+      </figure>
+
+      <section className="grid gap-10 border-b border-border py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <h2 className="text-h2">{t("storyTitle")}</h2>
         <div className="flex max-w-[65ch] flex-col gap-4 text-muted-foreground">
           <p className="leading-relaxed">{t("story1")}</p>
           <p className="leading-relaxed">{t("story2")}</p>
         </div>
       </section>
 
-      <section className="grid gap-10 border-b border-border py-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-        <div>
-          <p className="label-tech">{t("missionTitle")}</p>
-          <p className="mt-4 max-w-[18ch] font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.08] font-semibold text-balance">
-            {t("missionBody")}
+      <section className="border-b border-border py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-h2">{t("valuesTitle")}</h2>
+          <p className="max-w-[42ch] text-sm leading-relaxed text-muted-foreground">
+            {t("valuesIntro")}
           </p>
         </div>
-        <div>
-          <h2 className="text-h3">{t("valuesTitle")}</h2>
-          <ul className="mt-5 divide-y divide-border border-t border-border">
-            {values.map((value) => (
-              <li key={value.title} className="flex gap-4 py-4">
-                <Check
-                  aria-hidden="true"
-                  className="mt-0.5 size-4 shrink-0 text-primary"
-                />
-                <div>
-                  <h3 className="font-semibold">{value.title}</h3>
-                  <p className="mt-1 max-w-[52ch] text-sm leading-relaxed text-muted-foreground">
-                    {value.body}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
+
+        <ul className="mt-10 grid gap-px overflow-hidden border-y border-border bg-border sm:grid-cols-3">
+          {values.map((value) => (
+            <li key={value.title} className="bg-background p-6 sm:p-7">
+              <span aria-hidden="true" className="block h-0.5 w-7 bg-primary" />
+              <h3 className="mt-4 text-h3">{value.title}</h3>
+              <p className="mt-2 max-w-[32ch] text-sm leading-relaxed text-muted-foreground">
+                {value.body}
+              </p>
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <section className="border-b border-border py-14">
+      <section className="border-b border-border py-16">
         <div className="max-w-[54ch]">
           <h2 className="text-h2">{t("modelTitle")}</h2>
           <p className="mt-3 text-muted-foreground">{t("modelBody")}</p>
         </div>
-        <ol className="mt-8 grid border-y border-border sm:grid-cols-3">
+
+        <ol className="mt-8 border-y border-border">
           {steps.map((step, index) => (
             <li
               key={step.title}
-              className="border-b border-border p-6 last:border-b-0 sm:border-r sm:border-b-0 sm:p-8 sm:last:border-r-0"
+              className="grid gap-3 border-b border-border py-6 last:border-b-0 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-6"
             >
-              <span className="font-heading text-4xl leading-none font-semibold text-primary tabular-nums">
+              <span className="font-heading text-3xl leading-none text-primary tabular-nums">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <h3 className="mt-5 text-h3">{step.title}</h3>
-              <p className="mt-2 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
-                {step.body}
-              </p>
+              <div>
+                <h3 className="text-h3">{step.title}</h3>
+                <p className="mt-1 max-w-[52ch] text-sm leading-relaxed text-muted-foreground">
+                  {step.body}
+                </p>
+              </div>
             </li>
           ))}
         </ol>
       </section>
 
-      <section className="mt-14 flex flex-col gap-6 border-l-4 border-accent bg-surface p-7 sm:flex-row sm:items-end sm:justify-between sm:p-10">
+      <section className="mt-16 flex flex-col gap-6 rounded-xl border-l-4 border-accent bg-surface p-7 shadow-xs sm:flex-row sm:items-end sm:justify-between sm:p-10">
         <div>
           <h2 className="max-w-[24ch] text-h2">{t("ctaTitle")}</h2>
           <p className="mt-3 max-w-[52ch] text-muted-foreground">

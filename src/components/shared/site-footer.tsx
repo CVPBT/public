@@ -19,7 +19,7 @@ async function SiteFooter() {
 
   return (
     <footer className="on-inverse border-t-2 border-primary bg-footer text-footer-foreground">
-      <div className="mx-auto grid max-w-[78rem] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 md:gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 md:gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
         <div className="flex max-w-sm flex-col gap-3">
           <Brand inverse />
           <p className="text-sm leading-relaxed text-footer-muted">
@@ -38,9 +38,6 @@ async function SiteFooter() {
             <Link href={routes.platform} className={footerLink}>
               {nav("platform")}
             </Link>
-            <Link href={routes.help} className={footerLink}>
-              {t("help")}
-            </Link>
           </nav>
 
           <nav aria-label={t("company")} className="flex flex-col gap-2.5">
@@ -50,8 +47,8 @@ async function SiteFooter() {
             <Link href={routes.about} className={footerLink}>
               {nav("about")}
             </Link>
-            <Link href={routes.news} className={footerLink}>
-              {nav("news")}
+            <Link href={routes.help} className={footerLink}>
+              {nav("faq")}
             </Link>
             <Link href={routes.contact} className={footerLink}>
               {nav("contact")}
@@ -85,7 +82,7 @@ async function SiteFooter() {
       </div>
 
       <div className="border-t border-footer-border">
-        <div className="mx-auto flex max-w-[78rem] flex-col gap-1 px-5 py-5 text-xs text-footer-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
+        <div className="mx-auto flex max-w-[82rem] flex-col gap-1 px-5 py-5 text-xs text-footer-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p>© CapCapacity. {t("rights")}</p>
           <p>{t("builtFor")}</p>
         </div>

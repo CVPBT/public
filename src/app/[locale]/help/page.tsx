@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: Props) {
 
   return publicPageMetadata({
     locale,
-    path: "/help",
+    pathKey: "help",
     title: t("metaTitle"),
     description: t("metaDescription"),
   });

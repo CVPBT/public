@@ -21,30 +21,31 @@ function HelpContent() {
   const locale = useLocale();
 
   return (
-    <div className="mx-auto flex w-full max-w-[78rem] flex-col gap-10 px-5 py-12 sm:px-8 sm:py-16">
-      <header className="flex max-w-[70ch] flex-col gap-3 border-b border-border pb-8">
+    <div className="mx-auto flex w-full max-w-[82rem] flex-col gap-12 px-5 py-16 sm:px-8 sm:py-20">
+      <header className="flex max-w-[64ch] flex-col gap-4 border-b border-border pb-10">
         <p className="label-tech flex items-center gap-2">
           <LifeBuoy aria-hidden="true" className="size-4" strokeWidth={1.75} />
           {t("eyebrow")}
         </p>
-        <h1 className="text-h2">{t("title")}</h1>
-        <p className="text-base leading-relaxed text-muted-foreground">
+        <h1 className="text-h1">{t("title")}</h1>
+        <p className="text-lg leading-relaxed text-muted-foreground">
           {t("intro")}
         </p>
       </header>
 
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start">
-        <section className="flex flex-col gap-4">
-          <h2 className="text-h3">{t("faqTitle")}</h2>
-          <div className="divide-y divide-border rounded-lg border border-border bg-surface">
+        <section>
+          <div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface shadow-xs">
             {FAQ_IDS.map((id) => (
-              <details key={id} className="group px-5 py-4">
+              <details key={id} className="group px-5 py-5">
                 <summary className="cursor-pointer list-none font-medium text-foreground [&::-webkit-details-marker]:hidden">
                   <span className="flex items-start justify-between gap-4">
-                    <span>{t(`faq.${id}.question`)}</span>
+                    <span className="text-[0.9375rem] leading-relaxed">
+                      {t(`faq.${id}.question`)}
+                    </span>
                     <span
                       aria-hidden="true"
-                      className="mt-0.5 text-lg leading-none text-muted-foreground transition-transform group-open:rotate-45 motion-reduce:transition-none"
+                      className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full border border-border text-base leading-none text-muted-foreground transition-transform group-open:rotate-45 motion-reduce:transition-none"
                     >
                       +
                     </span>
@@ -58,8 +59,8 @@ function HelpContent() {
           </div>
         </section>
 
-        <aside className="flex flex-col gap-4">
-          <div className="rounded-lg border border-border bg-surface p-5">
+        <aside className="flex flex-col gap-4 lg:sticky lg:top-24">
+          <div className="rounded-xl border border-border bg-surface p-5 shadow-xs">
             <h2 className="font-heading text-base font-semibold">
               {t("contactTitle")}
             </h2>
@@ -109,7 +110,7 @@ function HelpContent() {
 
           <nav
             aria-label={t("legalLinksTitle")}
-            className="flex flex-col gap-2 rounded-lg border border-border bg-surface p-5 text-sm"
+            className="flex flex-col gap-2 rounded-xl border border-border bg-surface p-5 text-sm shadow-xs"
           >
             <h2 className="font-heading text-base font-semibold">
               {t("legalLinksTitle")}

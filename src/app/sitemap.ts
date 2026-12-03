@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const publicPaths = [
       routes.about,
       routes.platform,
-      routes.news,
       routes.contact,
       routes.help,
       routes.privacy,

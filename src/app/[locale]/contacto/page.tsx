@@ -10,11 +10,10 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
-  const path = locale === "pt" ? "/contacto" : "/contact";
 
   return publicPageMetadata({
     locale,
-    path,
+    pathKey: "contact",
     title: t("contactTitle"),
     description: t("contactDescription"),
   });

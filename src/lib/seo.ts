@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
+import { type PublicPathKey, pathFor } from "@/lib/public-paths";
 
 const DEFAULT_SITE_URL = "http://localhost:3001";
 
@@ -40,14 +41,14 @@ export function localizedPath(locale: string, path = ""): string {
 
 export function localeAlternates(
   locale: string,
-  path: string,
+  pathKey: PublicPathKey,
 ): NonNullable<Metadata["alternates"]> {
   return {
-    canonical: absoluteUrl(localizedPath(locale, path)),
+    canonical: absoluteUrl(localizedPath(locale, pathFor(pathKey, locale))),
     languages: Object.fromEntries(
       routing.locales.map((item) => [
         item,
-        absoluteUrl(localizedPath(item, path)),
+        absoluteUrl(localizedPath(item, pathFor(pathKey, item))),
       ]),
     ),
   };
@@ -55,18 +56,18 @@ export function localeAlternates(
 
 export function publicPageMetadata(args: {
   locale: string;
-  path: string;
+  pathKey: PublicPathKey;
   title: string;
   description: string;
   type?: "website" | "article";
 }): Metadata {
-  const { locale, path, title, description, type = "website" } = args;
-  const url = absoluteUrl(localizedPath(locale, path));
+  const { locale, pathKey, title, description, type = "website" } = args;
+  const url = absoluteUrl(localizedPath(locale, pathFor(pathKey, locale)));
 
   return {
     title: title.includes("CapCapacity") ? title : `${title} · CapCapacity`,
     description,
-    alternates: localeAlternates(locale, path),
+    alternates: localeAlternates(locale, pathKey),
     openGraph: {
       type,
       url,

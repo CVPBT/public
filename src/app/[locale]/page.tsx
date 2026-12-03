@@ -1,13 +1,17 @@
+import { cn } from "cn";
 import {
-  ArrowDownUp,
   ArrowRight,
+  FileText,
+  Handshake,
   Package,
+  Radar,
   Warehouse,
   Wrench,
 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
+import { MatchPreview } from "@/components/shared/match-preview";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
@@ -24,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return publicPageMetadata({
     locale,
-    path: "/",
+    pathKey: "home",
     title: t("title"),
     description: t("description"),
   });
@@ -36,31 +40,79 @@ export default async function HomePage() {
   const locale = await getLocale();
   const routes = siteRoutes(locale);
 
+  const proofs = [
+    {
+      icon: FileText,
+      title: t("proof1Title"),
+      body: t("proof1Body"),
+    },
+    {
+      icon: Radar,
+      title: t("proof2Title"),
+      body: t("proof2Body"),
+    },
+    {
+      icon: Handshake,
+      title: t("proof3Title"),
+      body: t("proof3Body"),
+    },
+  ];
+
+  const values = [
+    [about("value1Title"), about("value1Body")],
+    [about("value2Title"), about("value2Body")],
+    [about("value3Title"), about("value3Body")],
+  ] as const;
+
   const steps = [
     { title: t("step1Title"), body: t("step1Body") },
     { title: t("step2Title"), body: t("step2Body") },
     { title: t("step3Title"), body: t("step3Body") },
   ];
 
-  const categories = [
-    { name: t("cat1Name"), body: t("cat1Body") },
-    { name: t("cat2Name"), body: t("cat2Body") },
-    { name: t("cat3Name"), body: t("cat3Body") },
+  const useCases = [
+    {
+      icon: Package,
+      title: t("useCase1Title"),
+      body: t("useCase1Body"),
+    },
+    {
+      icon: Warehouse,
+      title: t("useCase2Title"),
+      body: t("useCase2Body"),
+    },
+    {
+      icon: Wrench,
+      title: t("useCase3Title"),
+      body: t("useCase3Body"),
+    },
   ];
+
+  const cncTags = [t("cat1Tag1"), t("cat1Tag2"), t("cat1Tag3")];
+  const storageTags = [t("cat2Tag1"), t("cat2Tag2"), t("cat2Tag3")];
+  const equipmentTags = [t("cat3Tag1"), t("cat3Tag2"), t("cat3Tag3")];
 
   return (
     <div>
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto grid max-w-[78rem] items-center gap-10 px-5 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-[minmax(0,1.06fr)_minmax(0,0.94fr)] lg:gap-14 lg:pt-16 xl:gap-20">
-          <div className="flex flex-col pb-2 lg:pb-16">
-            <p className="label-tech flex items-center gap-3">
-              <span aria-hidden="true" className="h-0.5 w-8 bg-primary" />
+      <section className="relative overflow-hidden border-b border-border bg-surface">
+        <div aria-hidden="true" className="blueprint-grid absolute inset-0" />
+
+        <div className="relative mx-auto grid max-w-[82rem] items-start gap-12 px-5 pt-12 pb-16 sm:px-8 sm:pt-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-16 lg:pt-20 lg:pb-24">
+          <div className="hero-rise min-w-0 lg:pt-4">
+            <p className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/85 px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] text-muted-foreground uppercase backdrop-blur-sm">
+              <span
+                aria-hidden="true"
+                className="size-1.5 rounded-full bg-accent"
+              />
               {t("eyebrow")}
             </p>
 
-            <h1 className="mt-5 max-w-[15ch] text-display">{t("title")}</h1>
+            <h1 className="mt-6 text-display">
+              <span className="block">{t("heroTitle1")}</span>
+              <span className="block">{t("heroTitle2")}</span>
+            </h1>
 
-            <p className="mt-5 max-w-[44ch] text-lg leading-relaxed text-muted-foreground sm:text-xl">
+            <p className="mt-6 max-w-[47ch] text-lg leading-relaxed text-muted-foreground sm:text-xl">
               {t("subtitle")}
             </p>
 
@@ -79,132 +131,112 @@ export default async function HomePage() {
                 {t("howItWorksCta")}
               </Link>
             </div>
-
-            <div className="mt-10 grid max-w-xl grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 border-t border-border-strong pt-5 text-center text-[0.625rem] leading-snug font-semibold tracking-[0.06em] text-muted-foreground uppercase sm:flex sm:gap-3 sm:text-[0.6875rem] sm:tracking-[0.1em]">
-              <span className="min-w-0 sm:shrink-0">
-                {t("boardSupplyLabel")}
-              </span>
-              <span
-                aria-hidden="true"
-                className="hidden h-px flex-1 bg-border-strong sm:block"
-              />
-              <span className="inline-flex shrink-0 items-center justify-self-center gap-1.5 bg-accent px-2 py-1 text-accent-foreground">
-                <ArrowDownUp aria-hidden="true" className="size-3.5" />
-                {t("boardMatch")}
-              </span>
-              <span
-                aria-hidden="true"
-                className="hidden h-px flex-1 bg-border-strong sm:block"
-              />
-              <span className="min-w-0 sm:shrink-0 sm:text-right">
-                {t("boardDemandLabel")}
-              </span>
-            </div>
           </div>
 
-          <figure className="-mx-5 sm:-mx-8 lg:mx-0 lg:pb-10">
-            <div className="relative overflow-hidden bg-surface-subtle">
+          <figure className="hero-rise hero-rise-delayed relative min-w-0">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-border bg-footer">
               <Image
                 src="/images/cnc-machining.webp"
                 alt={t("imageAlt")}
-                width={1600}
-                height={817}
-                sizes="(min-width: 1024px) 46vw, 100vw"
-                loading="eager"
+                fill
+                priority
                 fetchPriority="high"
-                className="h-auto w-full object-cover"
+                sizes="(min-width: 1024px) 46vw, 100vw"
+                className="object-cover"
               />
-              <span
-                aria-hidden="true"
-                className="absolute bottom-0 left-0 h-1 w-24 bg-accent"
-              />
+              <div className="absolute inset-0 bg-gradient-to-t from-footer via-footer/20 to-transparent" />
+              <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-3 p-4 sm:p-5">
+                <span className="inline-flex items-center gap-2 rounded-full bg-footer/80 px-2.5 py-1 font-mono text-[9px] tracking-[0.12em] text-footer-foreground uppercase backdrop-blur-sm">
+                  <span
+                    aria-hidden="true"
+                    className="size-1.5 rounded-full bg-accent"
+                  />
+                  {t("imageBadge")}
+                </span>
+                <span className="font-mono text-[9px] tracking-[0.12em] text-footer-muted uppercase">
+                  CNC · 01
+                </span>
+              </div>
             </div>
-            <figcaption className="flex items-start gap-3 px-5 pt-3 pb-8 text-xs leading-relaxed text-muted-foreground sm:px-8 lg:px-0 lg:pb-0">
-              <span
-                aria-hidden="true"
-                className="mt-2 h-px w-5 shrink-0 bg-accent"
-              />
+
+            <div className="relative z-10 -mt-10 min-w-0 px-3 sm:-mt-14 sm:px-8 lg:-mt-20 lg:px-8">
+              <MatchPreview />
+            </div>
+
+            <figcaption className="mt-4 px-3 text-[11px] leading-relaxed text-muted-foreground sm:px-8">
               {t("imageCaption")}
             </figcaption>
           </figure>
         </div>
       </section>
 
-      <section className="border-b border-border">
-        <div className="mx-auto grid max-w-[78rem] gap-10 px-5 py-(--section-y) sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-          <div className="flex flex-col items-start">
-            <p className="label-tech flex items-center gap-3">
-              <span aria-hidden="true" className="h-0.5 w-8 bg-primary" />
-              {t("aboutEyebrow")}
-            </p>
-            <h2 className="mt-6 max-w-[18ch] text-h2">{t("aboutTitle")}</h2>
-            <p className="mt-3 max-w-[46ch] text-muted-foreground">
-              {t("aboutBody")}
-            </p>
-            <Link
-              href={routes.about}
-              className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
-            >
-              {t("aboutCta")}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </Link>
-          </div>
+      <section className="border-b border-border bg-background">
+        <div className="mx-auto grid max-w-[82rem] gap-8 px-5 py-10 sm:px-8 sm:py-12 md:grid-cols-3 md:gap-0">
+          {proofs.map((proof, index) => {
+            const Icon = proof.icon;
 
-          <ul className="divide-y divide-border border-y border-border-strong">
-            {[
-              [about("value1Title"), about("value1Body")],
-              [about("value2Title"), about("value2Body")],
-              [about("value3Title"), about("value3Body")],
-            ].map(([title, body]) => (
-              <li
-                key={title}
-                className="grid gap-2 py-5 sm:grid-cols-[10rem_minmax(0,1fr)] sm:items-baseline sm:gap-6"
+            return (
+              <div
+                key={proof.title}
+                className={cn(
+                  "flex gap-4 md:px-8",
+                  index === 0 && "md:pl-0",
+                  index === 2 && "md:pr-0",
+                  index > 0 &&
+                    "border-t border-border pt-8 md:border-t-0 md:border-l md:pt-0",
+                )}
               >
-                <h3 className="text-h3">{title}</h3>
-                <p className="max-w-[46ch] text-sm leading-relaxed text-muted-foreground">
-                  {body}
-                </p>
-              </li>
-            ))}
-          </ul>
+                <span className="grid size-10 shrink-0 place-items-center rounded-md border border-border bg-surface text-primary">
+                  <Icon
+                    aria-hidden="true"
+                    className="size-4"
+                    strokeWidth={1.6}
+                  />
+                </span>
+                <div>
+                  <p className="font-heading text-lg font-semibold">
+                    {proof.title}
+                  </p>
+                  <p className="mt-1 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
+                    {proof.body}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
         </div>
       </section>
 
-      <section className="border-b border-border">
-        <div className="mx-auto max-w-[78rem] px-5 py-(--section-y) sm:px-8">
-          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-            <div className="flex flex-col items-start">
-              <span aria-hidden="true" className="h-1 w-10 bg-primary" />
-              <h2 className="mt-6 max-w-[16ch] text-h2">
-                {t("categoriesTitle")}
+      <section className="border-b border-border bg-surface">
+        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
+            <div>
+              <p className="label-tech">{t("aboutEyebrow")}</p>
+              <h2 className="mt-5 max-w-[13ch] text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.02] font-semibold tracking-[-0.012em] text-balance">
+                {t("aboutTitle")}
               </h2>
-              <p className="mt-3 max-w-[42ch] text-muted-foreground">
-                {t("categoriesBody")}
+              <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-muted-foreground">
+                {t("aboutBody")}
               </p>
               <Link
-                href={routes.platform}
-                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
+                href={routes.about}
+                className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
               >
-                {t("platformCta")}
+                {t("aboutCta")}
                 <ArrowRight aria-hidden="true" className="size-4" />
               </Link>
             </div>
 
-            <ul className="border-t border-border-strong">
-              {categories.map((category, index) => (
+            <ul className="divide-y divide-border border-y border-border lg:self-end">
+              {values.map(([title, body]) => (
                 <li
-                  key={category.name}
-                  className="grid gap-2 border-b border-border py-6 sm:grid-cols-[3rem_minmax(0,1fr)] sm:items-baseline sm:gap-6 sm:py-7"
+                  key={title}
+                  className="grid gap-2 py-5 sm:grid-cols-[9rem_minmax(0,1fr)] sm:items-baseline sm:gap-6"
                 >
-                  <span className="font-heading text-sm font-semibold text-muted-foreground tabular-nums">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <div className="min-w-0">
-                    <h3 className="text-h3">{category.name}</h3>
-                    <p className="mt-2 max-w-[58ch] text-sm leading-relaxed text-muted-foreground">
-                      {category.body}
-                    </p>
-                  </div>
+                  <h3 className="text-h3">{title}</h3>
+                  <p className="max-w-[46ch] text-sm leading-relaxed text-muted-foreground">
+                    {body}
+                  </p>
                 </li>
               ))}
             </ul>
@@ -212,80 +244,238 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section
-        id="how-it-works"
-        className="scroll-mt-20 border-b border-border bg-surface"
-      >
-        <div className="mx-auto max-w-[78rem] px-5 py-(--section-y) sm:px-8">
-          <div className="max-w-[54ch]">
-            <h2 className="text-h2">{t("howTitle")}</h2>
-            <p className="mt-3 text-muted-foreground">{t("howBody")}</p>
+      <section className="border-b border-border bg-background">
+        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-[54ch]">
+              <h2 className="text-h1">{t("categoriesTitle")}</h2>
+              <p className="mt-3 max-w-[52ch] text-muted-foreground">
+                {t("categoriesBody")}
+              </p>
+            </div>
+            <Link
+              href={routes.platform}
+              className="inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
+            >
+              {t("platformCta")}
+              <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
           </div>
 
-          <ol className="mt-10 grid border-y border-border sm:grid-cols-3">
-            {steps.map((step, index) => (
-              <li
-                key={step.title}
-                className="border-b border-border p-6 last:border-b-0 sm:border-r sm:border-b-0 sm:p-8 sm:last:border-r-0"
-              >
-                <span className="font-heading text-4xl leading-none font-semibold text-primary tabular-nums">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-5 text-h3">{step.title}</h3>
-                <p className="mt-2 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
-                  {step.body}
+          <div className="mt-10 grid gap-4 lg:grid-cols-12">
+            <Link
+              href={routes.platform}
+              className="group relative min-h-[26rem] overflow-hidden rounded-xl border border-border bg-footer lg:col-span-7 lg:row-span-2 lg:min-h-[27rem]"
+            >
+              <Image
+                src="/images/cnc-machining.webp"
+                alt={t("imageAlt")}
+                fill
+                sizes="(min-width: 1024px) 56vw, 100vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-[1.03] motion-reduce:transition-none"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-footer via-footer/45 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                <p className="font-mono text-[10px] tracking-[0.12em] text-accent uppercase">
+                  01 / {t("cat1Kicker")}
                 </p>
-              </li>
-            ))}
-          </ol>
+                <h3 className="mt-2 font-heading text-3xl font-semibold text-footer-foreground sm:text-4xl">
+                  {t("cat1Name")}
+                </h3>
+                <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-footer-muted">
+                  {t("cat1Body")}
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {cncTags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-sm border border-footer-border bg-footer/35 px-2 py-1 font-mono text-[9px] tracking-[0.08em] text-footer-foreground uppercase"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-footer-foreground">
+                  {t("platformCta")}
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                  />
+                </span>
+              </div>
+            </Link>
+
+            <Link
+              href={routes.platform}
+              className="group flex min-h-[13rem] flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 transition-colors hover:border-primary/30 sm:p-7 lg:col-span-5"
+            >
+              <div className="flex items-start justify-between gap-4">
+                <div>
+                  <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
+                    <Warehouse
+                      aria-hidden="true"
+                      className="size-4"
+                      strokeWidth={1.6}
+                    />
+                  </span>
+                  <h3 className="mt-4 text-h3">{t("cat2Name")}</h3>
+                  <p className="mt-2 max-w-[40ch] text-sm leading-relaxed text-muted-foreground">
+                    {t("cat2Body")}
+                  </p>
+                </div>
+                <ArrowRight
+                  aria-hidden="true"
+                  className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 motion-reduce:transition-none"
+                />
+              </div>
+
+              <div className="mt-6 flex items-end gap-1.5" aria-hidden="true">
+                {[36, 52, 44, 68, 58, 76, 64, 84].map((height, index) => (
+                  <span
+                    key={height}
+                    className={cn(
+                      "w-4 rounded-t-sm bg-primary/15",
+                      index === 5 && "bg-accent",
+                    )}
+                    style={{ height: `${height}px` }}
+                  />
+                ))}
+              </div>
+
+              <div className="mt-4 flex flex-wrap gap-2">
+                {storageTags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-sm border border-border bg-surface px-2 py-1 font-mono text-[9px] tracking-[0.08em] text-muted-foreground uppercase"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </Link>
+
+            <Link
+              href={routes.platform}
+              className="group relative flex min-h-[13rem] flex-col justify-between overflow-hidden rounded-xl bg-footer p-6 text-footer-foreground sm:p-7 lg:col-span-5"
+            >
+              <Wrench
+                aria-hidden="true"
+                className="absolute -right-6 -bottom-8 size-40 text-white/5"
+                strokeWidth={1}
+              />
+              <div className="relative">
+                <span className="grid size-10 place-items-center rounded-md border border-footer-border bg-white/5 text-accent">
+                  <Wrench
+                    aria-hidden="true"
+                    className="size-4"
+                    strokeWidth={1.6}
+                  />
+                </span>
+                <h3 className="mt-4 text-h3 text-footer-foreground">
+                  {t("cat3Name")}
+                </h3>
+                <p className="mt-2 max-w-[40ch] text-sm leading-relaxed text-footer-muted">
+                  {t("cat3Body")}
+                </p>
+              </div>
+              <div className="relative mt-6 flex flex-wrap gap-2">
+                {equipmentTags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-sm border border-footer-border px-2 py-1 font-mono text-[9px] tracking-[0.08em] text-footer-muted uppercase"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </Link>
+          </div>
         </div>
       </section>
 
-      <section className="border-b border-border">
-        <div className="mx-auto max-w-[78rem] px-5 py-(--section-y) sm:px-8">
+      <section
+        id="how-it-works"
+        className="relative scroll-mt-24 overflow-hidden border-b border-footer-border bg-footer text-footer-foreground"
+      >
+        <div
+          aria-hidden="true"
+          className="blueprint-grid blueprint-grid-inverse absolute inset-0"
+        />
+
+        <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+          <div className="grid gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-20">
+            <div>
+              <h2 className="text-h1 text-footer-foreground">
+                {t("howTitle")}
+              </h2>
+              <p className="mt-4 max-w-[44ch] text-footer-muted">
+                {t("howBody")}
+              </p>
+              <Link
+                href={routes.platform}
+                className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-accent underline-offset-4 hover:underline"
+              >
+                {t("platformCta")}
+                <ArrowRight aria-hidden="true" className="size-4" />
+              </Link>
+            </div>
+
+            <ol className="border-t border-footer-border">
+              {steps.map((step, index) => (
+                <li
+                  key={step.title}
+                  className="grid gap-3 border-b border-footer-border py-6 sm:grid-cols-[4rem_minmax(0,1fr)] sm:gap-6"
+                >
+                  <span className="font-heading text-3xl leading-none text-accent tabular-nums">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-semibold text-footer-foreground">
+                      {step.title}
+                    </h3>
+                    <p className="mt-1 max-w-[48ch] text-sm leading-relaxed text-footer-muted">
+                      {step.body}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-border bg-background">
+        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
           <div className="max-w-[56ch]">
-            <h2 className="text-h2">{t("useCasesTitle")}</h2>
+            <h2 className="text-h1">{t("useCasesTitle")}</h2>
             <p className="mt-3 text-muted-foreground">{t("useCasesBody")}</p>
           </div>
 
-          <div className="mt-10 grid gap-px overflow-hidden border border-border bg-border md:grid-cols-3">
-            {[
-              {
-                icon: Package,
-                title: t("useCase1Title"),
-                body: t("useCase1Body"),
-              },
-              {
-                icon: Warehouse,
-                title: t("useCase2Title"),
-                body: t("useCase2Body"),
-              },
-              {
-                icon: Wrench,
-                title: t("useCase3Title"),
-                body: t("useCase3Body"),
-              },
-            ].map((useCase) => {
+          <div className="mt-10 grid border-y border-border md:grid-cols-3">
+            {useCases.map((useCase, index) => {
               const Icon = useCase.icon;
 
               return (
                 <article
                   key={useCase.title}
-                  className="flex flex-col gap-5 bg-surface p-6 sm:p-7"
+                  className={cn(
+                    "p-6 sm:p-8",
+                    index === 1 && "bg-surface-subtle",
+                    index > 0 &&
+                      "border-t border-border md:border-t-0 md:border-l",
+                  )}
                 >
-                  <span className="grid size-10 place-items-center rounded-md bg-surface-subtle text-primary">
+                  <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
                     <Icon
                       aria-hidden="true"
                       className="size-4"
                       strokeWidth={1.6}
                     />
                   </span>
-                  <div>
-                    <h3 className="text-h3">{useCase.title}</h3>
-                    <p className="mt-2 max-w-[40ch] text-sm leading-relaxed text-muted-foreground">
-                      {useCase.body}
-                    </p>
-                  </div>
+                  <h3 className="mt-6 text-h3">{useCase.title}</h3>
+                  <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-muted-foreground">
+                    {useCase.body}
+                  </p>
                 </article>
               );
             })}
@@ -293,89 +483,35 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-[78rem] px-5 py-(--section-y) sm:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div className="max-w-[54ch]">
-              <h2 className="text-h2">{t("newsTitle")}</h2>
-              <p className="mt-3 text-muted-foreground">{t("newsBody")}</p>
-            </div>
-            <Link
-              href={routes.news}
-              className="inline-flex items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
-            >
-              {t("newsCta")}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </Link>
-          </div>
+      <section className="relative overflow-hidden bg-footer text-footer-foreground">
+        <div
+          aria-hidden="true"
+          className="blueprint-grid blueprint-grid-inverse absolute inset-0"
+        />
 
-          <div className="mt-8 grid gap-px border border-border bg-border md:grid-cols-3">
-            {[
-              {
-                id: "capacidade-ociosa",
-                date: t("news1Date"),
-                title: t("news1Title"),
-                excerpt: t("news1Excerpt"),
-              },
-              {
-                id: "producao-cnc",
-                date: t("news2Date"),
-                title: t("news2Title"),
-                excerpt: t("news2Excerpt"),
-              },
-              {
-                id: "armazenagem",
-                date: t("news3Date"),
-                title: t("news3Title"),
-                excerpt: t("news3Excerpt"),
-              },
-            ].map((article) => (
-              <Link
-                key={article.id}
-                href={`${routes.news}#${article.id}`}
-                className="group flex flex-col gap-3 bg-surface p-6 transition-colors hover:bg-surface-subtle sm:p-7"
-              >
-                <time className="label-tech">{article.date}</time>
-                <h3 className="text-h3 underline-offset-4 group-hover:underline">
-                  {article.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  {article.excerpt}
-                </p>
-                <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-sm font-medium text-primary">
-                  {t("newsCta")}
-                  <ArrowRight aria-hidden="true" className="size-3.5" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-footer text-footer-foreground">
-        <div className="mx-auto grid max-w-[78rem] gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="relative mx-auto flex max-w-[82rem] flex-col gap-10 px-5 py-20 sm:px-8 sm:py-24 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <span aria-hidden="true" className="block h-1 w-10 bg-accent" />
-            <h2 className="mt-6 max-w-[24ch] text-h2 text-footer-foreground">
+            <h2 className="max-w-[16ch] text-h1 text-footer-foreground">
               {t("ctaTitle")}
             </h2>
-            <p className="mt-3 max-w-[54ch] text-footer-muted">
+            <p className="mt-4 max-w-[52ch] text-footer-muted">
               {t("ctaBody")}
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-3">
+
+          <div className="flex flex-wrap gap-3">
             <a
               href={appUrl(`/${locale}/sign-up`)}
-              className="inline-flex h-11 items-center justify-center rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
             >
-              {t("createCompanyAccount")}
+              {t("ctaPrimary")}
               <ArrowRight aria-hidden="true" className="size-4" />
             </a>
             <Link
               href={routes.contact}
-              className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/30 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10"
+              className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
             >
-              {t("talkToUs")}
+              {t("ctaSecondary")}
             </Link>
           </div>
         </div>

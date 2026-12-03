@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
 
   return publicPageMetadata({
     locale,
-    path: "/legal/termos",
+    pathKey: "terms",
     title: t("metaTitle"),
     description: t("metaDescription"),
   });

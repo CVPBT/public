@@ -1,13 +1,12 @@
-export function siteRoutes(locale: string) {
-  const pt = locale !== "en";
+import { pathFor } from "@/lib/public-paths";
 
+export function siteRoutes(locale: string) {
   return {
-    about: pt ? "/sobre" : "/about",
-    platform: pt ? "/plataforma" : "/platform",
-    news: pt ? "/novidades" : "/news",
-    contact: pt ? "/contacto" : "/contact",
-    help: "/help",
-    privacy: pt ? "/legal/privacidade" : "/legal/privacy",
-    terms: pt ? "/legal/termos" : "/legal/terms",
+    about: pathFor("about", locale),
+    platform: pathFor("platform", locale),
+    contact: pathFor("contact", locale),
+    help: pathFor("help", locale),
+    privacy: pathFor("privacy", locale),
+    terms: pathFor("terms", locale),
   };
 }

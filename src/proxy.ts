@@ -6,6 +6,25 @@ const intlMiddleware = createMiddleware(routing);
 
 const DEFAULT_APP_URL = "http://localhost:3000";
 
+// Cada locale tem um slug canónico. Os slugs do outro locale continuam a
+// existir como ficheiros, mas são redirecionados para evitar conteúdo duplicado.
+const CANONICAL_SLUGS: Record<string, Record<string, string>> = {
+  pt: {
+    "/about": "/sobre",
+    "/platform": "/plataforma",
+    "/contact": "/contacto",
+    "/legal/privacy": "/legal/privacidade",
+    "/legal/terms": "/legal/termos",
+  },
+  en: {
+    "/sobre": "/about",
+    "/plataforma": "/platform",
+    "/contacto": "/contact",
+    "/legal/privacidade": "/legal/privacy",
+    "/legal/termos": "/legal/terms",
+  },
+};
+
 // These paths belong to the authenticated product. The public deployment must
 // never render them; it forwards them to the app domain, preserving locale,
 // path and query string.
@@ -53,6 +72,15 @@ export function proxy(request: NextRequest) {
 
   if (locale) {
     const segment = getSegmentAfterLocale(pathname, locale);
+    const canonicalSegment =
+      CANONICAL_SLUGS[locale]?.[segment.replace(/\/$/, "")];
+
+    if (canonicalSegment) {
+      const target = request.nextUrl.clone();
+      target.pathname = `/${locale}${canonicalSegment}`;
+
+      return NextResponse.redirect(target, 308);
+    }
 
     if (isAppPath(segment)) {
       const appBase = (

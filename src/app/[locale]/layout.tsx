@@ -1,5 +1,9 @@
 import type { Viewport } from "next";
-import { Barlow_Condensed, Source_Sans_3 } from "next/font/google";
+import {
+  Barlow_Condensed,
+  IBM_Plex_Mono,
+  Source_Sans_3,
+} from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
@@ -20,6 +24,13 @@ const display = Barlow_Condensed({
 const body = Source_Sans_3({
   subsets: ["latin"],
   variable: "--font-body-brand",
+  display: "swap",
+});
+
+const mono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-mono-brand",
   display: "swap",
 });
 
@@ -64,7 +75,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html
       lang={locale}
-      className={`${display.variable} ${body.variable}`}
+      className={`${display.variable} ${body.variable} ${mono.variable}`}
       data-scroll-behavior="smooth"
     >
       <body className="min-h-dvh bg-background text-foreground antialiased">

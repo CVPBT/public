@@ -34,15 +34,15 @@ function LegalDocument({
   const t = useTranslations(namespace);
 
   return (
-    <article className="mx-auto flex w-full max-w-[78rem] flex-col px-5 py-12 sm:px-8 sm:py-16">
-      <header className="flex max-w-[70ch] flex-col gap-3 border-b border-border pb-8">
+    <article className="mx-auto flex w-full max-w-[82rem] flex-col px-5 py-16 sm:px-8 sm:py-20">
+      <header className="flex max-w-[70ch] flex-col gap-3 border-b border-border pb-10">
         <p className="label-tech flex items-center gap-2">
           <Scale aria-hidden="true" className="size-4" strokeWidth={1.75} />
           {t("eyebrow")}
         </p>
-        <h1 className="text-h2">{t("title")}</h1>
+        <h1 className="text-h1">{t("title")}</h1>
         <p className="text-xs text-muted-foreground">{t("updated")}</p>
-        <p className="text-base leading-relaxed text-muted-foreground">
+        <p className="text-lg leading-relaxed text-muted-foreground">
           {t("intro")}
         </p>
       </header>
@@ -72,7 +72,7 @@ function LegalDocument({
         })}
       </div>
 
-      <footer className="mt-12 max-w-[75ch] rounded-lg border border-border bg-surface p-5 sm:p-6">
+      <footer className="mt-12 max-w-[75ch] rounded-xl border border-border bg-surface p-5 shadow-xs sm:p-6">
         <h2 className="font-heading text-base font-semibold">
           {t("contactTitle")}
         </h2>

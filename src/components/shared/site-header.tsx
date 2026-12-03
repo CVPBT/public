@@ -9,7 +9,7 @@ import { appUrl } from "@/lib/app-url";
 import { siteRoutes } from "@/lib/site-routes";
 
 const navLink =
-  "relative py-2 text-[0.9375rem] font-medium text-muted-foreground transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:content-[''] hover:text-foreground hover:after:scale-x-100 focus-visible:text-foreground focus-visible:after:scale-x-100";
+  "relative py-2 text-[0.875rem] font-medium text-muted-foreground transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:content-[''] hover:text-foreground hover:after:scale-x-100 focus-visible:text-foreground focus-visible:after:scale-x-100";
 
 const quietAction =
   "rounded-md px-3 py-2 text-sm font-medium text-foreground transition-colors hover:bg-surface-subtle";
@@ -24,8 +24,8 @@ async function SiteHeader() {
   const signUpHref = appUrl(`/${locale}/sign-up`);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-surface">
-      <div className="mx-auto flex h-[4.5rem] max-w-[78rem] items-center justify-between gap-6 px-5 sm:px-8">
+    <header className="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur-md">
+      <div className="mx-auto flex h-[4.5rem] max-w-[82rem] items-center justify-between gap-6 px-5 sm:px-8">
         <Brand />
 
         <nav
@@ -38,8 +38,8 @@ async function SiteHeader() {
           <Link href={routes.platform} className={navLink}>
             {t("platform")}
           </Link>
-          <Link href={routes.news} className={navLink}>
-            {t("news")}
+          <Link href={routes.help} className={navLink}>
+            {t("faq")}
           </Link>
           <Link href={routes.contact} className={navLink}>
             {t("contact")}
@@ -78,7 +78,7 @@ async function SiteHeader() {
               <span className="sr-only">{t("menu")}</span>
             </summary>
 
-            <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] rounded-lg border border-border bg-surface p-2 shadow-md">
+            <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] rounded-xl border border-border bg-surface p-2 shadow-panel">
               <nav aria-label={t("mainNav")} className="flex flex-col">
                 <Link href={routes.about} className={menuLink}>
                   {t("about")}
@@ -86,8 +86,8 @@ async function SiteHeader() {
                 <Link href={routes.platform} className={menuLink}>
                   {t("platform")}
                 </Link>
-                <Link href={routes.news} className={menuLink}>
-                  {t("news")}
+                <Link href={routes.help} className={menuLink}>
+                  {t("faq")}
                 </Link>
                 <Link href={routes.contact} className={menuLink}>
                   {t("contact")}
