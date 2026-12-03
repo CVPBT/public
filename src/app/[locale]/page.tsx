@@ -131,9 +131,14 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="max-w-[56ch]">
-            <h2 className="text-h1">{t("useCasesTitle")}</h2>
-            <p className="mt-3 text-muted-foreground">{t("useCasesBody")}</p>
+          <div className="mx-auto max-w-[56rem] text-center">
+            <p className="label-tech text-sm text-accent-strong">
+              {t("useCasesEyebrow")}
+            </p>
+            <h2 className="mt-3 text-h1">{t("useCasesTitle")}</h2>
+            <p className="mx-auto mt-3 max-w-[52ch] text-muted-foreground">
+              {t("useCasesBody")}
+            </p>
           </div>
 
           <div className="mt-10 grid border-y border-border md:grid-cols-3">

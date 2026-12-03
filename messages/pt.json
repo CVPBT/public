@@ -48,7 +48,7 @@
     "aboutBody": "Muitas empresas têm máquinas, espaço ou equipamento parado. Outras precisam exatamente disso. A CapCapacity organiza essa oferta e procura num só lugar.",
     "aboutCta": "Conhecer a empresa",
     "useCasesTitle": "O que se torna possível",
-    "useCasesBody": "Alguns exemplos do que as empresas podem fazer.",
+    "useCasesBody": "Alguns exemplos do que é possível.",
     "useCase1Title": "Produção sem investir",
     "useCase1Body": "Uma metalomecânica tem uma fresadora parada dois dias por semana. Pode publicar essa janela e receber procura de outra empresa.",
     "useCase2Title": "Armazenagem flexível",
@@ -106,7 +106,8 @@
     "howFigure2Caption": "Atributos cruzados. Fatores explicados.",
     "howTitleAccent": "Publique a sua.",
     "useCase4Title": "Rentabilizar a baixa procura",
-    "useCase4Body": "Uma empresa com quebra sazonal de encomendas disponibiliza a linha de produção parada e transforma custos fixos em receita."
+    "useCase4Body": "Uma empresa com quebra sazonal de encomendas disponibiliza a linha de produção parada e transforma custos fixos em receita.",
+    "useCasesEyebrow": "Na prática"
   },
   "LocaleSwitcher": {
     "label": "Idioma",
