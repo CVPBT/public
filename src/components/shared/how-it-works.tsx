@@ -2,59 +2,61 @@ import { cn } from "cn";
 import { ClipboardList, Handshake, Radar } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
-function StepArrow({ direction }: { direction: "left" | "right" }) {
+function HorizontalArrow({ direction }: { direction: "left" | "right" }) {
   return (
-    <>
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 120 48"
-        fill="none"
-        className="hidden h-full w-[7.5rem] text-primary drop-shadow-[0_0_10px_rgba(29,111,242,0.35)] lg:block"
-      >
-        <g
-          transform={
-            direction === "left" ? "translate(120 0) scale(-1 1)" : undefined
-          }
-        >
-          <path
-            d="M4 4 C 34 8, 86 34, 112 42"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-          <circle cx="4" cy="4" r="2.5" fill="currentColor" />
-          <path
-            d="M99 43 L112 42 L102 34"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </g>
-      </svg>
-
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 24 48"
-        fill="none"
-        className="h-full w-6 text-primary lg:hidden"
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 120 24"
+      fill="none"
+      className="h-6 w-full text-primary drop-shadow-[0_0_8px_rgba(29,111,242,0.35)]"
+    >
+      <g
+        transform={
+          direction === "left" ? "translate(120 0) scale(-1 1)" : undefined
+        }
       >
         <path
-          d="M12 2 L12 42"
+          d="M4 12 H106"
           stroke="currentColor"
           strokeWidth="2"
           strokeLinecap="round"
         />
-        <circle cx="12" cy="2" r="2.5" fill="currentColor" />
+        <circle cx="4" cy="12" r="2.5" fill="currentColor" />
         <path
-          d="M4 34 L12 44 L20 34"
+          d="M104 5 L118 12 L104 19"
           stroke="currentColor"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-      </svg>
-    </>
+      </g>
+    </svg>
+  );
+}
+
+function VerticalArrow() {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 48"
+      fill="none"
+      className="h-full w-6 text-primary drop-shadow-[0_0_8px_rgba(29,111,242,0.35)]"
+    >
+      <path
+        d="M12 2 V38"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      <circle cx="12" cy="2" r="2.5" fill="currentColor" />
+      <path
+        d="M5 32 L12 44 L19 32"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
   );
 }
 
@@ -92,7 +94,10 @@ async function HowItWorks() {
             const isLeft = index % 2 === 0;
 
             return (
-              <li key={step.title}>
+              <li
+                key={step.title}
+                className={cn("relative", index > 0 && "mt-12 lg:-mt-16")}
+              >
                 <div
                   className={cn(
                     "flex",
@@ -147,13 +152,21 @@ async function HowItWorks() {
                   </article>
                 </div>
 
-                {index < steps.length - 1 ? (
-                  <div
-                    aria-hidden="true"
-                    className="flex h-12 items-center justify-center"
-                  >
-                    <StepArrow direction={isLeft ? "right" : "left"} />
-                  </div>
+                {index > 0 ? (
+                  <>
+                    <div
+                      aria-hidden="true"
+                      className="absolute -top-12 left-1/2 z-10 flex h-12 w-6 -translate-x-1/2 lg:hidden"
+                    >
+                      <VerticalArrow />
+                    </div>
+                    <div
+                      aria-hidden="true"
+                      className="absolute top-6 left-1/2 z-10 hidden w-[7.5rem] -translate-x-1/2 lg:block"
+                    >
+                      <HorizontalArrow direction={isLeft ? "left" : "right"} />
+                    </div>
+                  </>
                 ) : null}
               </li>
             );
