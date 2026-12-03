@@ -82,7 +82,7 @@ async function HowItWorks() {
 
       <div className="relative mx-auto max-w-[64rem] px-5 py-16 sm:px-8 sm:py-20">
         <div className="text-center">
-          <p className="font-mono text-[10px] font-medium tracking-[0.22em] text-primary uppercase">
+          <p className="label-tech text-sm text-accent-strong">
             {t("howItWorksCta")}
           </p>
           <h2 className="mx-auto mt-3 text-h1">
