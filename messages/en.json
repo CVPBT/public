@@ -81,7 +81,13 @@
     "missionStatementLead": "Enable businesses with idle capacity to",
     "missionStatementAccent1": "generate revenue by sharing their resources",
     "missionStatementMiddle": ", and businesses with demand peaks to",
-    "missionStatementAccent2": "respond without investing in new infrastructure."
+    "missionStatementAccent2": "respond without investing in new infrastructure.",
+    "startEyebrow": "Get started",
+    "startTitle": "Two ways in.",
+    "startBody": "Choose the side that describes your business.",
+    "startSupplyLabel": "I have capacity",
+    "startDemandLabel": "I need capacity",
+    "startCta": "Get started"
   },
   "LocaleSwitcher": {
     "label": "Language",

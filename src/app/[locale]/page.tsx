@@ -6,6 +6,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { MatchPreview } from "@/components/shared/match-preview";
 import { PurposeFlow } from "@/components/shared/purpose-flow";
 import { PurposeStatement } from "@/components/shared/purpose-statement";
+import { StartCtas } from "@/components/shared/start-ctas";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -132,6 +133,8 @@ export default async function HomePage() {
           <PurposeStatement />
         </div>
       </section>
+
+      <StartCtas />
 
       <section className="border-b border-border bg-surface">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">

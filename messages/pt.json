@@ -81,7 +81,13 @@
     "missionStatementLead": "Permitir que empresas com capacidade parada",
     "missionStatementAccent1": "gerem receita ao partilhar os seus recursos",
     "missionStatementMiddle": ", e que empresas com picos de procura",
-    "missionStatementAccent2": "respondam sem investir em novas infraestruturas."
+    "missionStatementAccent2": "respondam sem investir em novas infraestruturas.",
+    "startEyebrow": "Começar",
+    "startTitle": "Duas formas de entrar.",
+    "startBody": "Escolhe o lado que descreve a tua empresa.",
+    "startSupplyLabel": "Tenho capacidade",
+    "startDemandLabel": "Preciso de capacidade",
+    "startCta": "Começar"
   },
   "LocaleSwitcher": {
     "label": "Idioma",
