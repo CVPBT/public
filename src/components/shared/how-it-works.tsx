@@ -80,7 +80,7 @@ async function HowItWorks() {
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(73,199,253,0.12),transparent_58%)]"
       />
 
-      <div className="relative mx-auto max-w-[64rem] px-5 py-20 sm:px-8 sm:py-24">
+      <div className="relative mx-auto max-w-[64rem] px-5 py-16 sm:px-8 sm:py-20">
         <div className="text-center">
           <p className="font-mono text-[10px] font-medium tracking-[0.22em] text-primary uppercase">
             {t("howItWorksCta")}
@@ -88,7 +88,7 @@ async function HowItWorks() {
           <h2 className="mx-auto mt-3 max-w-[20ch] text-h1">{t("howTitle")}</h2>
         </div>
 
-        <ol className="mt-12">
+        <ol className="mt-10">
           {steps.map((step, index) => {
             const Icon = icons[index];
             const isLeft = index % 2 === 0;
@@ -96,7 +96,7 @@ async function HowItWorks() {
             return (
               <li
                 key={step.title}
-                className={cn("relative", index > 0 && "mt-12 lg:-mt-16")}
+                className={cn("relative", index > 0 && "mt-12 lg:-mt-24")}
               >
                 <div
                   className={cn(
@@ -104,7 +104,7 @@ async function HowItWorks() {
                     isLeft ? "lg:justify-start" : "lg:justify-end",
                   )}
                 >
-                  <article className="relative flex min-h-[14rem] w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-6 text-footer-foreground shadow-panel sm:p-7 lg:w-[26.25rem]">
+                  <article className="relative flex min-h-[12rem] w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,rgba(17,40,71,0.98),rgba(7,24,45,0.99))] p-5 text-footer-foreground shadow-panel sm:p-6 lg:w-[26.25rem]">
                     <span
                       aria-hidden="true"
                       className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent"
@@ -127,14 +127,14 @@ async function HowItWorks() {
                       </span>
                     </div>
 
-                    <h3 className="relative mt-6 font-heading text-2xl font-semibold">
+                    <h3 className="relative mt-5 font-heading text-2xl font-semibold">
                       {step.title}
                     </h3>
                     <p className="relative mt-2 max-w-[36ch] text-sm leading-relaxed text-footer-muted">
                       {step.body}
                     </p>
 
-                    <div className="relative mt-auto flex items-center gap-3 pt-6">
+                    <div className="relative mt-auto flex items-center gap-3 pt-4">
                       <span
                         aria-hidden="true"
                         className="h-px flex-1 bg-white/10"
