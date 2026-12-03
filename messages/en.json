@@ -56,7 +56,6 @@
     "useCase3Title": "Equipment for a peak",
     "useCase3Body": "A company needs packaging capacity during a peak. It can find equipment and capacity without buying.",
     "platformCta": "See the platform",
-    "heroTitle1": "Idle capacity.",
     "proof1Title": "Direct publishing",
     "proof1Body": "Describe the capacity, the terms and the available window.",
     "proof2Title": "Explained matches",
@@ -73,8 +72,9 @@
     "cat3Tag2": "Availability",
     "cat3Tag3": "Terms",
     "cat1Kicker": "Production",
-    "heroTitle2Lead": "Put to",
-    "heroTitle2Accent": "work."
+    "heroTitleLine1": "The network behind",
+    "heroTitleLine2Lead": "better",
+    "heroTitleLine2Accent": "productivity."
   },
   "LocaleSwitcher": {
     "label": "Language",

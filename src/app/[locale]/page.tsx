@@ -112,10 +112,10 @@ export default async function HomePage() {
         <div className="relative mx-auto grid w-full max-w-[82rem] items-center gap-12 px-5 pt-14 pb-16 sm:px-8 sm:pt-16 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-16 lg:pt-20 lg:pb-24">
           <div className="hero-rise min-w-0">
             <h1 className="text-display text-footer-foreground">
-              <span className="block">{t("heroTitle1")}</span>
+              <span className="block">{t("heroTitleLine1")}</span>
               <span className="block">
-                {t("heroTitle2Lead")}{" "}
-                <span className="text-accent">{t("heroTitle2Accent")}</span>
+                {t("heroTitleLine2Lead")}{" "}
+                <span className="text-accent">{t("heroTitleLine2Accent")}</span>
               </span>
             </h1>
 

@@ -56,7 +56,6 @@
     "useCase3Title": "Equipamento para um pico",
     "useCase3Body": "Uma empresa precisa de capacidade de embalagem durante um pico. Pode encontrar equipamento e capacidade sem comprar.",
     "platformCta": "Ver a plataforma",
-    "heroTitle1": "Capacidade parada.",
     "proof1Title": "Publicação direta",
     "proof1Body": "Descreve a capacidade, as condições e a janela disponível.",
     "proof2Title": "Correspondências explicadas",
@@ -73,8 +72,9 @@
     "cat3Tag2": "Disponibilidade",
     "cat3Tag3": "Condições",
     "cat1Kicker": "Produção",
-    "heroTitle2Lead": "Posta a",
-    "heroTitle2Accent": "trabalhar."
+    "heroTitleLine1": "A rede por detrás de",
+    "heroTitleLine2Lead": "mais",
+    "heroTitleLine2Accent": "produtividade."
   },
   "LocaleSwitcher": {
     "label": "Idioma",
