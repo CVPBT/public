@@ -18,7 +18,7 @@
     "contactDescription": "Fala com a equipa da CapCapacity."
   },
   "HomePage": {
-    "subtitle": "Ligamos empresas com capacidade parada a quem precisa dela.",
+    "subtitle": "Ligamos capacidade parada a quem precisa dela.",
     "createCompanyAccount": "Criar conta",
     "howItWorksCta": "Como funciona",
     "imageAlt": "Operador junto a um centro de maquinagem CNC numa oficina industrial.",
@@ -74,7 +74,7 @@
     "cat3Tag3": "Condições",
     "cat1Kicker": "Produção",
     "heroTitle2Lead": "Produção",
-    "heroTitle2Accent": "a acontecer."
+    "heroTitle2Accent": "em marcha."
   },
   "LocaleSwitcher": {
     "label": "Idioma",
@@ -89,6 +89,7 @@
     "needs": "Necessidades",
     "signIn": "Entrar",
     "signUp": "Criar conta",
+    "getStarted": "Começar",
     "mainNav": "Navegação principal",
     "howItWorks": "Como funciona",
     "language": "Idioma",

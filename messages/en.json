@@ -18,7 +18,7 @@
     "contactDescription": "Talk to the CapCapacity team."
   },
   "HomePage": {
-    "subtitle": "Connecting companies with idle capacity to those who need it.",
+    "subtitle": "We connect idle capacity with the companies that need it.",
     "createCompanyAccount": "Create an account",
     "howItWorksCta": "How it works",
     "imageAlt": "Operator at a CNC machining centre in an industrial workshop.",
@@ -89,6 +89,7 @@
     "needs": "Needs",
     "signIn": "Sign in",
     "signUp": "Sign up",
+    "getStarted": "Get started",
     "mainNav": "Main navigation",
     "howItWorks": "How it works",
     "language": "Language",
