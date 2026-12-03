@@ -101,7 +101,9 @@
     "howFigure3Title": "Contacto desbloqueado",
     "howFigure3Email": "Email",
     "howFigure3Phone": "Telefone",
-    "howFigure3Note": "A negociação fica entre as empresas."
+    "howFigure3Note": "A negociação fica entre as empresas.",
+    "howStep2Body": "O nosso algoritmo cruza categoria, atributos, disponibilidade e procura para encontrar o match ideal. Mostra os fatores que sustentam cada correspondência.",
+    "howFigure2Caption": "Atributos cruzados. Fatores explicados."
   },
   "LocaleSwitcher": {
     "label": "Idioma",

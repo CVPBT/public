@@ -101,7 +101,9 @@
     "howFigure3Title": "Contact unlocked",
     "howFigure3Email": "Email",
     "howFigure3Phone": "Phone",
-    "howFigure3Note": "The negotiation stays between companies."
+    "howFigure3Note": "The negotiation stays between companies.",
+    "howStep2Body": "Our algorithm cross-references category, attributes, availability and demand to find the strongest match. It shows the factors behind each one.",
+    "howFigure2Caption": "Attributes matched. Factors explained."
   },
   "LocaleSwitcher": {
     "label": "Language",
