@@ -4,13 +4,13 @@ function PurposeFlow() {
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 overflow-hidden"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_45%,rgba(73,199,253,0.16),transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_45%,rgba(73,199,253,0.10),transparent_60%)]" />
       <svg
         aria-hidden="true"
         viewBox="0 0 1440 520"
         preserveAspectRatio="none"
         fill="none"
-        className="absolute inset-0 h-full w-full"
+        className="absolute inset-0 h-full w-full opacity-60"
       >
         <defs>
           <linearGradient id="purpose-flow" x1="0" x2="1" y1="0" y2="0">
