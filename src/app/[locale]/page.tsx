@@ -129,7 +129,7 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <p className="label-tech text-primary">{t("purposeEyebrow")}</p>
+          <p className="label-tech text-accent">{t("purposeEyebrow")}</p>
           <h2 className="mt-6 max-w-[64ch] text-[clamp(2rem,4.2vw,3.5rem)] leading-[1.06] font-semibold tracking-[-0.015em] text-balance">
             {t("purposeStatement")}
           </h2>
@@ -152,7 +152,7 @@ export default async function HomePage() {
                   className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
                 />
               </div>
-              <p className="label-tech mt-6 text-primary">
+              <p className="label-tech mt-6 text-accent-strong">
                 {t("supplyEyebrow")}
               </p>
               <span className="mt-2 font-heading text-2xl font-semibold">
@@ -180,7 +180,7 @@ export default async function HomePage() {
                   className="size-4 text-muted-foreground transition-[color,transform] group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none"
                 />
               </div>
-              <p className="label-tech mt-6 text-primary">
+              <p className="label-tech mt-6 text-accent-strong">
                 {t("demandEyebrow")}
               </p>
               <span className="mt-2 font-heading text-2xl font-semibold">
