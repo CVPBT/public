@@ -23,7 +23,7 @@
     "howItWorksCta": "Como funciona",
     "imageAlt": "Operador junto a um centro de maquinagem CNC numa oficina industrial.",
     "imageCaption": "Centro de maquinagem CNC. Fotografia: Elma Verhouden / Wikimedia Commons, domínio público.",
-    "howTitle": "Da capacidade livre à correspondência.",
+    "howTitle": "Encontre capacidade industrial.",
     "howBody": "A plataforma organiza ofertas e necessidades e explica a compatibilidade. O mercado está reservado a empresas com conta.",
     "step1Title": "Descreve",
     "step1Body": "Publica uma oferta de capacidade ou uma necessidade com os dados técnicos relevantes.",
@@ -103,7 +103,8 @@
     "howFigure3Phone": "Telefone",
     "howFigure3Note": "A negociação fica entre as empresas.",
     "howStep2Body": "O algoritmo cruza categoria, atributos, disponibilidade e procura para encontrar o match mais forte — e mostra porquê.",
-    "howFigure2Caption": "Atributos cruzados. Fatores explicados."
+    "howFigure2Caption": "Atributos cruzados. Fatores explicados.",
+    "howTitleAccent": "Publique a sua."
   },
   "LocaleSwitcher": {
     "label": "Idioma",

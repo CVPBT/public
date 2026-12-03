@@ -23,7 +23,7 @@
     "howItWorksCta": "How it works",
     "imageAlt": "Operator at a CNC machining centre in an industrial workshop.",
     "imageCaption": "CNC machining centre. Photo: Elma Verhouden / Wikimedia Commons, public domain.",
-    "howTitle": "From spare capacity to a match.",
+    "howTitle": "Find industrial capacity.",
     "howBody": "The platform organises offers and needs and explains compatibility. Market access is reserved for account holders.",
     "step1Title": "Describe",
     "step1Body": "Publish an offer or a need with the relevant technical details.",
@@ -103,7 +103,8 @@
     "howFigure3Phone": "Phone",
     "howFigure3Note": "The negotiation stays between companies.",
     "howStep2Body": "Our algorithm compares category, attributes, availability and demand to find the strongest match — and shows why.",
-    "howFigure2Caption": "Attributes matched. Factors explained."
+    "howFigure2Caption": "Attributes matched. Factors explained.",
+    "howTitleAccent": "Publish yours."
   },
   "LocaleSwitcher": {
     "label": "Language",

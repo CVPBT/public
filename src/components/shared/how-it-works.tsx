@@ -85,7 +85,10 @@ async function HowItWorks() {
           <p className="font-mono text-[10px] font-medium tracking-[0.22em] text-primary uppercase">
             {t("howItWorksCta")}
           </p>
-          <h2 className="mx-auto mt-3 max-w-[20ch] text-h1">{t("howTitle")}</h2>
+          <h2 className="mx-auto mt-3 text-h1">
+            {t("howTitle")}{" "}
+            <span className="text-primary">{t("howTitleAccent")}</span>
+          </h2>
         </div>
 
         <ol className="mt-10">
