@@ -129,13 +129,7 @@ export default async function HomePage() {
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <p className="label-tech inline-flex items-center gap-2 rounded-full border border-accent/35 bg-accent/15 px-3 py-1 text-primary">
-            <span
-              aria-hidden="true"
-              className="size-1.5 rounded-full bg-accent"
-            />
-            {t("purposeEyebrow")}
-          </p>
+          <p className="label-tech text-primary">{t("purposeEyebrow")}</p>
           <h2 className="mt-6 max-w-[64ch] text-[clamp(2rem,4.2vw,3.5rem)] leading-[1.06] font-semibold tracking-[-0.015em] text-balance">
             {t("purposeStatement")}
           </h2>
