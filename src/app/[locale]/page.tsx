@@ -44,22 +44,16 @@ export default async function HomePage() {
       icon: Warehouse,
       title: t("useCase2Title"),
       body: t("useCase2Body"),
-      from: t("useCase2From"),
-      to: t("useCase2To"),
     },
     {
       icon: Wrench,
       title: t("useCase3Title"),
       body: t("useCase3Body"),
-      from: t("useCase3From"),
-      to: t("useCase3To"),
     },
     {
       icon: CircleDollarSign,
       title: t("useCase4Title"),
       body: t("useCase4Body"),
-      from: t("useCase4From"),
-      to: t("useCase4To"),
     },
   ];
 
@@ -154,7 +148,7 @@ export default async function HomePage() {
               return (
                 <article
                   key={useCase.title}
-                  className="relative flex min-h-[15rem] flex-col overflow-hidden rounded-2xl border border-border bg-surface p-6 shadow-xs sm:p-7"
+                  className="relative flex flex-col overflow-hidden rounded-2xl border border-border bg-surface p-6 shadow-xs sm:p-7"
                 >
                   <span
                     aria-hidden="true"
@@ -171,16 +165,6 @@ export default async function HomePage() {
                   <p className="relative mt-2 max-w-[36ch] text-sm leading-relaxed text-muted-foreground">
                     {useCase.body}
                   </p>
-                  <div className="relative mt-auto flex items-center gap-2 border-t border-border pt-4 font-mono text-[9px] tracking-[0.08em] uppercase">
-                    <span className="text-muted-foreground">{useCase.from}</span>
-                    <ArrowRight
-                      aria-hidden="true"
-                      className="size-3 text-primary"
-                    />
-                    <span className="font-medium text-foreground">
-                      {useCase.to}
-                    </span>
-                  </div>
                   <Icon
                     aria-hidden="true"
                     className="absolute -right-6 -bottom-6 size-32 text-primary/[0.035]"
