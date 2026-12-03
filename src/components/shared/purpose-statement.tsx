@@ -49,7 +49,7 @@ function PurposeStatement() {
     >
       <span
         className={cn(
-          "block max-w-[52rem] transition-[opacity,transform] duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
+          "block max-w-[56rem] transition-[opacity,transform] duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none",
           revealed ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0",
         )}
       >
@@ -58,7 +58,7 @@ function PurposeStatement() {
       </span>
       <span
         className={cn(
-          "mt-6 block max-w-[52rem] transition-[opacity,transform] delay-150 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:ml-auto sm:text-right",
+          "mt-12 block max-w-[56rem] transition-[opacity,transform] delay-150 duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:ml-auto sm:text-right",
           revealed ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
         )}
       >
