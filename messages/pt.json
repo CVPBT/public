@@ -76,8 +76,10 @@
     "purposeEyebrow": "O nosso propósito",
     "supplyNote": "Rentabiliza o que está parado.",
     "demandNote": "Responde a picos sem investir.",
-    "purposeStatementLead": "Permitir que empresas rentabilizem capacidade parada em momentos de baixa procura",
-    "purposeStatementAccent": "e que empresas com picos de procura respondam sem investir em novas infraestruturas."
+    "purposeStatementPart1": "Permitir que empresas com capacidade parada",
+    "purposeStatementAccent1": "gerem receita em períodos de baixa procura",
+    "purposeStatementPart2": ", e que empresas com picos de procura",
+    "purposeStatementAccent2": "respondam sem novas infraestruturas."
   },
   "LocaleSwitcher": {
     "label": "Idioma",
