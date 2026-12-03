@@ -80,7 +80,9 @@
     "missionSupplyEyebrow": "with idle capacity to",
     "missionSupplyPhrase": "Generate revenue by sharing their resources.",
     "missionDemandEyebrow": "with demand peaks to",
-    "missionDemandPhrase": "Respond without investing in new infrastructure."
+    "missionDemandPhrase": "Respond without investing in new infrastructure.",
+    "missionSupplyAction": "I want to publish capacity",
+    "missionDemandAction": "I want to find capacity"
   },
   "LocaleSwitcher": {
     "label": "Language",

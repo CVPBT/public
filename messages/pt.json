@@ -80,7 +80,9 @@
     "missionSupplyEyebrow": "com capacidade parada",
     "missionSupplyPhrase": "Gerem receita ao partilhar os seus recursos.",
     "missionDemandEyebrow": "com picos de procura",
-    "missionDemandPhrase": "Respondam sem investir em novas infraestruturas."
+    "missionDemandPhrase": "Respondam sem investir em novas infraestruturas.",
+    "missionSupplyAction": "Quero publicar capacidade",
+    "missionDemandAction": "Quero encontrar capacidade"
   },
   "LocaleSwitcher": {
     "label": "Idioma",

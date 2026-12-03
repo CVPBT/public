@@ -1,8 +1,10 @@
 "use client";
 
 import { cn } from "cn";
-import { useTranslations } from "next-intl";
+import { ArrowRight } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+import { appUrl } from "@/lib/app-url";
 
 /**
  * A missão tem um lead comum e dois ramos, cada um com o seu eyebrow.
@@ -10,6 +12,8 @@ import { useEffect, useRef, useState } from "react";
  */
 function PurposeStatement() {
   const t = useTranslations("HomePage");
+  const locale = useLocale();
+  const signUpHref = appUrl(`/${locale}/sign-up`);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const [revealed, setRevealed] = useState(false);
 
@@ -69,6 +73,20 @@ function PurposeStatement() {
             <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
               {t("missionSupplyPhrase")}
             </p>
+            <a
+              href={signUpHref}
+              className="group mt-5 inline-flex items-center gap-2 text-sm font-medium text-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
+            >
+              <span
+                aria-hidden="true"
+                className="size-1.5 rounded-full bg-accent"
+              />
+              {t("missionSupplyAction")}
+              <ArrowRight
+                aria-hidden="true"
+                className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+              />
+            </a>
           </div>
         </div>
 
@@ -87,6 +105,20 @@ function PurposeStatement() {
             <p className="mt-2 font-heading text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.15] font-semibold text-accent-strong">
               {t("missionDemandPhrase")}
             </p>
+            <a
+              href={signUpHref}
+              className="group mt-5 inline-flex items-center gap-2 text-sm font-medium text-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
+            >
+              <span
+                aria-hidden="true"
+                className="size-1.5 rounded-full bg-accent"
+              />
+              {t("missionDemandAction")}
+              <ArrowRight
+                aria-hidden="true"
+                className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+              />
+            </a>
           </div>
         </div>
       </div>
