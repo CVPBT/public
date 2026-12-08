@@ -365,20 +365,18 @@
   },
   "MatchPreview": {
     "windowTitle": "Correspondência",
-    "example": "Exemplo",
     "compatibility": "Compatibilidade",
     "strength": "Forte",
+    "criteria": "critérios",
     "categoryLabel": "Categoria",
-    "categoryValue": "Produção CNC",
+    "capacityLabel": "Capacidade",
+    "leadTimeLabel": "Prazo",
     "offerLabel": "Oferta",
     "offerTitle": "Fresagem CNC",
     "offerMeta": "500 un/mês · ISO 9001",
     "needLabel": "Necessidade",
     "needTitle": "Produção CNC",
     "needMeta": "500 un/mês · até 15 dias",
-    "capacityLabel": "Capacidade",
-    "leadTimeLabel": "Prazo",
-    "contact": "Contacto disponível",
-    "open": "Ver correspondência"
+    "contact": "Contacto disponível"
   }
 }

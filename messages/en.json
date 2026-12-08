@@ -365,20 +365,18 @@
   },
   "MatchPreview": {
     "windowTitle": "Match",
-    "example": "Example",
     "compatibility": "Compatibility",
     "strength": "Strong",
+    "criteria": "criteria",
     "categoryLabel": "Category",
-    "categoryValue": "CNC production",
+    "capacityLabel": "Capacity",
+    "leadTimeLabel": "Lead time",
     "offerLabel": "Offer",
     "offerTitle": "CNC milling",
     "offerMeta": "500 units/month · ISO 9001",
     "needLabel": "Need",
     "needTitle": "CNC production",
     "needMeta": "500 units/month · up to 15 days",
-    "capacityLabel": "Capacity",
-    "leadTimeLabel": "Lead time",
-    "contact": "Contact available",
-    "open": "View match"
+    "contact": "Contact available"
   }
 }

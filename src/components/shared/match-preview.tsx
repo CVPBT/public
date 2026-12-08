@@ -10,93 +10,85 @@ import { getTranslations } from "next-intl/server";
 
 type Props = {
   className?: string;
-  /** Etiqueta do canto superior direito. */
-  badge?: string;
 };
 
 /**
  * Pré-visualização da correspondência — não é uma captura da app.
  * Mostra os atributos que a plataforma compara, com dados de exemplo.
  */
-async function MatchPreview({ className, badge }: Props) {
+async function MatchPreview({ className }: Props) {
   const t = await getTranslations("MatchPreview");
 
-  const rows = [
-    { label: t("categoryLabel"), width: "100%" },
-    { label: t("capacityLabel"), width: "92%" },
-    { label: t("leadTimeLabel"), width: "84%" },
-  ];
+  const criteria = [t("categoryLabel"), t("capacityLabel"), t("leadTimeLabel")];
 
   return (
     <div
       className={cn(
-        "min-w-0 overflow-hidden rounded-xl border border-border bg-surface text-foreground shadow-panel",
+        "relative min-w-0 overflow-hidden rounded-xl border border-white/15 bg-[linear-gradient(155deg,#173a61_0%,#102a49_50%,#0a1e36_100%)] text-footer-foreground shadow-[0_0_50px_-16px_rgba(73,199,253,0.4),0_32px_90px_-32px_rgba(0,0,0,0.8)]",
         className,
       )}
     >
-      <div className="flex items-center justify-between gap-3 border-b border-border bg-surface-subtle px-4 py-3 sm:px-5">
-        <div className="flex min-w-0 items-center gap-2">
-          <span className="grid size-6 shrink-0 place-items-center rounded-sm bg-primary text-primary-foreground">
+      <span
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 z-10 h-px bg-gradient-to-r from-transparent via-accent/60 to-transparent"
+      />
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 -right-16 size-56 rounded-full bg-accent/10 blur-3xl"
+      />
+
+      <div className="relative flex items-center justify-between gap-3 border-b border-white/10 bg-white/[0.03] px-5 py-3.5 sm:px-6">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <span className="grid size-6 shrink-0 place-items-center rounded-sm bg-accent text-accent-foreground">
             <ArrowRight aria-hidden="true" className="size-3.5" />
           </span>
-          <span className="truncate font-mono text-[10px] font-medium tracking-[0.12em] text-foreground uppercase">
+          <span className="truncate font-mono text-[10px] font-medium tracking-[0.12em] text-footer-foreground uppercase">
             {t("windowTitle")}
           </span>
         </div>
-        <span className="shrink-0 rounded-full border border-border bg-surface px-2 py-0.5 font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-          {badge ?? t("example")}
+        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-accent/25 bg-accent/10 px-2.5 py-1 text-[10px] font-medium text-accent">
+          <LockKeyhole
+            aria-hidden="true"
+            className="size-3"
+            strokeWidth={1.8}
+          />
+          {t("contact")}
         </span>
       </div>
 
-      <div className="p-4 sm:p-5">
-        <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0">
-            <p className="font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-              {t("compatibility")}
-            </p>
-            <p className="mt-1 flex items-center gap-2 font-heading text-2xl font-semibold tracking-tight">
-              <span className="grid size-6 place-items-center rounded-full bg-primary/10 text-primary">
-                <Check
-                  aria-hidden="true"
-                  className="size-3.5"
-                  strokeWidth={2}
-                />
-              </span>
-              {t("strength")}
-            </p>
-          </div>
-          <div className="max-w-[8.5rem] shrink-0 rounded-md border border-primary/15 bg-primary/5 px-2.5 py-1.5 text-right">
-            <p className="font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-              {t("categoryLabel")}
-            </p>
-            <p className="mt-0.5 text-xs font-semibold text-primary">
-              {t("categoryValue")}
-            </p>
-          </div>
-        </div>
+      <div className="relative p-5 sm:p-6">
+        <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-4 sm:gap-5">
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute top-1/2 left-1/2 size-36 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/15 blur-2xl"
+          />
 
-        <div className="mt-4 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-stretch gap-2">
-          <div className="min-w-0 rounded-lg border border-border bg-background p-3">
-            <p className="flex items-center gap-1.5 font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-              <Cog aria-hidden="true" className="size-3" strokeWidth={1.7} />
+          <div className="relative min-w-0 text-right">
+            <p className="flex items-center justify-end gap-1.5 font-mono text-[9px] tracking-[0.1em] text-footer-muted uppercase">
               {t("offerLabel")}
+              <Cog aria-hidden="true" className="size-3" strokeWidth={1.7} />
             </p>
-            <p className="mt-2 truncate text-sm font-semibold">
+            <p className="mt-2 truncate font-heading text-2xl leading-none font-semibold">
               {t("offerTitle")}
             </p>
-            <p className="mt-1 text-[11px] leading-snug text-muted-foreground">
+            <p className="mt-1.5 truncate text-[11px] leading-snug text-footer-muted">
               {t("offerMeta")}
             </p>
           </div>
 
-          <div className="grid place-items-center">
-            <span className="grid size-8 place-items-center rounded-full bg-accent text-accent-foreground">
-              <ArrowRight aria-hidden="true" className="size-3.5" />
+          <div className="relative flex flex-col items-center gap-2">
+            <div className="grid size-16 place-items-center rounded-full border-[3px] border-accent bg-footer shadow-[0_0_0_6px_rgba(73,199,253,0.12)]">
+              <span className="font-heading text-xl leading-none font-semibold text-accent tabular-nums">
+                100%
+              </span>
+            </div>
+            <span className="font-mono text-[8px] font-medium tracking-[0.14em] text-footer-muted uppercase">
+              {t("strength")}
             </span>
           </div>
 
-          <div className="min-w-0 rounded-lg border border-border bg-background p-3">
-            <p className="flex items-center gap-1.5 font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
+          <div className="relative min-w-0">
+            <p className="flex items-center gap-1.5 font-mono text-[9px] tracking-[0.1em] text-footer-muted uppercase">
               <PackageSearch
                 aria-hidden="true"
                 className="size-3"
@@ -104,53 +96,41 @@ async function MatchPreview({ className, badge }: Props) {
               />
               {t("needLabel")}
             </p>
-            <p className="mt-2 truncate text-sm font-semibold">
+            <p className="mt-2 truncate font-heading text-2xl leading-none font-semibold">
               {t("needTitle")}
             </p>
-            <p className="mt-1 text-[11px] leading-snug text-muted-foreground">
+            <p className="mt-1.5 truncate text-[11px] leading-snug text-footer-muted">
               {t("needMeta")}
             </p>
           </div>
         </div>
+      </div>
 
-        <div className="mt-4 space-y-2">
-          {rows.map((row, index) => (
-            <div key={row.label}>
-              <div className="flex items-center justify-between font-mono text-[9px] tracking-[0.1em] text-muted-foreground uppercase">
-                <span>{row.label}</span>
-                <Check
-                  aria-hidden="true"
-                  className="size-3 text-primary"
-                  strokeWidth={2}
-                />
-              </div>
-              <div className="mt-1 h-1 overflow-hidden rounded-full bg-surface-subtle">
-                <span
-                  className="match-bar-fill block h-full rounded-full bg-primary"
-                  style={{
-                    width: row.width,
-                    animationDelay: `${180 + index * 110}ms`,
-                  }}
-                />
-              </div>
-            </div>
+      <div className="relative border-t border-white/10 bg-white/[0.03] px-5 py-4 sm:px-6">
+        <div className="flex items-center justify-between gap-3 font-mono text-[9px] tracking-[0.1em] uppercase">
+          <span className="text-footer-muted">{t("compatibility")}</span>
+          <span className="text-accent tabular-nums">
+            {criteria.length}/{criteria.length} {t("criteria")}
+          </span>
+        </div>
+
+        <ul className="mt-3 grid grid-cols-3 divide-x divide-white/10">
+          {criteria.map((label) => (
+            <li
+              key={label}
+              className="flex items-center justify-center gap-1.5 px-2"
+            >
+              <Check
+                aria-hidden="true"
+                className="size-3 shrink-0 text-accent"
+                strokeWidth={2.5}
+              />
+              <span className="truncate font-mono text-[9px] tracking-[0.08em] text-footer-foreground uppercase">
+                {label}
+              </span>
+            </li>
           ))}
-        </div>
-
-        <div className="mt-4 flex items-center justify-between gap-3 rounded-lg bg-footer px-3 py-2.5 text-footer-foreground">
-          <span className="flex min-w-0 items-center gap-2 text-[10px] leading-snug text-footer-muted">
-            <LockKeyhole
-              aria-hidden="true"
-              className="size-3.5 shrink-0 text-accent"
-              strokeWidth={1.7}
-            />
-            <span className="leading-snug">{t("contact")}</span>
-          </span>
-          <span className="inline-flex shrink-0 items-center gap-1 text-[10px] font-medium text-accent">
-            {t("open")}
-            <ArrowRight aria-hidden="true" className="size-3" />
-          </span>
-        </div>
+        </ul>
       </div>
     </div>
   );

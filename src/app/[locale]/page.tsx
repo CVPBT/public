@@ -147,7 +147,7 @@ export default async function HomePage() {
           </div>
 
           <div className="hero-rise hero-rise-delayed hidden min-w-0 lg:block lg:pl-8">
-            <MatchPreview badge="100%" />
+            <MatchPreview />
           </div>
         </div>
       </section>
