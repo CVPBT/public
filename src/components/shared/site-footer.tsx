@@ -18,7 +18,7 @@ async function SiteFooter() {
   const signUpHref = appUrl(`/${locale}/sign-up`);
 
   return (
-    <footer className="on-inverse border-t-2 border-primary bg-footer text-footer-foreground">
+    <footer className="on-inverse bg-footer text-footer-foreground">
       <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-14 sm:px-8 md:grid-cols-2 md:gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
         <div className="flex max-w-sm flex-col gap-3">
           <Brand inverse />

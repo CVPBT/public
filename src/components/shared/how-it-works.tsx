@@ -71,18 +71,18 @@ async function HowItWorks() {
   const icons = [ClipboardList, Radar, Handshake];
 
   return (
-    <section
-      id="how-it-works"
-      className="relative scroll-mt-24 overflow-hidden border-b border-border bg-background"
-    >
+    <section id="how-it-works" className="relative scroll-mt-24">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(73,199,253,0.12),transparent_58%)]"
-      />
+        className="how-bg pointer-events-none absolute inset-x-0 -top-12 -bottom-12"
+      >
+        <div className="how-sweep absolute inset-0" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(73,199,253,0.18),transparent_58%)]" />
+      </div>
 
       <div className="relative mx-auto max-w-[64rem] px-5 py-16 sm:px-8 sm:py-20">
         <div className="text-center">
-          <p className="label-tech text-sm text-accent-strong">
+          <p className="label-tech label-tech-line text-sm text-accent-strong">
             {t("howItWorksCta")}
           </p>
           <h2 className="mx-auto mt-3 text-h1">

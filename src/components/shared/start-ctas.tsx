@@ -3,7 +3,21 @@ import { ArrowRight } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { appUrl } from "@/lib/app-url";
 
-async function StartCtas() {
+async function StartCtasIntro() {
+  const t = await getTranslations("HomePage");
+
+  return (
+    <div className="mx-auto max-w-[46ch] text-center">
+      <p className="label-tech label-tech-line text-accent">
+        {t("startEyebrow")}
+      </p>
+      <h2 className="mt-3 text-h2 text-footer-foreground">{t("startTitle")}</h2>
+      <p className="mt-3 text-footer-muted">{t("startBody")}</p>
+    </div>
+  );
+}
+
+async function StartCtasPanels() {
   const t = await getTranslations("HomePage");
   const locale = await getLocale();
   const signUpHref = appUrl(`/${locale}/sign-up`);
@@ -23,7 +37,8 @@ async function StartCtas() {
       label: t("startDemandLabel"),
       title: t("missionDemandAction"),
       note: t("demandNote"),
-      panel: "bg-footer text-footer-foreground hover:bg-[#0b2038]",
+      panel:
+        "border-l border-white/10 bg-[#0b2038] text-footer-foreground hover:bg-[#102c4a]",
       labelClass: "text-accent",
       titleClass: "text-footer-foreground",
       noteClass: "text-footer-muted",
@@ -32,15 +47,9 @@ async function StartCtas() {
   ];
 
   return (
-    <section className="border-b border-border bg-background">
-      <div className="mx-auto max-w-[82rem] px-5 py-16 sm:px-8 sm:py-20">
-        <div className="mx-auto max-w-[46ch] text-center">
-          <p className="label-tech text-primary">{t("startEyebrow")}</p>
-          <h2 className="mt-3 text-h2">{t("startTitle")}</h2>
-          <p className="mt-3 text-muted-foreground">{t("startBody")}</p>
-        </div>
-
-        <div className="mt-10 grid overflow-hidden rounded-2xl border border-border lg:grid-cols-2">
+    <section className="relative" aria-label={t("startTitle")}>
+      <div className="mx-auto max-w-[82rem] px-5 pt-8 pb-24 sm:px-8 sm:pt-10 sm:pb-28">
+        <div className="grid overflow-hidden rounded-2xl border border-border lg:grid-cols-2">
           {sides.map((side) => (
             <a
               key={side.title}
@@ -92,4 +101,4 @@ async function StartCtas() {
   );
 }
 
-export { StartCtas };
+export { StartCtasIntro, StartCtasPanels };

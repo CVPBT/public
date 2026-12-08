@@ -16,7 +16,10 @@ import { HowItWorks } from "@/components/shared/how-it-works";
 import { MatchPreview } from "@/components/shared/match-preview";
 import { PurposeFlow } from "@/components/shared/purpose-flow";
 import { PurposeStatement } from "@/components/shared/purpose-statement";
-import { StartCtas } from "@/components/shared/start-ctas";
+import {
+  StartCtasIntro,
+  StartCtasPanels,
+} from "@/components/shared/start-ctas";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
 import { publicPageMetadata } from "@/lib/seo";
@@ -97,8 +100,13 @@ export default async function HomePage() {
   const equipmentTags = [t("cat3Tag1"), t("cat3Tag2"), t("cat3Tag3")];
 
   return (
-    <div>
-      <section className="relative flex min-h-[calc(100dvh-4.5rem)] items-center overflow-hidden border-b border-footer-border bg-footer text-footer-foreground">
+    <div className="relative isolate">
+      <div
+        aria-hidden="true"
+        className="home-light pointer-events-none absolute inset-0 -z-10"
+      />
+
+      <section className="relative flex min-h-[calc(100dvh-4.5rem)] items-center overflow-hidden bg-footer text-footer-foreground">
         <div aria-hidden="true" className="absolute inset-0">
           <Image
             src="/images/hero-industrial-park.webp"
@@ -152,19 +160,24 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden border-b border-border bg-background text-foreground">
-        <PurposeFlow />
-
+      <section className="relative text-foreground">
         <div className="relative mx-auto w-full max-w-[82rem] px-5 py-24 text-center sm:px-8 sm:py-28">
-          <p className="label-tech text-sm text-accent-strong">
+          <p className="label-tech label-tech-line text-sm text-accent-strong">
             {t("purposeEyebrow")}
           </p>
           <PurposeStatement />
         </div>
       </section>
 
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-2 lg:gap-16">
+      <section className="relative">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 -top-24 h-56 overflow-hidden sm:-top-28 sm:h-64"
+        >
+          <PurposeFlow />
+        </div>
+
+        <div className="relative mx-auto grid max-w-[58rem] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:gap-[4.5rem]">
           <div>
             <h2 className="text-h2">{about("storyTitle")}</h2>
             <p className="mt-4 max-w-[40ch] text-lg leading-relaxed text-muted-foreground">
@@ -173,27 +186,27 @@ export default async function HomePage() {
 
             <div
               aria-hidden="true"
-              className="mt-10 flex max-w-[26rem] items-start justify-between gap-2 sm:gap-3"
+              className="mt-10 flex max-w-[28rem] items-start justify-between gap-2 sm:gap-4"
             >
               <div className="flex flex-col items-center gap-3">
-                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface-subtle text-primary sm:size-14">
-                  <Factory className="size-5" strokeWidth={1.6} />
+                <span className="grid size-14 place-items-center rounded-xl border border-border-strong/70 bg-surface text-primary shadow-sm sm:size-16">
+                  <Factory className="size-5 sm:size-6" strokeWidth={1.6} />
                 </span>
                 <span className="text-xs font-medium text-muted-foreground sm:text-sm">
                   {t("whySupply")}
                 </span>
               </div>
 
-              <span className="mt-6 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-7" />
+              <span className="mt-7 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-8" />
 
               <div className="flex flex-col items-center gap-3">
-                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface shadow-xs sm:size-14">
+                <span className="grid size-14 place-items-center rounded-xl border border-primary/20 bg-surface shadow-panel sm:size-16">
                   <Image
                     src="/brand/logo.png"
                     alt=""
                     width={36}
                     height={36}
-                    className="size-8 rounded-md sm:size-9"
+                    className="size-9 rounded-md sm:size-10"
                   />
                 </span>
                 <span className="text-xs font-medium text-foreground sm:text-sm">
@@ -201,11 +214,11 @@ export default async function HomePage() {
                 </span>
               </div>
 
-              <span className="mt-6 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-7" />
+              <span className="mt-7 h-0 flex-1 border-t border-dashed border-border-strong sm:mt-8" />
 
               <div className="flex flex-col items-center gap-3">
-                <span className="grid size-12 place-items-center rounded-xl border border-border bg-surface-subtle text-primary sm:size-14">
-                  <Factory className="size-5" strokeWidth={1.6} />
+                <span className="grid size-14 place-items-center rounded-xl border border-border-strong/70 bg-surface text-primary shadow-sm sm:size-16">
+                  <Factory className="size-5 sm:size-6" strokeWidth={1.6} />
                 </span>
                 <span className="text-xs font-medium text-muted-foreground sm:text-sm">
                   {t("whyDemand")}
@@ -222,7 +235,7 @@ export default async function HomePage() {
             ].map((item) => (
               <div key={item.label} className="py-6 first:pt-0 last:pb-0">
                 <h3 className="text-h3">{item.label}</h3>
-                <p className="mt-2 max-w-[38ch] text-base leading-relaxed text-muted-foreground">
+                <p className="mt-2 max-w-[38ch] text-[1.0625rem] leading-relaxed text-muted-foreground">
                   {item.body}
                 </p>
               </div>
@@ -233,10 +246,10 @@ export default async function HomePage() {
 
       <HowItWorks />
 
-      <section className="border-b border-border bg-surface-subtle">
-        <div className="mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
+      <section id="use-cases" className="relative scroll-mt-24">
+        <div className="mx-auto max-w-[82rem] px-5 pt-20 sm:px-8 sm:pt-24">
           <div className="mx-auto max-w-[56rem] text-center">
-            <p className="label-tech text-sm text-accent-strong">
+            <p className="label-tech label-tech-line text-sm text-accent-strong">
               {t("useCasesEyebrow")}
             </p>
             <h2 className="mt-3 text-h1">{t("useCasesTitle")}</h2>
@@ -244,49 +257,64 @@ export default async function HomePage() {
               {t("useCasesBody")}
             </p>
           </div>
+        </div>
 
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
-            {useCases.map((useCase) => {
-              const Icon = useCase.icon;
+        <div className="use-cases-bridge relative mt-14 overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="use-cases-bridge-bg pointer-events-none absolute inset-0"
+          />
+          <div className="relative mx-auto max-w-[82rem] px-5 sm:px-8">
+            <div className="grid gap-4 md:grid-cols-3">
+              {useCases.map((useCase) => {
+                const Icon = useCase.icon;
 
-              return (
-                <article
-                  key={useCase.title}
-                  className="relative flex flex-col overflow-hidden rounded-2xl border border-border bg-surface p-6 shadow-xs sm:p-7"
-                >
-                  <span
-                    aria-hidden="true"
-                    className="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"
-                  />
-                  <span className="relative grid size-11 place-items-center rounded-xl bg-primary/5 text-primary">
+                return (
+                  <article
+                    key={useCase.title}
+                    className="relative flex flex-col overflow-hidden rounded-2xl border border-border bg-surface p-6 text-foreground shadow-panel sm:p-7"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-accent/60 to-transparent"
+                    />
+                    <span className="relative grid size-11 place-items-center rounded-xl border border-primary/10 bg-primary/10 text-primary">
+                      <Icon
+                        aria-hidden="true"
+                        className="size-4"
+                        strokeWidth={1.6}
+                      />
+                    </span>
+                    <h3 className="relative mt-7 text-h3">{useCase.title}</h3>
+                    <p className="relative mt-2 max-w-[36ch] text-sm leading-relaxed text-muted-foreground">
+                      {useCase.body}
+                    </p>
                     <Icon
                       aria-hidden="true"
-                      className="size-4"
-                      strokeWidth={1.6}
+                      className="absolute -right-6 -bottom-6 size-32 text-primary/[0.06]"
+                      strokeWidth={1}
                     />
-                  </span>
-                  <h3 className="relative mt-7 text-h3">{useCase.title}</h3>
-                  <p className="relative mt-2 max-w-[36ch] text-sm leading-relaxed text-muted-foreground">
-                    {useCase.body}
-                  </p>
-                  <Icon
-                    aria-hidden="true"
-                    className="absolute -right-6 -bottom-6 size-32 text-primary/[0.035]"
-                    strokeWidth={1}
-                  />
-                </article>
-              );
-            })}
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="relative mx-auto max-w-[82rem] px-5 pt-16 pb-20 sm:px-8 sm:pt-20 sm:pb-24">
+            <StartCtasIntro />
           </div>
         </div>
       </section>
 
-      <StartCtas />
+      <StartCtasPanels />
 
-      <section className="border-b border-border bg-background">
-        <div className="mx-auto max-w-[82rem] px-5 py-16 sm:px-8 sm:py-20 lg:py-10">
+      <section className="relative">
+        <div className="mx-auto max-w-[82rem] px-5 pt-16 pb-44 sm:px-8 sm:pt-20 sm:pb-48 lg:pt-10 lg:pb-36">
           <div>
-            <h2 className="text-h1">
+            <p className="label-tech label-tech-line text-sm text-accent-strong">
+              {t("categoriesEyebrow")}
+            </p>
+            <h2 className="mt-3 text-h1">
               {t("categoriesTitleLead")}{" "}
               <span className="text-primary">{t("categoriesTitleAccent")}</span>
             </h2>
@@ -325,9 +353,9 @@ export default async function HomePage() {
               </div>
             </div>
 
-            <div className="flex min-h-[13rem] flex-col justify-between rounded-xl border border-border bg-surface-subtle p-5 sm:p-6 lg:col-span-5">
+            <div className="flex min-h-[13rem] flex-col justify-between rounded-xl border border-border bg-surface p-5 shadow-sm sm:p-6 lg:col-span-5">
               <div>
-                <span className="grid size-10 place-items-center rounded-md bg-surface text-primary">
+                <span className="grid size-10 place-items-center rounded-md border border-border bg-background text-primary">
                   <Warehouse
                     aria-hidden="true"
                     className="size-4"
@@ -345,7 +373,7 @@ export default async function HomePage() {
                   <span
                     key={height}
                     className={cn(
-                      "w-4 rounded-t-sm bg-primary/15",
+                      "w-4 rounded-t-sm bg-primary/20",
                       index === 5 && "bg-accent",
                     )}
                     style={{ height: `${height}px` }}
@@ -357,7 +385,7 @@ export default async function HomePage() {
                 {storageTags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-sm border border-border bg-surface px-2 py-1 font-mono text-[9px] tracking-[0.08em] text-muted-foreground uppercase"
+                    className="rounded-sm border border-border bg-background px-2 py-1 font-mono text-[9px] tracking-[0.08em] text-muted-foreground uppercase"
                   >
                     {tag}
                   </span>
@@ -401,10 +429,10 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto grid max-w-[82rem] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+      <section id="faq" className="relative scroll-mt-24 bg-surface">
+        <div className="mx-auto grid max-w-[82rem] gap-10 px-5 pt-8 pb-16 sm:px-8 sm:pt-10 sm:pb-20 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <div>
-            <p className="label-tech">{faq("eyebrow")}</p>
+            <p className="label-tech label-tech-line">{faq("eyebrow")}</p>
             <h2 className="mt-4 max-w-[14ch] text-h1">{faq("title")}</h2>
           </div>
 
@@ -430,75 +458,78 @@ export default async function HomePage() {
             ))}
           </div>
         </div>
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 -bottom-px h-10 bg-footer [clip-path:polygon(0_0,100%_100%,0_100%)] sm:h-16"
+        />
       </section>
 
       <section className="relative overflow-hidden bg-footer text-footer-foreground">
-        <div
-          aria-hidden="true"
-          className="blueprint-grid blueprint-grid-inverse absolute inset-0"
-        />
+        <div className="relative mx-auto max-w-[82rem] px-5 pt-6 pb-20 sm:px-8 sm:pt-8 sm:pb-24">
+          <div id="contact" className="scroll-mt-24">
+            <p className="label-tech label-tech-line text-accent">
+              {contact("eyebrow")}
+            </p>
+            <div className="mt-4 grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start lg:gap-16">
+              <div className="max-w-[60ch]">
+                <h2 className="max-w-[16ch] text-h1 text-footer-foreground">
+                  {t("ctaTitle")}
+                </h2>
+                <p className="mt-4 max-w-[52ch] text-footer-muted">
+                  {t("ctaBody")}
+                </p>
 
-        <div className="relative mx-auto max-w-[82rem] px-5 py-20 sm:px-8 sm:py-24">
-          <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start lg:gap-16">
-            <div className="max-w-[60ch]">
-              <p className="label-tech text-accent">{contact("eyebrow")}</p>
-              <h2 className="mt-4 max-w-[16ch] text-h1 text-footer-foreground">
-                {t("ctaTitle")}
-              </h2>
-              <p className="mt-4 max-w-[52ch] text-footer-muted">
-                {t("ctaBody")}
-              </p>
-
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href={signUpHref}
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
-                >
-                  {t("ctaPrimary")}
-                  <ArrowRight aria-hidden="true" className="size-4" />
-                </a>
-                <a
-                  href={`mailto:${contact("generalEmail")}?subject=${contactSubject}`}
-                  className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
-                >
-                  {t("ctaSecondary")}
-                </a>
-              </div>
-            </div>
-
-            <div className="grid gap-3">
-              {contactChannels.map((channel) => {
-                const Icon = channel.icon;
-
-                return (
+                <div className="mt-8 flex flex-wrap gap-3">
                   <a
-                    key={channel.title}
-                    href={channel.href}
-                    className="group flex flex-col rounded-xl border border-footer-border bg-white/[0.03] p-5 transition-colors hover:bg-white/[0.06]"
+                    href={signUpHref}
+                    className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
                   >
-                    <span className="grid size-10 place-items-center rounded-lg border border-footer-border bg-white/5 text-accent">
-                      <Icon
-                        aria-hidden="true"
-                        className="size-4"
-                        strokeWidth={1.7}
-                      />
-                    </span>
-                    <h3 className="mt-4 font-heading text-lg font-semibold text-footer-foreground">
-                      {channel.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-footer-muted">
-                      {channel.body}
-                    </p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent">
-                      {channel.label}
-                      <ArrowRight
-                        aria-hidden="true"
-                        className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
-                      />
-                    </span>
+                    {t("ctaPrimary")}
+                    <ArrowRight aria-hidden="true" className="size-4" />
                   </a>
-                );
-              })}
+                  <a
+                    href={`mailto:${contact("generalEmail")}?subject=${contactSubject}`}
+                    className="inline-flex h-11 items-center justify-center rounded-md border border-footer-foreground/25 px-5 text-sm font-medium text-footer-foreground transition-colors hover:bg-footer-foreground/10 active:translate-y-px"
+                  >
+                    {t("ctaSecondary")}
+                  </a>
+                </div>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                {contactChannels.map((channel) => {
+                  const Icon = channel.icon;
+
+                  return (
+                    <a
+                      key={channel.title}
+                      href={channel.href}
+                      className="group flex flex-col rounded-xl border border-footer-border bg-white/[0.03] p-4 transition-colors hover:bg-white/[0.06]"
+                    >
+                      <span className="grid size-9 place-items-center rounded-lg border border-footer-border bg-white/5 text-accent">
+                        <Icon
+                          aria-hidden="true"
+                          className="size-4"
+                          strokeWidth={1.7}
+                        />
+                      </span>
+                      <h3 className="mt-3.5 font-heading text-lg font-semibold text-footer-foreground">
+                        {channel.title}
+                      </h3>
+                      <p className="mt-1.5 text-sm leading-snug text-footer-muted">
+                        {channel.body}
+                      </p>
+                      <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-[13px] font-medium text-accent">
+                        {channel.label}
+                        <ArrowRight
+                          aria-hidden="true"
+                          className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+                        />
+                      </span>
+                    </a>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>

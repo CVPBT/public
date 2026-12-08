@@ -29,6 +29,7 @@
     "step2Body": "A plataforma compara os dados e mostra os fatores que sustentam cada correspondência.",
     "step3Title": "Contacta",
     "step3Body": "Os contactos são partilhados quando existe uma correspondência; a negociação é direta.",
+    "categoriesEyebrow": "Categorias",
     "categoriesTitleLead": "Capacidade pronta",
     "categoriesTitleAccent": "a entrar em jogo.",
     "categoriesBody": "Algumas das categorias da plataforma.",
@@ -38,7 +39,7 @@
     "cat2Body": "Espaço de armazém por palete ou metro quadrado, incluindo temperatura controlada.",
     "cat3Name": "Equipamento",
     "cat3Body": "Máquinas e equipamento industrial disponíveis para aluguer, com disponibilidade e condições.",
-    "ctaTitle": "Falamos de capacidade?",
+    "ctaTitle": "Vamos falar.",
     "ctaBody": "Diz-nos o que precisas ou o que tens disponível.",
     "ctaPrimary": "Criar conta",
     "ctaSecondary": "Falar connosco",
@@ -141,7 +142,8 @@
     "matches": "Correspondências",
     "publish": "Publicar",
     "about": "Sobre",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "faq": "FAQ"
   },
   "Footer": {
     "tagline": "Plataforma B2B para partilha de capacidade industrial.",
@@ -284,11 +286,11 @@
         },
         "law": {
           "title": "Lei aplicável",
-          "body": "Estes termos regem-se pela lei portuguesa. Litígios são submetidos aos tribunais portugueses competentes, sem prejuízo de normas imperativas aplicáveis. Para questões sobre estes termos, contacta apoio@capcapacity.pt."
+          "body": "Estes termos regem-se pela lei portuguesa. Litígios são submetidos aos tribunais portugueses competentes, sem prejuízo de normas imperativas aplicáveis. Para questões sobre estes termos, contacta help@capcapacity.tech."
         }
       },
       "contactTitle": "Contacto",
-      "contactBody": "Para dúvidas sobre estes termos, escreve para apoio@capcapacity.pt. Para questões de privacidade, consulta a política de privacidade."
+      "contactBody": "Para dúvidas sobre estes termos, escreve para help@capcapacity.tech. Para questões de privacidade, consulta a política de privacidade."
     }
   },
   "About": {
@@ -317,11 +319,11 @@
   },
   "Contact": {
     "eyebrow": "Contacto",
-    "title": "Falamos de capacidade?",
+    "title": "Vamos falar.",
     "intro": "Diz-nos o que precisas ou o que tens disponível.",
     "generalTitle": "Apoio geral",
     "generalBody": "Para dúvidas sobre a plataforma, publicação ou correspondências.",
-    "generalEmail": "apoio@capcapacity.pt",
+    "generalEmail": "help@capcapacity.tech",
     "privacyTitle": "Privacidade e dados",
     "privacyBody": "Para exercer os teus direitos ou esclarecer questões de privacidade.",
     "privacyEmail": "privacidade@capcapacity.pt",

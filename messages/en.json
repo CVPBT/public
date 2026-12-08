@@ -29,6 +29,7 @@
     "step2Body": "The platform compares the details and explains the factors behind each match.",
     "step3Title": "Connect",
     "step3Body": "Contact details are shared when a match exists; companies negotiate directly.",
+    "categoriesEyebrow": "Categories",
     "categoriesTitleLead": "Capacity ready",
     "categoriesTitleAccent": "to get to work.",
     "categoriesBody": "Some of the platform's categories.",
@@ -38,7 +39,7 @@
     "cat2Body": "Warehouse space by pallet or square metre, including temperature-controlled areas.",
     "cat3Name": "Equipment",
     "cat3Body": "Industrial machines and equipment available for rent, with availability and terms.",
-    "ctaTitle": "Shall we talk capacity?",
+    "ctaTitle": "Let's talk.",
     "ctaBody": "Tell us what you need or what you have available.",
     "ctaPrimary": "Create account",
     "ctaSecondary": "Talk to us",
@@ -141,7 +142,8 @@
     "matches": "Matches",
     "publish": "Publish",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "faq": "FAQ"
   },
   "Footer": {
     "tagline": "B2B platform for sharing industrial capacity.",
@@ -284,11 +286,11 @@
         },
         "law": {
           "title": "Governing law",
-          "body": "These terms are governed by Portuguese law. Disputes are submitted to the competent Portuguese courts, without prejudice to mandatory rules. For questions about these terms, contact apoio@capcapacity.pt."
+          "body": "These terms are governed by Portuguese law. Disputes are submitted to the competent Portuguese courts, without prejudice to mandatory rules. For questions about these terms, contact help@capcapacity.tech."
         }
       },
       "contactTitle": "Contact",
-      "contactBody": "For questions about these terms, write to apoio@capcapacity.pt. For privacy matters, see the privacy policy."
+      "contactBody": "For questions about these terms, write to help@capcapacity.tech. For privacy matters, see the privacy policy."
     }
   },
   "About": {
@@ -317,11 +319,11 @@
   },
   "Contact": {
     "eyebrow": "Contact",
-    "title": "Shall we talk capacity?",
+    "title": "Let's talk.",
     "intro": "Tell us what you need or what you have available.",
     "generalTitle": "General support",
     "generalBody": "For questions about the platform, publishing or matches.",
-    "generalEmail": "apoio@capcapacity.pt",
+    "generalEmail": "help@capcapacity.tech",
     "privacyTitle": "Privacy and data",
     "privacyBody": "To exercise your rights or clarify privacy questions.",
     "privacyEmail": "privacidade@capcapacity.pt",
