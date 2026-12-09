@@ -128,7 +128,6 @@
     "offers": "Ofertas",
     "needs": "Necessidades",
     "signIn": "Entrar",
-    "signUp": "Criar conta",
     "getStarted": "Criar conta",
     "mainNav": "Navegação principal",
     "howItWorks": "Como funciona",
@@ -330,9 +329,6 @@
     "accountTitle": "Já tem conta?",
     "accountBody": "Entre na plataforma para gerir publicações e correspondências.",
     "accountCta": "Abrir a plataforma",
-    "signUpTitle": "Ainda não tem conta?",
-    "signUpBody": "Crie uma conta para aceder ao mercado e publicar capacidade.",
-    "signUpCta": "Criar conta",
     "emailSubject": "Contacto a partir do site"
   },
   "HomeFaq": {

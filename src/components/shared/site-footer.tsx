@@ -15,7 +15,6 @@ async function SiteFooter() {
   ]);
   const routes = siteRoutes(locale);
   const signInHref = appUrl(`/${locale}/sign-in`);
-  const signUpHref = appUrl(`/${locale}/sign-up`);
 
   return (
     <footer className="on-inverse bg-footer text-footer-foreground">
@@ -52,9 +51,6 @@ async function SiteFooter() {
             </h2>
             <a href={signInHref} className={footerLink}>
               {nav("signIn")}
-            </a>
-            <a href={signUpHref} className={footerLink}>
-              {nav("signUp")}
             </a>
           </nav>
 

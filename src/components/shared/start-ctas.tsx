@@ -20,7 +20,7 @@ async function StartCtasIntro() {
 async function StartCtasPanels() {
   const t = await getTranslations("HomePage");
   const locale = await getLocale();
-  const signUpHref = appUrl(`/${locale}/sign-up`);
+  const signInHref = appUrl(`/${locale}/sign-in`);
 
   const sides = [
     {
@@ -53,7 +53,7 @@ async function StartCtasPanels() {
           {sides.map((side) => (
             <a
               key={side.title}
-              href={signUpHref}
+              href={signInHref}
               className={cn(
                 "group flex flex-col p-7 transition-colors sm:p-10 lg:p-12",
                 side.panel,

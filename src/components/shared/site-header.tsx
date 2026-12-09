@@ -15,7 +15,7 @@ const menuLink =
 
 async function SiteHeader() {
   const [t, locale] = await Promise.all([getTranslations("Nav"), getLocale()]);
-  const signUpHref = appUrl(`/${locale}/sign-up`);
+  const signInHref = appUrl(`/${locale}/sign-in`);
 
   const navItems = [
     { href: "/#how-it-works", label: t("howItWorks") },
@@ -47,7 +47,7 @@ async function SiteHeader() {
           </div>
 
           <a
-            href={signUpHref}
+            href={signInHref}
             className={buttonVariants({
               className: "group hidden pr-3.5 pl-4 sm:inline-flex",
             })}
@@ -93,7 +93,7 @@ async function SiteHeader() {
 
               <div className="mt-2 px-1 pb-1">
                 <a
-                  href={signUpHref}
+                  href={signInHref}
                   className={buttonVariants({
                     className: "group w-full",
                   })}

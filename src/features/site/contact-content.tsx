@@ -23,13 +23,6 @@ async function ContactContent() {
       href: appUrl(`/${locale}/sign-in`),
       label: t("accountCta"),
     },
-    {
-      icon: ArrowRight,
-      title: t("signUpTitle"),
-      body: t("signUpBody"),
-      href: appUrl(`/${locale}/sign-up`),
-      label: t("signUpCta"),
-    },
   ];
 
   return (
@@ -63,7 +56,7 @@ async function ContactContent() {
         </div>
       </header>
 
-      <section className="grid gap-4 py-12 md:grid-cols-3">
+      <section className="grid gap-4 py-12 md:grid-cols-2">
         {options.map((option) => {
           const Icon = option.icon;
           const external = option.href.startsWith("http");

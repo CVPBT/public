@@ -128,7 +128,6 @@
     "offers": "Offers",
     "needs": "Needs",
     "signIn": "Sign in",
-    "signUp": "Sign up",
     "getStarted": "Get started",
     "mainNav": "Main navigation",
     "howItWorks": "How it works",
@@ -330,9 +329,6 @@
     "accountTitle": "Already have an account?",
     "accountBody": "Sign in to manage your listings and matches.",
     "accountCta": "Open the app",
-    "signUpTitle": "No account yet?",
-    "signUpBody": "Create an account to access the market and publish capacity.",
-    "signUpCta": "Create account",
     "emailSubject": "Website contact"
   },
   "HomeFaq": {

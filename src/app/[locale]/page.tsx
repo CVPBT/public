@@ -74,7 +74,6 @@ export default async function HomePage() {
     },
   ];
 
-  const signUpHref = appUrl(`/${locale}/sign-up`);
   const signInHref = appUrl(`/${locale}/sign-in`);
   const contactSubject = encodeURIComponent(contact("emailSubject"));
 
@@ -139,7 +138,7 @@ export default async function HomePage() {
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
-                href={appUrl(`/${locale}/sign-up`)}
+                href={signInHref}
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
               >
                 {t("createCompanyAccount")}
@@ -481,7 +480,7 @@ export default async function HomePage() {
 
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a
-                    href={signUpHref}
+                    href={signInHref}
                     className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-accent px-5 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 active:translate-y-px"
                   >
                     {t("ctaPrimary")}
