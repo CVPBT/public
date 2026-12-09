@@ -4,7 +4,7 @@ import { routing } from "./i18n/routing";
 
 const intlMiddleware = createMiddleware(routing);
 
-const DEFAULT_APP_URL = "http://localhost:3000";
+const DEFAULT_APP_URL = "https://app.capcapacity.tech";
 
 // Cada locale tem um slug canónico. Os slugs do outro locale continuam a
 // existir como ficheiros, mas são redirecionados para evitar conteúdo duplicado.

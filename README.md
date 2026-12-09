@@ -2,7 +2,7 @@
 
 Site institucional da CapCapacity. Só contém a landing page, a Ajuda e as
 páginas legais. A aplicação autenticada vive num projeto separado, em
-`app.capcapacity.com`.
+`app.capcapacity.tech`.
 
 ## Desenvolvimento
 
@@ -24,7 +24,7 @@ Abrir <http://localhost:3001/pt>.
 | `NEXT_PUBLIC_APP_URL` | URL da app autenticada; usado nos CTAs |
 
 Em produção, `NEXT_PUBLIC_SITE_URL` deve ser `https://capcapacity.com` e
-`NEXT_PUBLIC_APP_URL` deve ser `https://app.capcapacity.com`.
+`NEXT_PUBLIC_APP_URL` deve ser `https://app.capcapacity.tech`.
 
 ## Rotas
 

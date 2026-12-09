@@ -1,4 +1,4 @@
-const DEFAULT_APP_URL = "http://localhost:3000";
+const DEFAULT_APP_URL = "https://app.capcapacity.tech";
 
 /**
  * Base URL of the authenticated product. Public marketing pages use this for
