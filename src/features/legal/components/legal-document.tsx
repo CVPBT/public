@@ -2,6 +2,7 @@
 
 import { Scale } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { PageTransition } from "@/components/motion/page-transition";
 import type { LegalSection } from "@/features/legal/sections";
 
 function Paragraphs({ text }: { text: string }) {
@@ -33,53 +34,55 @@ function LegalDocument({
   const t = useTranslations(namespace);
 
   return (
-    <article className="mx-auto flex w-full max-w-[82rem] flex-col px-5 py-16 sm:px-8 sm:py-20">
-      <header className="flex max-w-[70ch] flex-col gap-3 border-b border-border pb-10">
-        <p className="label-tech flex items-center gap-2">
-          <Scale aria-hidden="true" className="size-4" strokeWidth={1.75} />
-          {t("eyebrow")}
-        </p>
-        <h1 className="text-h1">{t("title")}</h1>
-        <p className="text-xs text-muted-foreground">{t("updated")}</p>
-        <p className="text-lg leading-relaxed text-muted-foreground">
-          {t("intro")}
-        </p>
-      </header>
+    <PageTransition>
+      <article className="mx-auto flex w-full max-w-[82rem] flex-col px-5 py-16 sm:px-8 sm:py-20">
+        <header className="flex max-w-[70ch] flex-col gap-3 border-b border-border pb-10">
+          <p className="label-tech flex items-center gap-2">
+            <Scale aria-hidden="true" className="size-4" strokeWidth={1.75} />
+            {t("eyebrow")}
+          </p>
+          <h1 className="text-h1">{t("title")}</h1>
+          <p className="text-xs text-muted-foreground">{t("updated")}</p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            {t("intro")}
+          </p>
+        </header>
 
-      <div className="mt-10 flex max-w-[75ch] flex-col gap-9">
-        {sections.map((section) => {
-          const base = `sections.${section.id}`;
-          const items = section.items
-            ? (t.raw(`${base}.items`) as string[] | undefined)
-            : undefined;
+        <div className="mt-10 flex max-w-[75ch] flex-col gap-9">
+          {sections.map((section) => {
+            const base = `sections.${section.id}`;
+            const items = section.items
+              ? (t.raw(`${base}.items`) as string[] | undefined)
+              : undefined;
 
-          return (
-            <section key={section.id} className="flex flex-col gap-3">
-              <h2 className="text-h3">{t(`${base}.title`)}</h2>
-              {section.body !== false ? (
-                <Paragraphs text={t(`${base}.body`)} />
-              ) : null}
-              {items && items.length > 0 ? (
-                <ul className="flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-muted-foreground">
-                  {items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              ) : null}
-            </section>
-          );
-        })}
-      </div>
+            return (
+              <section key={section.id} className="flex flex-col gap-3">
+                <h2 className="text-h3">{t(`${base}.title`)}</h2>
+                {section.body !== false ? (
+                  <Paragraphs text={t(`${base}.body`)} />
+                ) : null}
+                {items && items.length > 0 ? (
+                  <ul className="flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-muted-foreground">
+                    {items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                ) : null}
+              </section>
+            );
+          })}
+        </div>
 
-      <footer className="mt-12 max-w-[75ch] rounded-xl border border-border bg-surface p-5 shadow-xs sm:p-6">
-        <h2 className="font-heading text-base font-semibold">
-          {t("contactTitle")}
-        </h2>
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-          {t("contactBody")}
-        </p>
-      </footer>
-    </article>
+        <footer className="mt-12 max-w-[75ch] rounded-xl border border-border bg-surface p-5 shadow-xs sm:p-6">
+          <h2 className="font-heading text-base font-semibold">
+            {t("contactTitle")}
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            {t("contactBody")}
+          </p>
+        </footer>
+      </article>
+    </PageTransition>
   );
 }
 

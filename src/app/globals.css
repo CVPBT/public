@@ -209,6 +209,10 @@
   --container-max: 82rem;
   --header-height: 4.5rem;
   --card-padding: 1.5rem;
+
+  /* Movimento: curvas longas, sem bounce. O site deve assentar, não saltar. */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @layer base {
@@ -389,13 +393,155 @@
     opacity: 0.5;
   }
 
-  @media (prefers-reduced-motion: no-preference) {
-    .hero-rise {
-      animation: hero-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  /* ─────────────────────────────────────────────────────────────────────
+     Sistema de movimento
+     Entradas de hero em cascata, revelações progressivas com o scroll
+     (CSS scroll-driven, sem JS) e micro-interações de hover. Tudo é
+     desligado quando o utilizador pede menos movimento ou o browser não
+     suporta a API — o conteúdo fica visível por omissão.
+     ───────────────────────────────────────────────────────────────────── */
+
+  /* Sombra do header só depois de a página começar a rolar. */
+  @supports (animation-timeline: scroll()) {
+    .site-header {
+      animation: header-elevate linear both;
+      animation-timeline: scroll();
+      animation-range: 0 12rem;
+    }
+  }
+
+  @media (hover: hover) {
+    /* Cards que respondem ao rato sem parecer botões. */
+    .lift-card {
+      transition:
+        transform 450ms var(--ease-out-expo),
+        box-shadow 450ms var(--ease-out-expo),
+        background-color 300ms ease,
+        border-color 300ms ease;
     }
 
-    .hero-rise-delayed {
-      animation-delay: 120ms;
+    .lift-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-panel);
+    }
+
+    .use-case-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(
+        18rem 11rem at 50% -30%,
+        rgb(73 199 253 / 0.18),
+        transparent 72%
+      );
+      transition: opacity 500ms ease;
+    }
+
+    .use-case-card:hover::before {
+      opacity: 1;
+    }
+
+    /* Varredura de luz nos CTAs principais. */
+    .btn-shine {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-shine::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        105deg,
+        transparent 40%,
+        rgb(255 255 255 / 0.3) 50%,
+        transparent 60%
+      );
+      translate: -130% 0;
+      transition: translate 750ms var(--ease-out-soft);
+    }
+
+    .btn-shine:hover::after {
+      translate: 130% 0;
+    }
+  }
+
+  @keyframes header-elevate {
+    to {
+      box-shadow: 0 18px 40px -30px rgb(12 29 51 / 0.35);
+    }
+  }
+
+  /* Hero: imagem assenta devagar enquanto o texto entra em cascata. */
+  .hero-image {
+    animation: hero-settle 1500ms var(--ease-out-soft) both;
+  }
+
+  @keyframes hero-settle {
+    from {
+      opacity: 0.8;
+      scale: 1.05;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+
+  /* Duas linhas do título sobem detrás de uma máscara. O padding evita
+     cortar descendentes (o "p" de "Capacidade") com line-height curto. */
+  .hero-line {
+    display: block;
+    overflow: hidden;
+    padding: 0.06em 0 0.16em;
+    margin: -0.06em 0 -0.16em;
+  }
+
+  .hero-line-inner {
+    display: block;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-line-inner {
+      animation: hero-line 1000ms var(--ease-out-expo) both;
+    }
+
+    .hero-line:nth-child(1) .hero-line-inner {
+      animation-delay: 80ms;
+    }
+
+    .hero-line:nth-child(2) .hero-line-inner {
+      animation-delay: 210ms;
+    }
+
+    .hero-rise {
+      animation: hero-rise 900ms var(--ease-out-expo) both;
+    }
+
+    .hero-rise-delay-1 {
+      animation-delay: 380ms;
+    }
+
+    .hero-rise-delay-2 {
+      animation-delay: 520ms;
+    }
+
+    .hero-rise-delay-3 {
+      animation-delay: 660ms;
+    }
+  }
+
+  @keyframes hero-line {
+    from {
+      opacity: 0;
+      transform: translateY(112%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
     }
   }
 
@@ -407,6 +553,183 @@
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+
+  /* Cartão de correspondência: um halo lento e um anel a respirar dão
+     vida ao resultado sem competir com a leitura. */
+  @media (prefers-reduced-motion: no-preference) {
+    .match-aura {
+      animation: match-aura 9s ease-in-out infinite alternate;
+    }
+
+    .match-pulse {
+      animation: match-pulse 4.8s var(--ease-out-soft) infinite;
+    }
+
+    .match-check {
+      animation: match-check 600ms var(--ease-out-expo) both;
+      animation-delay: calc(700ms + var(--i, 0) * 110ms);
+    }
+  }
+
+  @keyframes match-aura {
+    from {
+      opacity: 0.65;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+  }
+
+  @keyframes match-pulse {
+    0% {
+      opacity: 0.55;
+      transform: scale(1);
+    }
+    70%,
+    100% {
+      opacity: 0;
+      transform: scale(1.55);
+    }
+  }
+
+  @keyframes match-check {
+    from {
+      opacity: 0;
+      scale: 0.4;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      /* A linha editorial das etiquetas desenha-se ao entrar. */
+      .label-tech-line::before {
+        transform-origin: left center;
+        animation: label-line linear both;
+        animation-timeline: view();
+        animation-range: cover 0% cover 10%;
+      }
+
+      /* Barras do armazém crescem a partir da base. */
+      .bar-grow {
+        transform-origin: bottom;
+        animation: bar-grow linear both;
+        animation-timeline: view();
+        animation-range: cover 0% cover calc(16% + var(--i, 0) * 2%);
+      }
+
+      /* Paralaxe curta na imagem grande das categorias. */
+      .media-parallax {
+        scale: 1.06;
+        animation: media-parallax linear both;
+        animation-timeline: view();
+        animation-range: cover 0% cover 100%;
+      }
+    }
+  }
+
+  @keyframes label-line {
+    from {
+      scale: 0 1;
+    }
+    to {
+      scale: 1 1;
+    }
+  }
+
+  @keyframes bar-grow {
+    from {
+      opacity: 0.25;
+      scale: 1 0.15;
+    }
+    to {
+      opacity: 1;
+      scale: 1 1;
+    }
+  }
+
+  @keyframes media-parallax {
+    from {
+      translate: 0 -2.5%;
+    }
+    to {
+      translate: 0 2.5%;
+    }
+  }
+
+  /* FAQ: abertura suave onde `::details-content` existe; nos restantes
+     browsers o comportamento nativo mantém-se instantâneo. */
+  @supports selector(::details-content) {
+    .faq-item {
+      interpolate-size: allow-keywords;
+    }
+
+    .faq-item::details-content {
+      block-size: 0;
+      overflow: hidden;
+      opacity: 0;
+      translate: 0 -4px;
+      transition:
+        block-size 340ms var(--ease-out-soft),
+        opacity 260ms ease-out,
+        translate 340ms var(--ease-out-soft),
+        content-visibility 340ms allow-discrete;
+    }
+
+    .faq-item[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .faq-item::details-content {
+        transition: none;
+      }
+    }
+  }
+
+  /* Transições entre páginas: só o conteúdo respira; header e footer ficam. */
+  ::view-transition-old(.page-exit) {
+    animation: page-exit 180ms var(--ease-out-soft) both;
+  }
+
+  ::view-transition-new(.page-enter) {
+    animation: page-enter 320ms var(--ease-out-expo) 40ms both;
+  }
+
+  @keyframes page-exit {
+    to {
+      opacity: 0;
+    }
+  }
+
+  @keyframes page-enter {
+    from {
+      opacity: 0;
+      translate: 0 10px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(*),
+    ::view-transition-new(*),
+    ::view-transition-group(*) {
+      /* biome-ignore lint/complexity/noImportantStyles: view transitions must be disabled */
+      animation-duration: 0s !important;
+      /* biome-ignore lint/complexity/noImportantStyles: view transitions must be disabled */
+      animation-delay: 0s !important;
     }
   }
 }

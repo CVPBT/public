@@ -7,6 +7,7 @@ import {
   PackageSearch,
 } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import type { CSSProperties } from "react";
 
 type Props = {
   className?: string;
@@ -34,7 +35,7 @@ async function MatchPreview({ className }: Props) {
       />
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-16 size-56 rounded-full bg-accent/10 blur-3xl"
+        className="match-aura pointer-events-none absolute -top-24 -right-16 size-56 rounded-full bg-accent/10 blur-3xl"
       />
 
       <div className="relative flex items-center justify-between gap-3 border-b border-white/10 bg-white/[0.03] px-5 py-3.5 sm:px-6">
@@ -77,8 +78,12 @@ async function MatchPreview({ className }: Props) {
           </div>
 
           <div className="relative flex flex-col items-center gap-2">
-            <div className="grid size-16 place-items-center rounded-full border-[3px] border-accent bg-footer shadow-[0_0_0_6px_rgba(73,199,253,0.12)]">
-              <span className="font-heading text-xl leading-none font-semibold text-accent tabular-nums">
+            <div className="relative grid size-16 place-items-center rounded-full border-[3px] border-accent bg-footer shadow-[0_0_0_6px_rgba(73,199,253,0.12)]">
+              <span
+                aria-hidden="true"
+                className="match-pulse pointer-events-none absolute inset-0 rounded-full border border-accent/60"
+              />
+              <span className="relative font-heading text-xl leading-none font-semibold text-accent tabular-nums">
                 100%
               </span>
             </div>
@@ -115,14 +120,15 @@ async function MatchPreview({ className }: Props) {
         </div>
 
         <ul className="mt-3 grid grid-cols-3 divide-x divide-white/10">
-          {criteria.map((label) => (
+          {criteria.map((label, index) => (
             <li
               key={label}
               className="flex items-center justify-center gap-1.5 px-2"
             >
               <Check
                 aria-hidden="true"
-                className="size-3 shrink-0 text-accent"
+                className="match-check size-3 shrink-0 text-accent"
+                style={{ "--i": index } as CSSProperties}
                 strokeWidth={2.5}
               />
               <span className="truncate font-mono text-[9px] tracking-[0.08em] text-footer-foreground uppercase">

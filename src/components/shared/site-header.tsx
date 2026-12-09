@@ -24,7 +24,7 @@ async function SiteHeader() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur-md">
       <div className="mx-auto flex h-[4.5rem] max-w-[82rem] items-center justify-between gap-6 px-5 sm:px-8 lg:grid lg:grid-cols-[1fr_auto_1fr]">
         <Brand className="lg:justify-self-start" />
 
@@ -49,7 +49,7 @@ async function SiteHeader() {
           <a
             href={signInHref}
             className={buttonVariants({
-              className: "group hidden pr-3.5 pl-4 sm:inline-flex",
+              className: "btn-shine group hidden pr-3.5 pl-4 sm:inline-flex",
             })}
           >
             {t("getStarted")}
@@ -73,7 +73,7 @@ async function SiteHeader() {
               <span className="sr-only">{t("menu")}</span>
             </summary>
 
-            <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] rounded-xl border border-border bg-surface p-2 shadow-panel">
+            <div className="absolute top-[calc(100%+0.5rem)] right-0 z-40 w-[min(19rem,calc(100vw-2.5rem))] origin-top-right rounded-xl border border-border bg-surface p-2 shadow-panel transition-[opacity,transform] duration-200 ease-out starting:-translate-y-1 starting:scale-[0.98] starting:opacity-0 motion-reduce:transition-none">
               <nav aria-label={t("mainNav")} className="flex flex-col">
                 {navItems.map((item) => (
                   <Link key={item.href} href={item.href} className={menuLink}>
@@ -95,7 +95,7 @@ async function SiteHeader() {
                 <a
                   href={signInHref}
                   className={buttonVariants({
-                    className: "group w-full",
+                    className: "btn-shine group w-full",
                   })}
                 >
                   {t("getStarted")}

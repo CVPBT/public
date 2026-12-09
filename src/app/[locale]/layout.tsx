@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
+import { MotionProvider } from "@/components/motion/motion-provider";
 import { SiteFooter } from "@/components/shared/site-footer";
 import { SiteHeader } from "@/components/shared/site-header";
 import { routing } from "@/i18n/routing";
@@ -79,20 +80,26 @@ export default async function LocaleLayout({ children, params }: Props) {
       data-scroll-behavior="smooth"
     >
       <body className="min-h-dvh bg-background text-foreground antialiased">
+        <noscript>
+          {/* Sem JS, o Framer Motion não corre: o conteúdo tem de ficar visível. */}
+          <style>{`[data-reveal]{opacity:1!important;transform:none!important;translate:none!important;scale:none!important}`}</style>
+        </noscript>
         <NextIntlClientProvider>
-          <div className="flex min-h-dvh flex-col bg-background">
-            <a
-              href="#main-content"
-              className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-primary-foreground"
-            >
-              {nav("skipToContent")}
-            </a>
-            <SiteHeader />
-            <main id="main-content" className="flex-1">
-              {children}
-            </main>
-            <SiteFooter />
-          </div>
+          <MotionProvider>
+            <div className="flex min-h-dvh flex-col bg-background">
+              <a
+                href="#main-content"
+                className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-primary-foreground"
+              >
+                {nav("skipToContent")}
+              </a>
+              <SiteHeader />
+              <main id="main-content" className="flex-1">
+                {children}
+              </main>
+              <SiteFooter />
+            </div>
+          </MotionProvider>
         </NextIntlClientProvider>
       </body>
     </html>

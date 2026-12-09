@@ -1,64 +1,8 @@
 import { cn } from "cn";
 import { ClipboardList, Handshake, Radar } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-
-function HorizontalArrow({ direction }: { direction: "left" | "right" }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 120 24"
-      fill="none"
-      className="h-6 w-full text-primary drop-shadow-[0_0_8px_rgba(29,111,242,0.35)]"
-    >
-      <g
-        transform={
-          direction === "left" ? "translate(120 0) scale(-1 1)" : undefined
-        }
-      >
-        <path
-          d="M4 12 H106"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-        />
-        <circle cx="4" cy="12" r="2.5" fill="currentColor" />
-        <path
-          d="M104 5 L118 12 L104 19"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </g>
-    </svg>
-  );
-}
-
-function VerticalArrow() {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 48"
-      fill="none"
-      className="h-full w-6 text-primary drop-shadow-[0_0_8px_rgba(29,111,242,0.35)]"
-    >
-      <path
-        d="M12 2 V38"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-      <circle cx="12" cy="2" r="2.5" fill="currentColor" />
-      <path
-        d="M5 32 L12 44 L19 32"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
+import { HorizontalArrow, VerticalArrow } from "@/components/motion/flow-arrow";
+import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 
 async function HowItWorks() {
   const t = await getTranslations("HomePage");
@@ -81,15 +25,24 @@ async function HowItWorks() {
       </div>
 
       <div className="relative mx-auto max-w-[64rem] px-5 py-16 sm:px-8 sm:py-20">
-        <div className="text-center">
-          <p className="label-tech label-tech-line text-sm text-accent-strong">
+        <Stagger className="text-center" amount={0.4} stagger={0.12}>
+          <StaggerItem
+            as="p"
+            from="soft"
+            className="label-tech label-tech-line text-sm text-accent-strong"
+          >
             {t("howItWorksCta")}
-          </p>
-          <h2 className="mx-auto mt-3 text-h1">
+          </StaggerItem>
+          <StaggerItem
+            as="h2"
+            className="mx-auto mt-3 text-h1"
+            duration={0.85}
+            scale={0.99}
+          >
             {t("howTitle")}{" "}
             <span className="text-primary">{t("howTitleAccent")}</span>
-          </h2>
-        </div>
+          </StaggerItem>
+        </Stagger>
 
         <ol className="mt-10">
           {steps.map((step, index) => {
@@ -97,9 +50,14 @@ async function HowItWorks() {
             const isLeft = index % 2 === 0;
 
             return (
-              <li
+              <Reveal
                 key={step.title}
+                as="li"
                 className={cn("relative", index > 0 && "mt-12 lg:-mt-24")}
+                from={isLeft ? "left" : "right"}
+                amount={0.3}
+                duration={0.8}
+                scale={0.985}
               >
                 <div
                   className={cn(
@@ -171,7 +129,7 @@ async function HowItWorks() {
                     </div>
                   </>
                 ) : null}
-              </li>
+              </Reveal>
             );
           })}
         </ol>
