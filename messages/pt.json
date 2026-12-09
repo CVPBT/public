@@ -13,7 +13,7 @@
     "aboutTitle": "Sobre a CapCapacity",
     "aboutDescription": "Uma plataforma B2B que liga capacidade industrial disponível a empresas que precisam dela.",
     "contactTitle": "Contacto",
-    "contactDescription": "Fala com a equipa da CapCapacity."
+    "contactDescription": "Fale com a equipa da CapCapacity."
   },
   "HomePage": {
     "subtitle": "Ligamos capacidade parada a quem precisa dela.",
@@ -23,11 +23,11 @@
     "imageCaption": "Centro de maquinagem CNC. Fotografia: Elma Verhouden / Wikimedia Commons, domínio público.",
     "howTitle": "Encontre capacidade industrial.",
     "howBody": "A plataforma organiza ofertas e necessidades e explica a compatibilidade. O mercado está reservado a empresas com conta.",
-    "step1Title": "Descreve",
-    "step1Body": "Publica uma oferta de capacidade ou uma necessidade com os dados técnicos relevantes.",
-    "step2Title": "Compara",
+    "step1Title": "Descreva",
+    "step1Body": "Publique uma oferta de capacidade ou uma necessidade com os dados técnicos relevantes.",
+    "step2Title": "Compare",
     "step2Body": "A plataforma compara os dados e mostra os fatores que sustentam cada correspondência.",
-    "step3Title": "Contacta",
+    "step3Title": "Contacte",
     "step3Body": "Os contactos são partilhados quando existe uma correspondência; a negociação é direta.",
     "categoriesEyebrow": "Categorias",
     "categoriesTitleLead": "Capacidade pronta",
@@ -40,7 +40,7 @@
     "cat3Name": "Equipamento",
     "cat3Body": "Máquinas e equipamento industrial disponíveis para aluguer, com disponibilidade e condições.",
     "ctaTitle": "Vamos falar.",
-    "ctaBody": "Diz-nos o que precisas ou o que tens disponível.",
+    "ctaBody": "Diga-nos o que precisa ou o que tem disponível.",
     "ctaPrimary": "Criar conta",
     "ctaSecondary": "Falar connosco",
     "aboutEyebrow": "Sobre a CapCapacity",
@@ -72,8 +72,8 @@
     "demandEyebrow": "Preciso de capacidade",
     "demandCta": "Encontrar capacidade",
     "purposeEyebrow": "Missão",
-    "supplyNote": "Rentabiliza o que está parado.",
-    "demandNote": "Responde a picos sem investir.",
+    "supplyNote": "Rentabilize o que está parado.",
+    "demandNote": "Responda a picos sem investir.",
     "missionSupplyAction": "Publicar capacidade",
     "missionDemandAction": "Encontrar capacidade",
     "missionStatementLead": "Permitir que empresas com capacidade parada",
@@ -82,7 +82,7 @@
     "missionStatementAccent2": "respondam sem investir em novas infraestruturas.",
     "startEyebrow": "Começar",
     "startTitle": "Duas formas de entrar.",
-    "startBody": "Escolhe o lado que descreve a tua empresa.",
+    "startBody": "Escolha o lado que descreve a sua empresa.",
     "startSupplyLabel": "Tenho capacidade",
     "startDemandLabel": "Preciso de capacidade",
     "startCta": "Começar",
@@ -100,7 +100,7 @@
     "howFigure3Email": "Email",
     "howFigure3Phone": "Telefone",
     "howFigure3Note": "A negociação fica entre as empresas.",
-    "howStep2Body": "O algoritmo cruza categoria, atributos, disponibilidade e procura para encontrar o match mais forte — e mostra porquê.",
+    "howStep2Body": "O algoritmo cruza categoria, atributos, disponibilidade e procura para encontrar a correspondência mais forte — e mostra porquê.",
     "howFigure2Caption": "Atributos cruzados. Fatores explicados.",
     "howTitleAccent": "Publique a sua.",
     "useCase4Title": "Rentabilizar a baixa procura",
@@ -160,31 +160,31 @@
   "Legal": {
     "privacy": {
       "metaTitle": "Política de privacidade — CapCapacity",
-      "metaDescription": "Que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e como exercer os teus direitos.",
+      "metaDescription": "Que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e como exercer os seus direitos.",
       "eyebrow": "Legal",
       "title": "Política de privacidade",
       "updated": "Última atualização: 22 de novembro de 2026",
-      "intro": "Esta política explica que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e que direitos tens. Aplica-se à plataforma em capcapacity.pt e às áreas autenticadas.",
+      "intro": "Esta política explica que dados pessoais a CapCapacity recolhe, para que fins, durante quanto tempo e que direitos tem. Aplica-se à plataforma em capcapacity.pt e às áreas autenticadas.",
       "sections": {
         "controller": {
           "title": "Responsável pelo tratamento",
-          "body": "A CapCapacity é responsável pelo tratamento dos dados pessoais recolhidos na plataforma. Para questões de privacidade, contacta privacidade@capcapacity.pt."
+          "body": "A CapCapacity é responsável pelo tratamento dos dados pessoais recolhidos na plataforma. Para questões de privacidade, contacte privacidade@capcapacity.pt."
         },
         "data": {
           "title": "Dados que recolhemos",
           "body": "Recolhemos apenas os dados necessários para operar a plataforma:",
           "items": [
             "Dados de conta: nome, email, palavra-passe protegida por hash, idioma e estado de verificação do email.",
-            "Dados de empresa: nome, descrição, website, localização, setor, dimensão e contactos profissionais que decidas indicar.",
+            "Dados de empresa: nome, descrição, website, localização, setor, dimensão e contactos profissionais que decida indicar.",
             "Publicações: ofertas e necessidades, categoria, atributos, estado e datas de criação e atualização.",
             "Utilização: correspondências calculadas e respetivas datas.",
             "Dados técnicos: endereço IP, user agent, datas de sessão e registos necessários à segurança.",
-            "Comunicações: mensagens que nos envies para apoio ou privacidade."
+            "Comunicações: mensagens que nos envie para apoio ou privacidade."
           ]
         },
         "purposes": {
           "title": "Finalidades e fundamentos",
-          "body": "Tratamos os dados para prestar o serviço e gerir a conta (execução do contrato), proteger a plataforma e prevenir abuso (interesse legítimo), cumprir obrigações legais e responder a pedidos (obrigações legais e interesse legítimo). As correspondências são sugestões determinísticas: não tomam decisões com efeitos jurídicos sobre ti. Não usamos os teus dados para publicidade de terceiros."
+          "body": "Tratamos os dados para prestar o serviço e gerir a conta (execução do contrato), proteger a plataforma e prevenir abuso (interesse legítimo), cumprir obrigações legais e responder a pedidos (obrigações legais e interesse legítimo). As correspondências são sugestões determinísticas e não produzem efeitos jurídicos. Não usamos os seus dados para publicidade de terceiros."
         },
         "public": {
           "title": "Publicações e contactos",
@@ -194,8 +194,8 @@
           "title": "Durante quanto tempo conservamos",
           "body": "Aplicamos prazos proporcionais à finalidade:",
           "items": [
-            "Conta e perfil: enquanto a conta estiver ativa. A eliminação da conta remove os dados pessoais e, quando és o último membro, os dados da empresa.",
-            "Publicações e empresa: enquanto a empresa existir. Se saíres e a empresa tiver outros membros, as publicações mantêm-se com a empresa.",
+            "Conta e perfil: enquanto a conta estiver ativa. A eliminação da conta remove os dados pessoais e, quando é o último membro, os dados da empresa.",
+            "Publicações e empresa: enquanto a empresa existir. Se sair e a empresa tiver outros membros, as publicações mantêm-se com a empresa.",
             "Correspondências: enquanto a empresa existir, para manter o histórico do serviço.",
             "Registos de moderação: até 24 meses após a ação, para auditoria e defesa de direitos.",
             "Sessões: até expirarem ou serem revogadas.",
@@ -208,20 +208,20 @@
           "body": "Não vendemos dados pessoais. Recorremos a fornecedores que tratam dados por nossa conta e com garantias contratuais: alojamento e base de dados gerida, envio de email transacional (Resend) e serviços estritamente necessários à operação. Quando um fornecedor trate dados fora do Espaço Económico Europeu, usamos mecanismos legais adequados. Podemos divulgar dados se a lei ou uma autoridade competente o exigir."
         },
         "cookies": {
-          "title": "Cookies e analytics",
-          "body": "Usamos apenas cookies essenciais: sessão autenticada (HttpOnly, SameSite=Lax) e preferência de idioma. Não usamos Google Analytics, pixels de marketing nem cookies publicitários. Por isso, não mostramos banner de consentimento. Se no futuro introduzirmos analytics ou cookies não essenciais, passaremos a pedir consentimento prévio, descreveremos as categorias e atualizaremos esta política."
+          "title": "Cookies e análise",
+          "body": "Usamos apenas cookies essenciais: sessão autenticada (HttpOnly, SameSite=Lax) e preferência de idioma. Não usamos Google Analytics, pixels de marketing nem cookies publicitários. Por isso, não apresentamos um aviso de consentimento. Se no futuro introduzirmos ferramentas de análise ou cookies não essenciais, passaremos a pedir consentimento prévio, descreveremos as categorias e atualizaremos esta política."
         },
         "security": {
           "title": "Segurança",
-          "body": "Aplicamos controlos de acesso no servidor, palavras-passe com hash gerido pelo Better Auth, TLS em produção e acesso restrito à base de dados. Nenhum sistema é totalmente isento de risco. Se detetares uma vulnerabilidade ou incidente, contacta-nos de imediato."
+          "body": "Aplicamos controlos de acesso no servidor, palavras-passe com hash gerido pelo Better Auth, TLS em produção e acesso restrito à base de dados. Nenhum sistema é totalmente isento de risco. Se detetar uma vulnerabilidade ou incidente, contacte-nos de imediato."
         },
         "rights": {
-          "title": "Os teus direitos",
-          "body": "Tens o direito de aceder, retificar, eliminar, limitar e opor-te ao tratamento, pedir a portabilidade e retirar consentimento quando aplicável. Podes exportar os teus dados e eliminar a conta em /account. Responderemos no prazo legal. Podes apresentar reclamação à CNPD — Comissão Nacional de Proteção de Dados.",
+          "title": "Os seus direitos",
+          "body": "Tem o direito de aceder, retificar, eliminar, limitar e opor-se ao tratamento, pedir a portabilidade e retirar consentimento quando aplicável. Pode exportar os seus dados e eliminar a conta em /account. Responderemos no prazo legal. Pode apresentar reclamação à CNPD — Comissão Nacional de Proteção de Dados.",
           "items": [
-            "Acesso e portabilidade: descarrega uma cópia em /account.",
-            "Eliminação: usa a opção de eliminar conta em /account.",
-            "Retificação e outros pedidos: escreve para privacidade@capcapacity.pt."
+            "Acesso e portabilidade: descarregue uma cópia em /account.",
+            "Eliminação: utilize a opção de eliminar conta em /account.",
+            "Retificação e outros pedidos: escreva para privacidade@capcapacity.pt."
           ]
         },
         "changes": {
@@ -230,7 +230,7 @@
         }
       },
       "contactTitle": "Contacto",
-      "contactBody": "Para exercer direitos ou esclarecer dúvidas de privacidade, escreve para privacidade@capcapacity.pt. Para questões gerais de utilização, consulta a página de ajuda."
+      "contactBody": "Para exercer direitos ou esclarecer dúvidas de privacidade, escreva para privacidade@capcapacity.pt. Para questões gerais de utilização, consulte a página de ajuda."
     },
     "terms": {
       "metaTitle": "Termos de utilização — CapCapacity",
@@ -238,7 +238,7 @@
       "eyebrow": "Legal",
       "title": "Termos de utilização",
       "updated": "Última atualização: 22 de novembro de 2026",
-      "intro": "Estes termos regulam o acesso e a utilização da plataforma CapCapacity. Ao criar uma conta ou utilizar o serviço, aceitas estes termos. Se não concordares, não utilizes a plataforma.",
+      "intro": "Estes termos regulam o acesso e a utilização da plataforma CapCapacity. Ao criar uma conta ou utilizar o serviço, aceita estes termos. Se não concordar, não utilize a plataforma.",
       "sections": {
         "object": {
           "title": "Objeto do serviço",
@@ -246,11 +246,11 @@
         },
         "account": {
           "title": "Conta e empresa",
-          "body": "Para publicar precisas de uma conta e de uma empresa. Deves fornecer informação verdadeira, manter as credenciais seguras e ser maior de idade com poderes para representar a empresa. No MVP, cada utilizador só pode pertencer a uma empresa. Podes eliminar a conta em /account."
+          "body": "Para publicar precisa de uma conta e de uma empresa. Deve fornecer informação verdadeira, manter as credenciais seguras e ser maior de idade com poderes para representar a empresa. Nesta versão, cada utilizador só pode pertencer a uma empresa. Pode eliminar a conta em /account."
         },
         "content": {
           "title": "Conteúdo e publicações",
-          "body": "És responsável pelo conteúdo que publicas e por garantir que tens direitos para o fazer. As publicações devem descrever capacidade real e não podem induzir em erro, violar direitos de terceiros ou a lei. Podemos arquivar publicações que violem estes termos."
+          "body": "É responsável pelo conteúdo que publica e por garantir que tem direitos para o fazer. As publicações devem descrever capacidade real e não podem induzir em erro, violar direitos de terceiros ou a lei. Podemos arquivar publicações que violem estes termos."
         },
         "contacts": {
           "title": "Contactos e limites",
@@ -258,14 +258,14 @@
         },
         "acceptable": {
           "title": "Uso aceitável",
-          "body": "Não podes:",
+          "body": "Não pode:",
           "items": [
             "Publicar conteúdo falso, enganoso, ilícito ou que viole direitos de propriedade intelectual.",
             "Tentar contornar autenticação, autorização, quotas ou limites de acesso.",
             "Extrair dados em massa, fazer scraping ou automatizar pedidos sem autorização.",
             "Introduzir malware, interferir com a segurança ou sobrecarregar a plataforma.",
             "Assediar, ameaçar ou discriminar outras pessoas ou empresas.",
-            "Fazer-te passar por outra pessoa ou empresa."
+            "Fazer-se passar por outra pessoa ou empresa."
           ]
         },
         "moderation": {
@@ -274,30 +274,30 @@
         },
         "ip": {
           "title": "Propriedade intelectual",
-          "body": "O conteúdo que publicas continua a ser teu. Concedes à CapCapacity uma licença não exclusiva para alojar, reproduzir e mostrar esse conteúdo na plataforma, pelo tempo necessário à prestação do serviço. A marca, o código e o design da plataforma pertencem à CapCapacity ou aos seus licenciantes."
+          "body": "O conteúdo que publica continua a ser seu. Concede à CapCapacity uma licença não exclusiva para alojar, reproduzir e mostrar esse conteúdo na plataforma, pelo tempo necessário à prestação do serviço. A marca, o código e o design da plataforma pertencem à CapCapacity ou aos seus licenciantes."
         },
         "liability": {
           "title": "Limitação de responsabilidade",
-          "body": "Na máxima medida permitida por lei, a plataforma é fornecida \"como está\". Não garantimos correspondências, negócios ou resultados. Não somos responsáveis por danos indiretos, perda de lucros ou atos de outros utilizadores. Nada nestes termos limita responsabilidade que não possa ser limitada por lei."
+          "body": "Na máxima medida permitida por lei, a plataforma é fornecida «como está». Não garantimos correspondências, negócios ou resultados. Não somos responsáveis por danos indiretos, perda de lucros ou atos de outros utilizadores. Nada nestes termos limita responsabilidade que não possa ser limitada por lei."
         },
         "changes": {
           "title": "Alterações e cessação",
-          "body": "Podemos alterar o serviço e estes termos; alterações materiais serão comunicadas na plataforma ou por email. Podes cessar a utilização a qualquer momento. Podemos suspender ou terminar o acesso em caso de violação destes termos."
+          "body": "Podemos alterar o serviço e estes termos; alterações materiais serão comunicadas na plataforma ou por email. Pode cessar a utilização a qualquer momento. Podemos suspender ou terminar o acesso em caso de violação destes termos."
         },
         "law": {
           "title": "Lei aplicável",
-          "body": "Estes termos regem-se pela lei portuguesa. Litígios são submetidos aos tribunais portugueses competentes, sem prejuízo de normas imperativas aplicáveis. Para questões sobre estes termos, contacta help@capcapacity.tech."
+          "body": "Estes termos regem-se pela lei portuguesa. Litígios são submetidos aos tribunais portugueses competentes, sem prejuízo de normas imperativas aplicáveis. Para questões sobre estes termos, contacte help@capcapacity.tech."
         }
       },
       "contactTitle": "Contacto",
-      "contactBody": "Para dúvidas sobre estes termos, escreve para help@capcapacity.tech. Para questões de privacidade, consulta a política de privacidade."
+      "contactBody": "Para dúvidas sobre estes termos, escreva para help@capcapacity.tech. Para questões de privacidade, consulte a política de privacidade."
     }
   },
   "About": {
     "eyebrow": "Sobre",
     "title": "Capacidade que já existe, a trabalhar para quem precisa.",
     "intro": "A CapCapacity é uma plataforma B2B que transforma capacidade industrial subutilizada em novas oportunidades.",
-    "storyTitle": "Porque existimos",
+    "storyTitle": "Por que razão existimos",
     "story1": "Em muitas empresas há máquinas paradas, turnos livres, espaço de armazém ou equipamento que não está a ser usado ao máximo. Ao mesmo tempo, outras empresas precisam exatamente desses recursos, mas não sabem onde os encontrar.",
     "story2": "A CapCapacity organiza essa oferta e procura num só lugar, com atributos técnicos que permitem comparações úteis. Não somos intermediários: somos a montra onde as empresas se encontram.",
     "missionTitle": "Missão",
@@ -310,9 +310,9 @@
     "value3Title": "Proximidade",
     "value3Body": "Negociação direta entre empresas, sem intermediários.",
     "modelTitle": "Como funciona",
-    "modelBody": "Publicas, comparas e contactas. A plataforma faz a ponte; o acordo fica entre as empresas.",
+    "modelBody": "Publique, compare e contacte. A plataforma faz a ponte; o acordo fica entre as empresas.",
     "ctaTitle": "A capacidade que sobra pode ser a produção que falta.",
-    "ctaBody": "Cria uma conta para entrar no mercado ou fala connosco para perceber se faz sentido para a tua empresa.",
+    "ctaBody": "Crie uma conta para entrar no mercado ou fale connosco para perceber se faz sentido para a sua empresa.",
     "ctaPrimary": "Criar conta",
     "ctaSecondary": "Falar connosco",
     "valuesIntro": "O que nos guia quando organizamos oferta e procura."
@@ -320,18 +320,18 @@
   "Contact": {
     "eyebrow": "Contacto",
     "title": "Vamos falar.",
-    "intro": "Diz-nos o que precisas ou o que tens disponível.",
+    "intro": "Diga-nos o que precisa ou o que tem disponível.",
     "generalTitle": "Apoio geral",
     "generalBody": "Para dúvidas sobre a plataforma, publicação ou correspondências.",
     "generalEmail": "help@capcapacity.tech",
     "privacyTitle": "Privacidade e dados",
-    "privacyBody": "Para exercer os teus direitos ou esclarecer questões de privacidade.",
+    "privacyBody": "Para exercer os seus direitos ou esclarecer questões de privacidade.",
     "privacyEmail": "privacidade@capcapacity.pt",
-    "accountTitle": "Já tens conta?",
-    "accountBody": "Entra na app para gerir publicações e correspondências.",
-    "accountCta": "Abrir a app",
-    "signUpTitle": "Ainda não tens conta?",
-    "signUpBody": "Cria conta para aceder ao mercado e publicar capacidade.",
+    "accountTitle": "Já tem conta?",
+    "accountBody": "Entre na plataforma para gerir publicações e correspondências.",
+    "accountCta": "Abrir a plataforma",
+    "signUpTitle": "Ainda não tem conta?",
+    "signUpBody": "Crie uma conta para aceder ao mercado e publicar capacidade.",
     "signUpCta": "Criar conta",
     "emailSubject": "Contacto a partir do site"
   },
@@ -341,23 +341,23 @@
     "items": {
       "matches": {
         "question": "Como funcionam as correspondências?",
-        "answer": "O nosso algoritmo cruza categoria, atributos e disponibilidade para encontrar o match ideal para cada situação. Mostramos os fatores que sustentam cada correspondência."
+        "answer": "O nosso algoritmo cruza categoria, atributos e disponibilidade para encontrar a correspondência ideal para cada situação. Mostramos os fatores que sustentam cada correspondência."
       },
       "privacy": {
         "question": "Quem pode ver os dados da minha empresa?",
-        "answer": "Só utilizadores com sessão iniciada veem as publicações e o perfil da empresa. Os contactos ficam reservados a empresas com uma correspondência contigo."
+        "answer": "Só utilizadores com sessão iniciada veem as publicações e o perfil da empresa. Os contactos ficam reservados a empresas com uma correspondência com a sua empresa."
       },
       "access": {
         "question": "Preciso de conta para ver o mercado?",
-        "answer": "Sim. O mercado é reservado a empresas com conta; criar conta é gratuito."
+        "answer": "Sim. O mercado é reservado a empresas com conta; a criação de conta é gratuita."
       },
       "pricing": {
         "question": "Quanto custa usar a plataforma?",
-        "answer": "Criar conta e aceder ao mercado é gratuito; só cobramos uma pequena comissão quando um negócio se concretiza."
+        "answer": "A criação de conta e o acesso ao mercado são gratuitos; só cobramos uma pequena comissão quando um negócio se concretiza."
       },
       "both": {
         "question": "Posso publicar ofertas e necessidades ao mesmo tempo?",
-        "answer": "Sim. Podes ter ofertas de capacidade disponível e necessidades de capacidade na mesma empresa. Cada publicação é independente."
+        "answer": "Sim. Pode ter ofertas de capacidade disponível e necessidades de capacidade na mesma empresa. Cada publicação é independente."
       },
       "team": {
         "question": "A plataforma suporta equipas?",
