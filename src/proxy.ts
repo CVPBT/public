@@ -10,16 +10,18 @@ const DEFAULT_APP_URL = "https://app.capcapacity.tech";
 // existir como ficheiros, mas são redirecionados para evitar conteúdo duplicado.
 const CANONICAL_SLUGS: Record<string, Record<string, string>> = {
   pt: {
-    "/contact": "/contacto",
     "/legal/privacy": "/legal/privacidade",
     "/legal/terms": "/legal/termos",
   },
   en: {
-    "/contacto": "/contact",
     "/legal/privacidade": "/legal/privacy",
     "/legal/termos": "/legal/terms",
   },
 };
+
+// A página de contacto foi removida; os URLs antigos passam a apontar para a
+// secção de contacto da homepage.
+const REMOVED_CONTACT_SLUGS = new Set(["/contact", "/contacto"]);
 
 // These paths belong to the authenticated product. The public deployment must
 // never render them; it forwards them to the app domain, preserving locale,
@@ -68,8 +70,17 @@ export function proxy(request: NextRequest) {
 
   if (locale) {
     const segment = getSegmentAfterLocale(pathname, locale);
-    const canonicalSegment =
-      CANONICAL_SLUGS[locale]?.[segment.replace(/\/$/, "")];
+    const normalizedSegment = segment.replace(/\/$/, "");
+
+    if (REMOVED_CONTACT_SLUGS.has(normalizedSegment)) {
+      const target = request.nextUrl.clone();
+      target.pathname = `/${locale}`;
+      target.hash = "contact";
+
+      return NextResponse.redirect(target, 308);
+    }
+
+    const canonicalSegment = CANONICAL_SLUGS[locale]?.[normalizedSegment];
 
     if (canonicalSegment) {
       const target = request.nextUrl.clone();

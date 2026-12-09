@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "CapCapacity — Plataforma B2B de Partilha de Capacidade",
-    "description": "Plataforma B2B que liga empresas com capacidade industrial disponível a empresas que precisam de produzir, armazenar ou operar.",
+    "title": "CapCapacity — Partilha de capacidade industrial B2B",
+    "description": "Plataforma B2B para partilhar capacidade industrial. Ligue máquinas, armazém e equipamento disponíveis a empresas que precisam de produzir, armazenar ou operar.",
     "marketTitle": "Mercado de capacidade",
     "marketDescription": "Área reservada a empresas registadas para consultar ofertas e necessidades de capacidade industrial.",
     "privateListingTitle": "Publicação de capacidade",
@@ -11,9 +11,7 @@
     "companyNotFound": "Empresa não encontrada",
     "companyFallbackDescription": "Perfil desta empresa na CapCapacity, com ofertas e necessidades ativas para utilizadores autenticados.",
     "aboutTitle": "Sobre a CapCapacity",
-    "aboutDescription": "Uma plataforma B2B que liga capacidade industrial disponível a empresas que precisam dela.",
-    "contactTitle": "Contacto",
-    "contactDescription": "Fale com a equipa da CapCapacity."
+    "aboutDescription": "Saiba como a CapCapacity liga capacidade industrial disponível a empresas que precisam de produzir, armazenar ou operar."
   },
   "HomePage": {
     "subtitle": "Ligamos capacidade parada a quem precisa dela.",
@@ -318,14 +316,9 @@
   },
   "Contact": {
     "eyebrow": "Contacto",
-    "title": "Vamos falar.",
-    "intro": "Diga-nos o que precisa ou o que tem disponível.",
     "generalTitle": "Apoio geral",
     "generalBody": "Para dúvidas sobre a plataforma, publicação ou correspondências.",
     "generalEmail": "help@capcapacity.tech",
-    "privacyTitle": "Privacidade e dados",
-    "privacyBody": "Para exercer os seus direitos ou esclarecer questões de privacidade.",
-    "privacyEmail": "privacidade@capcapacity.pt",
     "accountTitle": "Já tem conta?",
     "accountBody": "Entre na plataforma para gerir publicações e correspondências.",
     "accountCta": "Abrir a plataforma",

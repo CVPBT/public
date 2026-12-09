@@ -22,7 +22,7 @@ import {
 } from "@/components/shared/start-ctas";
 import { Link } from "@/i18n/navigation";
 import { appUrl } from "@/lib/app-url";
-import { publicPageMetadata } from "@/lib/seo";
+import { absoluteUrl, publicPageMetadata, siteUrl } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -55,6 +55,54 @@ export default async function HomePage() {
   const contact = await getTranslations("Contact");
   const about = await getTranslations("About");
   const locale = await getLocale();
+
+  const organizationId = `${siteUrl()}/#organization`;
+  const websiteId = `${siteUrl()}/#website`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": organizationId,
+        name: "CapCapacity",
+        url: siteUrl(),
+        logo: absoluteUrl("/brand/logo.png"),
+        image: absoluteUrl("/images/cnc-machining.webp"),
+        email: contact("generalEmail"),
+        description: t("subtitle"),
+      },
+      {
+        "@type": "WebSite",
+        "@id": websiteId,
+        name: "CapCapacity",
+        url: siteUrl(),
+        publisher: { "@id": organizationId },
+        inLanguage: ["pt-PT", "en-GB"],
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${siteUrl()}/${locale}#webpage`,
+        url: `${siteUrl()}/${locale}`,
+        name: "CapCapacity",
+        isPartOf: { "@id": websiteId },
+        about: { "@id": organizationId },
+        inLanguage: locale === "en" ? "en-GB" : "pt-PT",
+        description: t("subtitle"),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${siteUrl()}/${locale}#faq`,
+        mainEntity: faqIds.map((id) => ({
+          "@type": "Question",
+          name: faq(`items.${id}.question`),
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq(`items.${id}.answer`),
+          },
+        })),
+      },
+    ],
+  };
 
   const useCases = [
     {
@@ -100,6 +148,11 @@ export default async function HomePage() {
 
   return (
     <div className="relative isolate">
+      <script
+        type="application/ld+json"
+        // biome-ignore lint/security/noDangerouslySetInnerHtml: JSON-LD estruturado serializado do servidor
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div
         aria-hidden="true"
         className="home-light pointer-events-none absolute inset-0 -z-10"

@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "CapCapacity — B2B Capacity Sharing Platform",
-    "description": "A B2B platform connecting companies with available industrial capacity to companies that need to produce, store or operate.",
+    "title": "CapCapacity — B2B industrial capacity sharing",
+    "description": "B2B platform for sharing industrial capacity. Connect available machines, warehousing and equipment with companies that need to produce, store or operate.",
     "marketTitle": "Capacity market",
     "marketDescription": "A members-only area for registered businesses to view industrial capacity offers and needs.",
     "privateListingTitle": "Capacity listing",
@@ -11,9 +11,7 @@
     "companyNotFound": "Company not found",
     "companyFallbackDescription": "Company profile on CapCapacity, with active offers and needs for signed-in users.",
     "aboutTitle": "About CapCapacity",
-    "aboutDescription": "A B2B platform connecting available industrial capacity with the companies that need it.",
-    "contactTitle": "Contact",
-    "contactDescription": "Talk to the CapCapacity team."
+    "aboutDescription": "Learn how CapCapacity connects available industrial capacity with companies that need to produce, store or operate."
   },
   "HomePage": {
     "subtitle": "Connecting idle capacity with the companies that need it.",
@@ -318,14 +316,9 @@
   },
   "Contact": {
     "eyebrow": "Contact",
-    "title": "Let's talk.",
-    "intro": "Tell us what you need or what you have available.",
     "generalTitle": "General support",
     "generalBody": "For questions about the platform, publishing or matches.",
     "generalEmail": "help@capcapacity.tech",
-    "privacyTitle": "Privacy and data",
-    "privacyBody": "To exercise your rights or clarify privacy questions.",
-    "privacyEmail": "privacidade@capcapacity.pt",
     "accountTitle": "Already have an account?",
     "accountBody": "Sign in to manage your listings and matches.",
     "accountCta": "Open the app",

@@ -6,25 +6,9 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: [
-        "/api/",
-        "/*/account",
-        "/*/admin",
-        "/*/app",
-        "/*/companies",
-        "/*/company",
-        "/*/forgot-password",
-        "/*/market",
-        "/*/matches",
-        "/*/needs",
-        "/*/offers",
-        "/*/onboarding",
-        "/*/reset-password",
-        "/*/sign-in",
-        "/*/sign-up",
-        "/*/team",
-      ],
+      disallow: ["/api/"],
     },
     sitemap: absoluteUrl("/sitemap.xml"),
+    host: absoluteUrl(""),
   };
 }

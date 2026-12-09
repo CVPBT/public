@@ -1,6 +1,5 @@
 export const publicPaths = {
   home: { pt: "/", en: "/" },
-  contact: { pt: "/contacto", en: "/contact" },
   privacy: { pt: "/legal/privacidade", en: "/legal/privacy" },
   terms: { pt: "/legal/termos", en: "/legal/terms" },
 } as const;

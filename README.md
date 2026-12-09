@@ -23,7 +23,7 @@ Abrir <http://localhost:3001/pt>.
 | `NEXT_PUBLIC_SITE_URL` | URL canónico do site público |
 | `NEXT_PUBLIC_APP_URL` | URL da app autenticada; usado nos CTAs |
 
-Em produção, `NEXT_PUBLIC_SITE_URL` deve ser `https://capcapacity.com` e
+Em produção, `NEXT_PUBLIC_SITE_URL` deve ser `https://www.capcapacity.tech` e
 `NEXT_PUBLIC_APP_URL` deve ser `https://app.capcapacity.tech`.
 
 ## Rotas
@@ -42,7 +42,7 @@ redirecionada para `NEXT_PUBLIC_APP_URL` com `308`, mantendo o locale e a query.
 ## Vercel
 
 - Projeto: `capcapacity-site`
-- Domínio: `capcapacity.com` (e `www` → apex)
+- Domínio canónico: `https://www.capcapacity.tech` (o apex `capcapacity.tech` deve fazer 301 para `www`)
 - Sem base de dados, auth ou segredos de servidor.
 - Root directory: a raiz deste repositório.
 

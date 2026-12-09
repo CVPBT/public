@@ -10,8 +10,8 @@ import { publicPaths } from "@/lib/public-paths";
 
 /**
  * As páginas públicas têm slugs canónicos diferentes por idioma
- * (`/contacto` ↔ `/contact`). Traduzir o caminho antes de navegar evita
- * passar pelo redirect do proxy.
+ * (`/legal/privacidade` ↔ `/legal/privacy`). Traduzir o caminho antes de
+ * navegar evita passar pelo redirect do proxy.
  */
 function pathForLocale(pathname: string, locale: string) {
   const entry = Object.values(publicPaths).find(
