@@ -150,10 +150,6 @@ For the repository social preview, upload [`docs/social-preview.jpg`](docs/socia
 
 Security headers are defined in [`next.config.ts`](next.config.ts). Please do not open public issues for vulnerabilities — see [SECURITY.md](SECURITY.md) for the private reporting process.
 
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). This is a proprietary company website; external contributions are accepted at CapCapacity's discretion.
-
 ## License
 
 Copyright © 2026 CapCapacity. All rights reserved. See [LICENSE](LICENSE). The CapCapacity name, logo and brand assets may not be used without prior written permission.

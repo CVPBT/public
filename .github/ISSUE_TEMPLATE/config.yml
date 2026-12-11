@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Security vulnerability
-    url: https://github.com/CVPBT/public/security/advisories/new
-    about: Please report security issues privately. Do not open a public issue.
-  - name: CapCapacity support
-    url: mailto:help@capcapacity.tech
-    about: Questions about the platform, your account or listings.
