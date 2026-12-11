@@ -144,6 +144,8 @@ The site is deployed on Vercel from the `main` branch.
 
 Configure `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_APP_URL` in the Vercel project for both Production and Preview environments. No database, storage, auth provider or server secret is required.
 
+For the repository social preview, upload [`docs/social-preview.jpg`](docs/social-preview.jpg) in **Settings → General → Social preview**. GitHub does not expose this setting through its API.
+
 ## Security
 
 Security headers are defined in [`next.config.ts`](next.config.ts). Please do not open public issues for vulnerabilities — see [SECURITY.md](SECURITY.md) for the private reporting process.
